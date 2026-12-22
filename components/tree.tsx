@@ -153,7 +153,7 @@ export function MonthBranch({ month, expanded, toggle, today, open }: { month: M
   const litBefore = (date: string) => Boolean(days[list.findLast((d) => d.date < date)?.date ?? ""]);
 
   return (
-    <section data-month={month.index} id={month.id} className="aura" aria-labelledby={`${month.id}-t`}>
+    <section data-month={month.index} id={month.id} aria-labelledby={`${month.id}-t`}>
       <div className="relative flex justify-center">
         <h2 id={`${month.id}-t`} className="w-full max-w-[760px]">
           <button

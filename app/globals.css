@@ -89,20 +89,6 @@
       0 8px 24px -12px rgb(0 0 0 / 0.18);
   }
 
-  /* Luz da cor do mês atrás do título. Gradiente fixo, sem filtro, para não pesar a rolagem. */
-  .aura { position: relative; isolation: isolate; }
-  .aura::before {
-    content: "";
-    position: absolute;
-    z-index: -1;
-    inset: -220px 50% auto auto;
-    width: min(1100px, 100vw);
-    height: 620px;
-    transform: translateX(50%);
-    background: radial-gradient(closest-side, color-mix(in srgb, var(--c) 20%, transparent), transparent);
-    pointer-events: none;
-  }
-
   .card {
     background: var(--card);
     border-radius: 20px;
@@ -115,7 +101,7 @@
     scale: 1.012;
     box-shadow: 0 0 0 1px var(--hairline), 0 14px 34px -10px rgb(0 0 0 / 0.2);
   }
-  .card[data-today="true"] { box-shadow: 0 0 0 2px var(--c), 0 16px 44px -14px color-mix(in srgb, var(--c) 60%, transparent); }
+  .card[data-today="true"] { box-shadow: 0 0 0 2px var(--c); }
   .card[data-done="true"] { background: color-mix(in srgb, var(--c) 9%, var(--card)); }
 
   /* Árvore: --x é a posição do tronco. No computador ele fica no centro. */
