@@ -78,32 +78,29 @@ export function Trail() {
       </nav>
 
       <main className="mx-auto max-w-[1120px] px-4 sm:px-6">
-        <header className="flex flex-col items-center pt-[clamp(40px,8vh,96px)] text-center">
-          <motion.h1 className="display max-w-[900px] text-[clamp(44px,8.2vw,96px)]" initial={{ y: 24 }} animate={{ y: 0 }} transition={{ duration: 0.9, ease }}>
-            AI Engineer, do Python ao primeiro agente
-          </motion.h1>
-          <motion.dl aria-busy={!ready} className="mt-12 flex aria-busy:opacity-40 transition-opacity duration-500 flex-wrap items-center justify-center gap-x-14 gap-y-6" initial={{ y: 24 }} animate={{ y: 0 }} transition={{ duration: 0.9, delay: 0.08, ease }}>
+        <header className="flex flex-col items-center pt-[clamp(36px,7vh,72px)] text-center">
+          <motion.dl aria-busy={!ready} className="flex aria-busy:opacity-40 transition-opacity duration-500 flex-wrap items-center justify-center gap-x-16 gap-y-6" initial={{ y: 24 }} animate={{ y: 0 }} transition={{ duration: 0.9, ease }}>
             <div className="flex items-center gap-4 text-left">
-              <Ring value={done / allDays.length} size={64} width={6} />
+              <Ring value={done / allDays.length} size={88} width={8} />
               <div className="flex flex-col-reverse">
                 <dt className="text-[15px] text-muted">{done} de {allDays.length} dias</dt>
-                <dd className="display text-[34px]">{percent}%</dd>
+                <dd className="display text-[clamp(34px,4vw,48px)]">{percent}%</dd>
               </div>
             </div>
             <div className="flex flex-col-reverse text-left">
               <dt className="text-[15px] text-muted">{run === 1 ? "dia seguido" : "dias seguidos"}</dt>
-              <dd className="display text-[34px]">{run}</dd>
+              <dd className="display text-[clamp(34px,4vw,48px)]">{run}</dd>
             </div>
             <div className="flex flex-col-reverse text-left">
               <dt className="text-[15px] text-muted">metas obrigatórias</dt>
-              <dd className="display text-[34px]">{required.filter((g) => goals[g.id]).length}/{required.length}</dd>
+              <dd className="display text-[clamp(34px,4vw,48px)]">{required.filter((g) => goals[g.id]).length}/{required.length}</dd>
             </div>
           </motion.dl>
           <button type="button" onClick={goToday} className="mt-10 rounded-full bg-accent px-7 py-3.5 text-[17px] font-semibold text-on transition-transform duration-300 hover:scale-[1.03]">
             {next.date === today ? "Hoje" : shortDate(next.date)} · {next.title}
           </button>
           <p className="mt-5 text-[15px] text-muted">Seu progresso fica salvo só neste navegador, sem conta.</p>
-          <motion.i className="mt-10 block h-28 w-0.5 origin-top rounded bg-line" initial={{ scaleY: 0 }} animate={{ scaleY: 1 }} transition={{ duration: 1.1, delay: 0.35, ease }} aria-hidden />
+          <motion.i className="mt-8 block h-16 w-0.5 origin-top rounded bg-line" initial={{ scaleY: 0 }} animate={{ scaleY: 1 }} transition={{ duration: 1.1, delay: 0.35, ease }} aria-hidden />
         </header>
 
         {months.map((m) => (
