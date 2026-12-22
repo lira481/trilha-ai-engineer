@@ -9,17 +9,17 @@ const { title, lead, intro, steps, rule, marketTitle, marketIntro, market } = pa
 
 export default function Page() {
   return (
-    <main className="mx-auto max-w-[1000px] px-4 pb-32 sm:px-6">
+    <main id="conteudo" className="mx-auto max-w-[1000px] px-4 pb-32 sm:px-6">
       <PageTitle title={title} intro={lead}>
-        <p className="mt-4 max-w-[720px] text-[19px] leading-relaxed text-muted">{intro}</p>
+        <p className="mt-4 text-lead leading-relaxed text-muted">{intro}</p>
       </PageTitle>
       <ol className="space-y-3">
         {steps.map(([when, text], i) => (
-          <li key={when} data-month={i} className="card grid gap-x-8 gap-y-2 px-6 py-6 md:grid-cols-[200px_1fr]">
-            <h2 className="text-[18px] font-semibold text-month-text">{when}</h2>
+          <li key={when} className="card grid gap-x-8 gap-y-2 px-6 py-6 md:grid-cols-[200px_1fr]">
+            <h2 className="text-lead font-semibold">{when}</h2>
             <div>
               <p>{text}</p>
-              <Link href={`/#${months[i].id}`} className="mt-3 inline-flex h-11 items-center rounded-full bg-well px-5 text-[15px] font-semibold">
+              <Link href={`/#${months[i].id}`} className="mt-3 inline-flex h-11 items-center rounded-full bg-well px-5 text-note font-semibold">
                 Ver o calendário do {months[i].name.toLowerCase()}
               </Link>
             </div>
@@ -27,11 +27,11 @@ export default function Page() {
         ))}
       </ol>
       <section className="mt-20 max-w-[760px]">
-        <h2 className="display text-[clamp(26px,4vw,40px)]">{rule[0]}</h2>
-        <p className="mt-4 text-[19px] leading-relaxed">{rule[1]}</p>
+        <h2 className="display text-head">{rule[0]}</h2>
+        <p className="mt-4 text-lead leading-relaxed">{rule[1]}</p>
       </section>
       <section className="mt-20">
-        <h2 className="display text-[clamp(26px,4vw,40px)]">{marketTitle}</h2>
+        <h2 className="display text-head">{marketTitle}</h2>
         <p className="mt-4 text-muted">{marketIntro}</p>
         <dl className="mt-8 space-y-4">
           {market.map(([name, share]) => (

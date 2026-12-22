@@ -17,11 +17,11 @@ const pages = [
 export function Header() {
   const path = usePathname();
   const file = useRef<HTMLInputElement>(null);
-  const action = "h-11 rounded-full px-3 text-[15px] whitespace-nowrap text-muted transition-colors hover:text-ink";
+  const action = "h-11 rounded-full px-3 text-note whitespace-nowrap text-muted transition-colors hover:text-ink";
   const Name = path === "/" ? "h1" : "p";
   return (
     <header className="mx-auto flex max-w-[1120px] flex-wrap items-center justify-center gap-x-4 px-3 py-2 sm:px-5 md:grid md:grid-cols-[1fr_auto_1fr]">
-      <Name className="flex h-11 w-full items-center justify-center text-[17px] font-semibold tracking-[-0.02em] whitespace-nowrap md:order-2 md:w-auto">
+      <Name className="flex h-11 w-full items-center justify-center text-body font-semibold tracking-[-0.02em] whitespace-nowrap md:order-2 md:w-auto">
         <Link href="/" className="flex h-full items-center rounded-full px-3">Trilha AI Engineer</Link>
       </Name>
       <nav aria-label="Páginas" className="-mx-1 flex min-w-0 md:order-1 overflow-x-auto [scrollbar-width:none]">
@@ -30,7 +30,7 @@ export function Header() {
             key={p.href}
             href={p.href}
             aria-current={path === p.href ? "page" : undefined}
-            className="flex h-11 items-center rounded-full px-3 text-[15px] whitespace-nowrap text-muted transition-colors hover:text-ink aria-[current]:font-semibold aria-[current]:text-ink"
+            className="flex h-11 items-center rounded-full px-3 text-note whitespace-nowrap text-muted transition-colors hover:text-ink aria-[current]:font-semibold aria-[current]:text-ink"
           >
             {p.label}
           </Link>

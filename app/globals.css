@@ -2,19 +2,20 @@
 
 :root {
   color-scheme: light dark;
-  --bg: light-dark(#fbfbfd, #000);
-  --ink: light-dark(#1d1d1f, #f5f5f7);
-  --muted: light-dark(#6a6a70, #a1a1a6);
-  --line: light-dark(#d2d2d7, #3a3a3e);
-  --card: light-dark(#ffffff, #161618);
-  --card-hover: light-dark(#ffffff, #1f1f22);
+  --bg: light-dark(#fbfbfd, #131315);
+  --ink: light-dark(#1d1d1f, #e8e8ec);
+  --muted: light-dark(#63636a, #a8a8b0);
+  --line: light-dark(#d2d2d7, #404046);
+  --control: light-dark(#85858c, #7f7f88);
+  --card: light-dark(#ffffff, #1d1d20);
+  --card-hover: light-dark(#ffffff, #26262a);
   --hairline: light-dark(rgb(0 0 0 / 0.08), rgb(255 255 255 / 0.1));
-  --glass: light-dark(rgb(255 255 255 / 0.78), rgb(30 30 33 / 0.66));
+  --glass: light-dark(rgb(255 255 255 / 0.9), rgb(38 38 42 / 0.88));
   --scrim: light-dark(rgb(29 29 31 / 0.1), rgb(0 0 0 / 0.5));
   --glass-edge: light-dark(rgb(255 255 255 / 0.9), rgb(255 255 255 / 0.16));
   --well: light-dark(rgb(0 0 0 / 0.04), rgb(255 255 255 / 0.07));
-  --accent: light-dark(#0071e3, #2997ff);
-  --on: light-dark(#fff, #000);
+  --accent: light-dark(#0066cc, #7ab8ff);
+  --on: light-dark(#fff, #0c1a29);
 }
 :root[data-theme="light"] { color-scheme: light; }
 :root[data-theme="dark"] { color-scheme: dark; }
@@ -28,16 +29,6 @@
   :root:not([data-theme="light"]) .when-dark { display: block; }
 }
 
-/* Uma cor por mês. --c pinta formas; --ct é a mesma cor ajustada para texto. */
-[data-month] { --ct: light-dark(color-mix(in oklab, var(--c) 78%, #000), color-mix(in oklab, var(--c) 72%, #fff)); }
-[data-month="0"] { --c: light-dark(#0071e3, #2997ff); }
-[data-month="1"] { --c: light-dark(#0a93a8, #3cc8dc); }
-[data-month="2"] { --c: light-dark(#2b9e4b, #3ddc6b); }
-[data-month="3"] { --c: light-dark(#d98200, #ffb23e); }
-[data-month="4"] { --c: light-dark(#e8502a, #ff7a52); }
-[data-month="5"] { --c: light-dark(#d9307c, #ff5fa2); }
-[data-month="6"] { --c: light-dark(#7d4be0, #b18cff); }
-
 @theme inline {
   --font-sans: "Inter Variable", system-ui, -apple-system, "Segoe UI", sans-serif;
   --color-bg: var(--bg);
@@ -48,8 +39,14 @@
   --color-well: var(--well);
   --color-accent: var(--accent);
   --color-on: var(--on);
-  --color-month: var(--c);
-  --color-month-text: var(--ct);
+  --color-control: var(--control);
+  /* Escala única de tamanhos: nota, texto, destaque, título, cabeçalho e abertura. */
+  --text-note: 14px;
+  --text-body: 16px;
+  --text-lead: 18px;
+  --text-title: 22px;
+  --text-head: clamp(26px, 4vw, 32px);
+  --text-display: clamp(34px, 5vw, 48px);
 }
 
 @layer base {
@@ -59,19 +56,24 @@
     background: var(--bg);
     color: var(--ink);
     font-family: var(--font-sans);
-    font-size: 17px;
-    line-height: 1.47;
+    font-size: 16px;
+    line-height: 1.5;
     letter-spacing: -0.011em;
     -webkit-font-smoothing: antialiased;
     overflow-x: clip;
   }
   h1, h2, h3 { text-wrap: balance; }
+  /* 56 vezes a largura do zero dá cerca de 70 letras por linha nesta fonte. */
+  p { max-width: 56ch; text-wrap: pretty; }
   button { cursor: pointer; }
-  :focus-visible { outline: 3px solid color-mix(in srgb, var(--c, var(--accent)) 60%, transparent); outline-offset: 3px; }
+  :focus-visible { outline: 2px solid var(--accent); outline-offset: 3px; }
 }
 
 @layer components {
-  .display { font-weight: 650; letter-spacing: -0.04em; line-height: 1.04; }
+  .skip { position: fixed; top: 12px; left: 12px; z-index: 40; padding: 12px 20px; border-radius: 99px; background: var(--accent); color: var(--on); font-weight: 600; }
+  .skip:not(:focus) { clip-path: inset(50%); pointer-events: none; }
+
+  .display { font-weight: 600; letter-spacing: -0.03em; line-height: 1.1; }
 
   .glass {
     background: var(--glass);
@@ -82,7 +84,9 @@
       inset 0 1px 0 var(--glass-edge),
       0 24px 70px -20px rgb(0 0 0 / 0.35);
   }
+  /* A barra fixa passa por cima do conteúdo: quase opaca, para o texto dela não se misturar. */
   nav.glass {
+    background: color-mix(in srgb, var(--card) 94%, transparent);
     box-shadow:
       inset 0 0 0 1px var(--hairline),
       inset 0 1px 0 var(--glass-edge),
@@ -101,8 +105,8 @@
     scale: 1.012;
     box-shadow: 0 0 0 1px var(--hairline), 0 14px 34px -10px rgb(0 0 0 / 0.2);
   }
-  .card[data-today="true"] { box-shadow: 0 0 0 2px var(--c); }
-  .card[data-done="true"] { background: color-mix(in srgb, var(--c) 9%, var(--card)); }
+  .card[data-today="true"] { box-shadow: 0 0 0 2px var(--accent); }
+  .card[data-done="true"] { background: color-mix(in srgb, var(--accent) 9%, var(--card)); }
 
   /* Árvore: --x é a posição do tronco. No computador ele fica no centro. */
   .tree { --x: 50%; position: relative; }
@@ -111,7 +115,7 @@
   .row + .row { margin-top: -14px; }
   .row .card { width: calc(50% - 74px); }
   .row[data-side="right"] { justify-content: flex-end; }
-  .lit { position: absolute; left: var(--x); width: 4px; margin-left: -2px; top: 0; bottom: -14px; background: var(--c); border-radius: 4px; transform-origin: top; }
+  .lit { position: absolute; left: var(--x); width: 4px; margin-left: -2px; top: 0; bottom: -14px; background: var(--accent); border-radius: 4px; transform-origin: top; }
   .branch { position: absolute; top: 0; left: calc(var(--x) - 74px); width: 74px; height: 46px; overflow: visible; }
   .row[data-side="right"] .branch { left: var(--x); transform: scaleX(-1); }
   .off .lit, .node-wide .lit { bottom: 0; }
@@ -128,18 +132,18 @@
     .node-wide { padding-left: 40px; }
   }
 
-  .pop { animation: pop 0.9s cubic-bezier(0.2, 0.8, 0.2, 1); }
+  .pop { animation: pop 0.5s cubic-bezier(0.2, 0.8, 0.2, 1); }
   @keyframes pop {
-    from { box-shadow: 0 0 0 0 color-mix(in srgb, var(--c) 70%, transparent); }
+    from { box-shadow: 0 0 0 0 color-mix(in srgb, var(--accent) 70%, transparent); }
     to { box-shadow: 0 0 0 26px transparent; }
   }
 
   /* Tabela de cursos. */
-  .prose a { color: var(--accent); font-weight: 500; }
+  .prose a { color: var(--accent); font-weight: 600; }
   .prose a:hover { text-decoration: underline; }
   .prose table { width: 100%; border-collapse: collapse; font-size: 16px; }
-  .prose th { text-align: left; font-size: 14px; font-weight: 500; color: var(--muted); }
-  .prose th, .prose td { padding: 14px 12px; vertical-align: top; border-bottom: 1px solid var(--hairline); }
+  .prose th { text-align: left; font-size: 14px; font-weight: 600; color: var(--muted); }
+  .prose th, .prose td { padding: 4px 12px; height: 52px; vertical-align: middle; border-bottom: 1px solid var(--hairline); }
   .prose tr:last-child td { border-bottom: 0; }
   @media (max-width: 640px) {
     .prose thead { display: none; }
@@ -154,6 +158,9 @@
   @media (prefers-reduced-motion: reduce) {
     .card, .pop { transition: none; animation: none; }
     .card:has(> button:hover) { translate: none; scale: none; }
+  }
+  @media (prefers-contrast: more) {
+    :root { --muted: light-dark(#3f3f45, #d2d2d8); --line: light-dark(#85858c, #8a8a93); --hairline: light-dark(rgb(0 0 0 / 0.5), rgb(255 255 255 / 0.5)); }
   }
   @media (prefers-reduced-transparency: reduce) {
     .glass { background: var(--card); -webkit-backdrop-filter: none; backdrop-filter: none; }

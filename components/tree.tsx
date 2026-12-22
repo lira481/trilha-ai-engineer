@@ -49,7 +49,7 @@ const Lit = ({ on }: { on: boolean }) => (
 );
 
 function Mark({ children }: { children: string }) {
-  return <span className="rounded-full bg-well px-2 py-0.5 text-[13px] font-medium text-muted">{children}</span>;
+  return <span className="rounded-full bg-well px-2 py-0.5 text-note font-semibold text-muted">{children}</span>;
 }
 
 function DayRow({ day, side, today, open }: { day: Day; side: "left" | "right"; today: boolean; open: Open }) {
@@ -67,13 +67,13 @@ function DayRow({ day, side, today, open }: { day: Day; side: "left" | "right"; 
       <svg className="branch" viewBox="0 0 74 46" preserveAspectRatio="none" fill="none" aria-hidden>
         <motion.path
           d="M74 0C74 34 58 44 0 44"
-          stroke={done || today ? "var(--c)" : "var(--line)"}
+          stroke={done || today ? "var(--accent)" : "var(--line)"}
           strokeWidth={done || today ? 3 : 2}
           vectorEffect="non-scaling-stroke"
           initial={still ? false : { pathLength: 0 }}
           whileInView={{ pathLength: 1 }}
           viewport={{ once: true, margin: "0px 0px -12% 0px" }}
-          transition={{ duration: 0.7, ease: [0.2, 0.7, 0.2, 1] }}
+          transition={{ duration: 0.4, ease: [0.2, 0.7, 0.2, 1] }}
         />
       </svg>
       <motion.div
@@ -83,18 +83,18 @@ function DayRow({ day, side, today, open }: { day: Day; side: "left" | "right"; 
         initial={still ? false : { opacity: 0, x: side === "left" ? 26 : -26 }}
         whileInView={{ opacity: 1, x: 0 }}
         viewport={{ once: true, margin: "0px 0px -8% 0px" }}
-        transition={{ ...spring, delay: 0.12 }}
+        transition={{ ...spring, delay: 0.05 }}
       >
         <button
           type="button"
           className="block w-full rounded-[20px] py-4 pr-16 pl-5 text-left"
           onClick={(e) => open(day.date, originOf(e.currentTarget))}
         >
-          <span className="block text-[14px] text-muted">
-            <b className="font-semibold text-month-text">{today ? "Hoje" : shortDate(day.date)}</b> · {weekday(day.date)}
+          <span className="block text-note text-muted">
+            <b className={`font-semibold ${today ? "text-accent" : "text-ink"}`}>{today ? "Hoje" : shortDate(day.date)}</b> · {weekday(day.date)}
             {today && `, ${shortDate(day.date)}`}
           </span>
-          <span className="mt-0.5 block text-[18px] leading-snug font-semibold tracking-[-0.02em]">{day.title}</span>
+          <span className="mt-0.5 block text-lead leading-snug font-semibold tracking-[-0.02em]">{day.title}</span>
           {marks.length > 0 && <span className="mt-2 flex flex-wrap gap-1.5">{marks.map((m) => <Mark key={m}>{m}</Mark>)}</span>}
         </button>
         <button
@@ -105,7 +105,7 @@ function DayRow({ day, side, today, open }: { day: Day; side: "left" | "right"; 
           className="group absolute top-3 right-3 grid size-11 place-items-center rounded-full"
         >
           <span
-            className={`grid size-7 place-items-center rounded-full transition-colors ${done ? "pop bg-month-text text-on" : "text-transparent ring-2 ring-line ring-inset group-hover:text-muted"}`}
+            className={`grid size-7 place-items-center rounded-full transition-colors ${done ? "pop bg-accent text-on" : "text-transparent ring-2 ring-control ring-inset group-hover:text-muted"}`}
           >
             <Check />
           </span>
@@ -125,16 +125,16 @@ function WeekNode({ week, lit, open }: { week: Week; lit: boolean; open: Open })
       <div className="card relative w-full max-w-[460px]" style={{ borderRadius: 28 }}>
         <button
           type="button"
-          className="flex w-full items-center gap-4 rounded-[28px] px-6 py-5 text-left"
+          className="flex w-full items-center gap-4 rounded-[20px] px-6 py-5 text-left"
           onClick={(e) => open(week.id, originOf(e.currentTarget))}
         >
           <Ring value={done / required.length} />
           <span className="min-w-0 flex-1">
-            <span className="block text-[14px] text-muted">
+            <span className="block text-note text-muted">
               {week.name} · {shortDate(week.start)} a {shortDate(week.end)}
             </span>
-            <span className="block text-[21px] leading-tight font-semibold tracking-[-0.025em]">{week.title}</span>
-            <span className="mt-1 block text-[14px] text-muted">{done} de {required.length} metas</span>
+            <span className="block text-title leading-tight font-semibold tracking-[-0.025em]">{week.title}</span>
+            <span className="mt-1 block text-note text-muted">{done} de {required.length} metas</span>
           </span>
           <Chevron className="size-5 -rotate-90 text-muted" />
         </button>
@@ -153,21 +153,21 @@ export function MonthBranch({ month, expanded, toggle, today, open }: { month: M
   const litBefore = (date: string) => Boolean(days[list.findLast((d) => d.date < date)?.date ?? ""]);
 
   return (
-    <section data-month={month.index} id={month.id} aria-labelledby={`${month.id}-t`}>
+    <section id={month.id} aria-labelledby={`${month.id}-t`}>
       <div className="relative flex justify-center">
         <h2 id={`${month.id}-t`} className="w-full max-w-[760px]">
           <button
             type="button"
             aria-expanded={expanded}
             onClick={toggle}
-            className="group flex w-full flex-col items-center rounded-[36px] px-4 py-8 text-center"
+            className="group flex w-full flex-col items-center rounded-[20px] px-4 py-8 text-center"
           >
-            <span className="flex items-center gap-2 text-[19px] font-semibold text-month-text">
+            <span className="flex items-center gap-2 text-lead font-semibold text-muted">
               {month.name}
-              <Chevron className={`size-5 transition-transform duration-500 ${expanded ? "rotate-180" : ""}`} />
+              <Chevron className={`size-5 transition-transform duration-300 ${expanded ? "rotate-180" : ""}`} />
             </span>
-            <span className="display mt-1 block text-[clamp(32px,5vw,56px)]">{month.title}</span>
-            <span className="mt-4 text-[17px] text-muted">
+            <span className="display mt-1 block text-display">{month.title}</span>
+            <span className="mt-4 text-body text-muted">
               {shortDate(month.start)} a {shortDate(month.end)} · {done} de {list.length} dias · {Math.round((100 * done) / list.length)}%
             </span>
           </button>
@@ -180,11 +180,11 @@ export function MonthBranch({ month, expanded, toggle, today, open }: { month: M
             initial={{ height: 0, opacity: 0 }}
             animate={{ height: "auto", opacity: 1 }}
             exit={{ height: 0, opacity: 0 }}
-            transition={{ duration: still ? 0 : 0.6, ease: [0.3, 0.8, 0.2, 1] }}
+            transition={{ duration: still ? 0 : 0.4, ease: [0.3, 0.8, 0.2, 1] }}
             style={{ overflow: "clip", overflowClipMargin: 60 }}
           >
             {month.index > 0 && (
-              <p className="mx-auto max-w-[520px] px-5 pb-6 text-center text-[15px] text-muted">
+              <p className="mx-auto max-w-[520px] px-5 pb-6 text-center text-note text-muted">
                 Prévia: no fim de cada mês o plano é ajustado conforme o que você realmente fez.
               </p>
             )}
@@ -197,7 +197,7 @@ export function MonthBranch({ month, expanded, toggle, today, open }: { month: M
                     e.kind === "off" ? (
                       <div className="off" key={e.from}>
                         <Lit on={litBefore(e.from)} />
-                        <span className="text-[14px] text-muted">
+                        <span className="text-note text-muted">
                           {shortDate(e.from)}{e.to !== e.from && ` a ${shortDate(e.to)}`} · {e.label}, folga
                         </span>
                       </div>

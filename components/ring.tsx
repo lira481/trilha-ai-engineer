@@ -12,7 +12,7 @@ export function Ring({ value, size = 44, width = 4 }: { value: number; size?: nu
       {value > 0 && (
         <motion.circle
           {...c}
-          stroke="var(--c, var(--accent))"
+          stroke="var(--accent)"
           strokeLinecap="round"
           initial={{ pathLength: 0 }}
           animate={{ pathLength: value }}

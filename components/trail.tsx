@@ -59,48 +59,46 @@ export function Trail() {
       <nav aria-label="Meses" className="sticky top-3 z-20 mx-auto flex w-fit max-w-[calc(100%-24px)] items-center gap-1 rounded-full p-1.5 glass">
         <ul className="flex min-w-0 overflow-x-auto [scrollbar-width:none]">
           {months.map((m) => (
-            <li key={m.id} data-month={m.index}>
+            <li key={m.id}>
               <button
                 type="button"
                 onClick={() => goMonth(m.id)}
                 aria-current={seen === m.id || undefined}
-                className={`relative h-11 rounded-full px-3.5 text-[15px] whitespace-nowrap transition-colors ${seen === m.id ? "font-semibold text-ink" : "text-muted hover:text-ink"}`}
+                className={`relative h-11 rounded-full px-3.5 text-note whitespace-nowrap transition-colors ${seen === m.id ? "font-semibold text-ink" : "text-muted hover:text-ink"}`}
               >
                 {seen === m.id && (
-                  <motion.span layoutId="mes-visivel" className="absolute inset-0 -z-10 rounded-full" style={{ background: "color-mix(in srgb, var(--c) 20%, transparent)" }} transition={{ type: "spring", stiffness: 380, damping: 32 }} />
+                  <motion.span layoutId="mes-visivel" className="absolute inset-0 -z-10 rounded-full bg-well" transition={{ type: "spring", stiffness: 380, damping: 32 }} />
                 )}
                 {m.name}
               </button>
             </li>
           ))}
         </ul>
-        <button type="button" onClick={goToday} className="h-11 shrink-0 rounded-full bg-ink px-5 text-[15px] font-semibold text-bg">Hoje</button>
+        <button type="button" onClick={goToday} className="h-11 shrink-0 rounded-full px-4 text-note font-semibold text-accent">Hoje</button>
       </nav>
 
-      <main className="mx-auto max-w-[1120px] px-4 sm:px-6">
+      <main id="conteudo" className="mx-auto max-w-[1120px] px-4 sm:px-6">
         <header className="flex flex-col items-center pt-[clamp(36px,7vh,72px)] text-center">
-          <motion.dl aria-busy={!ready} className="flex aria-busy:opacity-40 transition-opacity duration-500 flex-wrap items-center justify-center gap-x-16 gap-y-6" initial={{ y: 24 }} animate={{ y: 0 }} transition={{ duration: 0.9, ease }}>
-            <div className="flex items-center gap-4 text-left">
-              <Ring value={done / allDays.length} size={88} width={8} />
-              <div className="flex flex-col-reverse">
-                <dt className="text-[15px] text-muted">{done} de {allDays.length} dias</dt>
-                <dd className="display text-[clamp(34px,4vw,48px)]">{percent}%</dd>
-              </div>
-            </div>
-            <div className="flex flex-col-reverse text-left">
-              <dt className="text-[15px] text-muted">{run === 1 ? "dia seguido" : "dias seguidos"}</dt>
-              <dd className="display text-[clamp(34px,4vw,48px)]">{run}</dd>
-            </div>
-            <div className="flex flex-col-reverse text-left">
-              <dt className="text-[15px] text-muted">metas obrigatórias</dt>
-              <dd className="display text-[clamp(34px,4vw,48px)]">{required.filter((g) => goals[g.id]).length}/{required.length}</dd>
-            </div>
-          </motion.dl>
-          <button type="button" onClick={goToday} className="mt-10 rounded-full bg-accent px-7 py-3.5 text-[17px] font-semibold text-on transition-transform duration-300 hover:scale-[1.03]">
+          <motion.div aria-busy={!ready} className="flex flex-col items-center gap-x-16 gap-y-6 transition-opacity duration-500 aria-busy:opacity-40 sm:flex-row" initial={{ y: 16 }} animate={{ y: 0 }} transition={{ duration: 0.5, ease }}>
+            <Ring value={done / allDays.length} size={88} width={8} />
+            <dl className="flex gap-x-8 sm:gap-x-16">
+              {[
+                [`${done} de ${allDays.length} dias`, `${percent}%`],
+                [run === 1 ? "dia seguido" : "dias seguidos", run],
+                ["metas obrigatórias", `${required.filter((g) => goals[g.id]).length}/${required.length}`],
+              ].map(([label, value]) => (
+                <div key={label} className="flex flex-col-reverse justify-end sm:text-left">
+                  <dt className="text-note text-muted">{label}</dt>
+                  <dd className="display text-display">{value}</dd>
+                </div>
+              ))}
+            </dl>
+          </motion.div>
+          <button type="button" onClick={goToday} className="mt-10 rounded-full bg-accent px-7 py-3 text-body font-semibold text-on transition-transform duration-300 hover:scale-[1.03]">
             {next.date === today ? "Hoje" : shortDate(next.date)} · {next.title}
           </button>
-          <p className="mt-5 text-[15px] text-muted">Seu progresso fica salvo só neste navegador, sem conta.</p>
-          <motion.i className="mt-8 block h-16 w-0.5 origin-top rounded bg-line" initial={{ scaleY: 0 }} animate={{ scaleY: 1 }} transition={{ duration: 1.1, delay: 0.35, ease }} aria-hidden />
+          <p className="mt-4 text-note text-muted">Seu progresso fica salvo só neste navegador, sem conta.</p>
+          <motion.i className="mt-8 block h-16 w-0.5 origin-top rounded bg-line" initial={{ scaleY: 0 }} animate={{ scaleY: 1 }} transition={{ duration: 0.5, delay: 0.1, ease }} aria-hidden />
         </header>
 
         {months.map((m) => (

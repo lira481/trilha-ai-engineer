@@ -11,7 +11,7 @@ export function Notice() {
       {notice && (
         <motion.div
           role="alert"
-          className="glass fixed bottom-6 left-1/2 z-30 w-max max-w-[calc(100%-32px)] rounded-[30px] py-2 pr-2 pl-5 text-[15px] text-ink"
+          className="glass fixed bottom-6 left-1/2 z-30 w-max max-w-[calc(100%-32px)] rounded-[30px] py-2 pr-2 pl-5 text-note text-ink"
           initial={{ opacity: 0, y: 20, x: "-50%" }}
           animate={{ opacity: 1, y: 0, x: "-50%" }}
           exit={{ opacity: 0, y: 20, x: "-50%" }}
