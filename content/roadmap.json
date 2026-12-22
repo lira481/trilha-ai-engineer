@@ -1,0 +1,4055 @@
+[
+ {
+  "id": "m1",
+  "n": "Mês 1",
+  "t": "Python, dados e o primeiro app com LLM",
+  "ini": "2026-12-17",
+  "fim": "2027-01-18",
+  "W": [
+   {
+    "id": "s1",
+    "n": "Semana 1",
+    "t": "Python em português",
+    "ini": "2026-12-17",
+    "fim": "2026-12-28",
+    "h": "≈20 h (24 e 25 de folga)",
+    "foco": "Aprender a sintaxe do Python de verdade, em português, com um curso só e muitos exercícios.",
+    "top": [
+     "Variáveis, tipos e operadores",
+     "Condicionais e laços",
+     "Listas, dicionários e funções",
+     "Erros e classes"
+    ],
+    "g": [
+     [
+      "s1a",
+      "Alura Plus ativa",
+      1
+     ],
+     [
+      "s1b",
+      "Curso de Python para dados concluído, com certificado",
+      1
+     ],
+     [
+      "s1c",
+      "20 exercícios do Beecrowd resolvidos sem IA",
+      1
+     ],
+     [
+      "s1d",
+      "Ler a aba Áreas da IA",
+      0
+     ]
+    ],
+    "proj": "O projeto do próprio curso, escrito por você.",
+    "res": [
+     [
+      "Alura: Python para dados (20 h)",
+      "https://www.alura.com.br/curso-online-iniciando-data-science-python",
+      ""
+     ],
+     [
+      "Beecrowd: exercícios",
+      "https://judge.beecrowd.com/pt/",
+      ""
+     ],
+     [
+      "Curso em Vídeo: Python do Guanabara (grátis)",
+      "https://www.youtube.com/playlist?list=PLHz_AreHm4dlKP6QQCekuIPky1CiwmdI6",
+      ""
+     ]
+    ]
+   },
+   {
+    "id": "s2",
+    "n": "Semana 2",
+    "t": "Git e o primeiro projeto",
+    "ini": "2026-12-29",
+    "fim": "2027-01-03",
+    "h": "≈16 h (31 e 1º de folga)",
+    "foco": "Guardar o que você faz no GitHub e refazer o seu projeto Java em Python.",
+    "top": [
+     "Commit, branch, merge e push",
+     "Classes, dataclasses e exceções",
+     "JSON e testes com pytest"
+    ],
+    "g": [
+     [
+      "s2a",
+      "Curso de Git e GitHub concluído, com certificado",
+      1
+     ],
+     [
+      "s2b",
+      "Repositório estudos-python com pelo menos 8 commits",
+      1
+     ],
+     [
+      "s2c",
+      "banco-python no GitHub: salva em JSON e tem 5 testes passando",
+      1
+     ],
+     [
+      "s2d",
+      "Terminar o curso de testes com pytest",
+      0
+     ]
+    ],
+    "proj": "banco-python: o domínio do seu projeto Java, refeito em Python.",
+    "res": [
+     [
+      "Alura: Git e GitHub (8 h)",
+      "https://www.alura.com.br/curso-online-git-github-dominando-controle-versao-codigo",
+      ""
+     ],
+     [
+      "Alura: Python e testes com pytest (8 h)",
+      "https://www.alura.com.br/curso-online-python-tdd-explorando-testes-unitarios",
+      ""
+     ]
+    ]
+   },
+   {
+    "id": "s3",
+    "n": "Semana 3",
+    "t": "Pandas, gráficos e projeto de dados",
+    "ini": "2027-01-04",
+    "fim": "2027-01-10",
+    "h": "≈28 h",
+    "foco": "As bibliotecas de dados que toda vaga de IA assume que você sabe, e um projeto com dados reais.",
+    "top": [
+     "Ler, filtrar, agrupar e tratar dados",
+     "Gráficos de barra, linha e proporção",
+     "Média, mediana e desvio padrão",
+     "Contar uma história com dados"
+    ],
+    "g": [
+     [
+      "s3a",
+      "Curso de Pandas concluído, com certificado",
+      1
+     ],
+     [
+      "s3b",
+      "Curso de Visualização de dados concluído, com certificado",
+      1
+     ],
+     [
+      "s3c",
+      "analise-dados no GitHub: 5 perguntas, 4 gráficos e README",
+      1
+     ],
+     [
+      "s3d",
+      "Usar dados do Banco Central",
+      0
+     ]
+    ],
+    "proj": "analise-dados: análise de dados públicos com pandas e gráficos.",
+    "res": [
+     [
+      "Alura: Pandas, conhecendo a biblioteca (8 h)",
+      "https://www.alura.com.br/curso-online-pandas-conhecendo-biblioteca",
+      ""
+     ],
+     [
+      "Alura: Visualização de dados com Python (14 h)",
+      "https://www.alura.com.br/curso-online-data-visualization-criando-graficos-python",
+      ""
+     ],
+     [
+      "Dados abertos do Banco Central",
+      "https://dadosabertos.bcb.gov.br/",
+      ""
+     ]
+    ]
+   },
+   {
+    "id": "s4",
+    "n": "Semana 4",
+    "t": "Machine learning e LLMs",
+    "ini": "2027-01-11",
+    "fim": "2027-01-15",
+    "h": "≈20 h",
+    "foco": "O primeiro modelo treinado por você e o primeiro LLM rodando no seu PC.",
+    "top": [
+     "Treino, teste e overfitting",
+     "Escolher entre modelos",
+     "Chamar um LLM pelo Python",
+     "Prompts e resposta em JSON"
+    ],
+    "g": [
+     [
+      "s4a",
+      "Curso de Classificação concluído, com certificado",
+      1
+     ],
+     [
+      "s4b",
+      "previsao-precos no GitHub, com o erro médio no README",
+      1
+     ],
+     [
+      "s4c",
+      "Curso de LLMs em Python concluído, com certificado",
+      1
+     ],
+     [
+      "s4d",
+      "Ollama rodando no seu PC",
+      1
+     ]
+    ],
+    "proj": "previsao-precos: seu primeiro modelo de ponta a ponta.",
+    "res": [
+     [
+      "Alura: Classificação com Machine Learning (8 h)",
+      "https://www.alura.com.br/curso-online-classificacao-aprendendo-classificar-dados-machine-learning",
+      ""
+     ],
+     [
+      "Alura: LLMs e OpenAI em aplicações Python (6 h)",
+      "https://www.alura.com.br/curso-online-ai-apps-llms",
+      ""
+     ],
+     [
+      "Alura: Engenharia de Prompt (6 h)",
+      "https://www.alura.com.br/curso-online-engenharia-prompt-criando-prompts-eficazes-ia-generativa",
+      ""
+     ]
+    ]
+   },
+   {
+    "id": "s5",
+    "n": "Reta final",
+    "t": "Primeiro app com LLM",
+    "ini": "2027-01-16",
+    "fim": "2027-01-18",
+    "h": "≈12 h",
+    "foco": "Transformar o LLM em software: resposta validada, API, Docker e medição de acerto.",
+    "top": [
+     "Saída estruturada com Pydantic",
+     "FastAPI",
+     "Docker",
+     "Taxa de acerto"
+    ],
+    "g": [
+     [
+      "s5a",
+      "Curso de Engenharia de Prompt concluído, com certificado",
+      1
+     ],
+     [
+      "s5b",
+      "llm-classificador lê um CSV e grava categoria e sentimento",
+      1
+     ],
+     [
+      "s5c",
+      "Endpoint /classificar funcionando pela página /docs",
+      1
+     ],
+     [
+      "s5d",
+      "API rodando num container Docker",
+      1
+     ],
+     [
+      "s5e",
+      "Taxa de acerto em 30 textos registrada no README",
+      1
+     ],
+     [
+      "s5f",
+      "Autoavaliação do mês nas anotações",
+      1
+     ]
+    ],
+    "proj": "Fechamento: 4 projetos no GitHub (banco-python, analise-dados, previsao-precos, llm-classificador).",
+    "res": [
+     [
+      "FastAPI: Primeiros passos",
+      "https://fastapi.tiangolo.com/pt/tutorial/first-steps/",
+      ""
+     ],
+     [
+      "FastAPI em containers Docker",
+      "https://fastapi.tiangolo.com/pt/deployment/docker/",
+      ""
+     ],
+     [
+      "GitHub: sobre READMEs",
+      "https://docs.github.com/pt/repositories/managing-your-repositorys-settings-and-features/customizing-your-repository/about-readmes",
+      ""
+     ]
+    ]
+   }
+  ],
+  "DAYS": {
+   "2026-12-17": [
+    "Dia 0: escolher a direção",
+    "Hoje é curto: leia a aba Áreas da IA e instale o Python, o VS Code e o Git.",
+    [
+     [
+      "Áreas da IA (neste painel)",
+      "#areas"
+     ],
+     [
+      "Baixar Python",
+      "https://www.python.org/downloads/"
+     ],
+     [
+      "Baixar VS Code",
+      "https://code.visualstudio.com/download"
+     ],
+     [
+      "Baixar Git",
+      "https://git-scm.com/install/"
+     ]
+    ],
+    "Python, VS Code e Git instalados."
+   ],
+   "2026-12-22": [
+    "Python: ambiente e variáveis",
+    "Compre a Alura Plus de 1 ano e entre na plataforma. Curso de Python para dados, módulos 1 e 2: ambiente, variáveis, tipos e operadores. Você já fez o hello world, então vá direto aos exercícios. Resolva 5 problemas simples no Beecrowd.",
+    [
+     [
+      "Pago: Alura Plus de 1 ano",
+      "https://www.alura.com.br/planos-cursos-online"
+     ],
+     [
+      "Alura: Python para dados (20 h)",
+      "https://www.alura.com.br/curso-online-iniciando-data-science-python"
+     ],
+     [
+      "Beecrowd: exercícios",
+      "https://judge.beecrowd.com/pt/"
+     ]
+    ],
+    "fim do módulo 2 (Entendendo variáveis, seus tipos e operadores)."
+   ],
+   "2026-12-23": [
+    "Python: condicionais e repetição",
+    "Módulos 3 e 4: if, elif, else, while e for. Resolva 5 problemas do Beecrowd que usem if e laço. Se travar num assunto, veja a aula do Guanabara sobre ele.",
+    [
+     [
+      "Alura: Python para dados (20 h)",
+      "https://www.alura.com.br/curso-online-iniciando-data-science-python"
+     ],
+     [
+      "Beecrowd: exercícios",
+      "https://judge.beecrowd.com/pt/"
+     ],
+     [
+      "Curso em Vídeo: Python do Guanabara (grátis)",
+      "https://www.youtube.com/playlist?list=PLHz_AreHm4dlKP6QQCekuIPky1CiwmdI6"
+     ]
+    ],
+    "fim do módulo 4 (Aprendendo estruturas de repetição)."
+   ],
+   "2026-12-26": [
+    "Python: listas, dicionários e funções",
+    "Módulos 5 e 6: estruturas de dados, funções e bibliotecas. Mais 5 problemas do Beecrowd.",
+    [
+     [
+      "Alura: Python para dados (20 h)",
+      "https://www.alura.com.br/curso-online-iniciando-data-science-python"
+     ],
+     [
+      "Beecrowd: exercícios",
+      "https://judge.beecrowd.com/pt/"
+     ]
+    ],
+    "fim do módulo 6 (Explorando funções e bibliotecas)."
+   ],
+   "2026-12-27": [
+    "Python: erros e orientação a objetos",
+    "Módulos 7 e 8: tratamento de erros, depuração e classes. Compare com o que você já viu de classes em Java.",
+    [
+     [
+      "Alura: Python para dados (20 h)",
+      "https://www.alura.com.br/curso-online-iniciando-data-science-python"
+     ],
+     [
+      "Python: Classes",
+      "https://docs.python.org/pt-br/3/tutorial/classes.html"
+     ]
+    ],
+    "fim do módulo 8 (Programação orientada a objetos)."
+   ],
+   "2026-12-28": [
+    "Python: projeto do curso",
+    "Módulo 9: o projeto aplicado. Escreva você o código e use a IA só para explicar erros. Termine, baixe o certificado e resolva mais 5 problemas.",
+    [
+     [
+      "Alura: Python para dados (20 h)",
+      "https://www.alura.com.br/curso-online-iniciando-data-science-python"
+     ],
+     [
+      "Beecrowd: exercícios",
+      "https://judge.beecrowd.com/pt/"
+     ]
+    ],
+    "fim do módulo 9, o último, com o certificado baixado e 20 exercícios do Beecrowd feitos no total."
+   ],
+   "2026-12-29": [
+    "Git e GitHub 1",
+    "Módulos 1 a 3: analisar mudanças, organizar o trabalho e manipular versões. Crie o repositório estudos-python com os exercícios da semana.",
+    [
+     [
+      "Alura: Git e GitHub (8 h)",
+      "https://www.alura.com.br/curso-online-git-github-dominando-controle-versao-codigo"
+     ],
+     [
+      "Learn Git Branching (português)",
+      "https://learngitbranching.js.org/?locale=pt_BR"
+     ]
+    ],
+    "fim do módulo 3 (Manipulando as versões)."
+   ],
+   "2026-12-30": [
+    "Git e GitHub 2",
+    "Módulos 4 e 5: gerar entregas e controlar commits. Baixe o certificado e deixe o estudos-python com pelo menos 8 commits pequenos.",
+    [
+     [
+      "Alura: Git e GitHub (8 h)",
+      "https://www.alura.com.br/curso-online-git-github-dominando-controle-versao-codigo"
+     ]
+    ],
+    "fim do módulo 5, o último, com o certificado baixado e os 8 commits no GitHub."
+   ],
+   "2027-01-02": [
+    "banco-python: classes e exceções",
+    "Recrie Conta e ContaCorrente do seu projeto Java em Python, com dataclasses e SaldoInsuficiente como exceção. Crie o repositório banco-python.",
+    [
+     [
+      "Python: Classes",
+      "https://docs.python.org/pt-br/3/tutorial/classes.html"
+     ],
+     [
+      "Python: dataclasses",
+      "https://docs.python.org/pt-br/3/library/dataclasses.html"
+     ],
+     [
+      "Python: Erros e exceções",
+      "https://docs.python.org/pt-br/3/tutorial/errors.html"
+     ]
+    ],
+    "classes Conta e ContaCorrente funcionando, com a exceção de saldo, no GitHub."
+   ],
+   "2027-01-03": [
+    "banco-python: arquivos e testes",
+    "Salve e carregue as contas em JSON. Faça os módulos 1 e 2 do curso (testes automatizados e pytest) e escreva 5 testes para o seu banco. O resto do curso é extra.",
+    [
+     [
+      "Python: Entrada e saída (JSON)",
+      "https://docs.python.org/pt-br/3/tutorial/inputoutput.html"
+     ],
+     [
+      "Alura: Python e testes com pytest (8 h)",
+      "https://www.alura.com.br/curso-online-python-tdd-explorando-testes-unitarios"
+     ]
+    ],
+    "fim do módulo 2 (Pytest) e 5 testes seus passando."
+   ],
+   "2027-01-04": [
+    "Pandas 1",
+    "Módulos 1 e 2: conhecer a base e análise exploratória. Digite tudo num notebook seu.",
+    [
+     [
+      "Alura: Pandas, conhecendo a biblioteca (8 h)",
+      "https://www.alura.com.br/curso-online-pandas-conhecendo-biblioteca"
+     ]
+    ],
+    "fim do módulo 2 (Análise exploratória de dados)."
+   ],
+   "2027-01-05": [
+    "Pandas 2",
+    "Módulos 3 e 4: tratar, filtrar e manipular dados. Baixe o certificado.",
+    [
+     [
+      "Alura: Pandas, conhecendo a biblioteca (8 h)",
+      "https://www.alura.com.br/curso-online-pandas-conhecendo-biblioteca"
+     ]
+    ],
+    "fim do módulo 4, o último, com o certificado baixado."
+   ],
+   "2027-01-06": [
+    "Gráficos 1",
+    "Módulos 1 a 3: o que é visualização de dados e gráficos de barra.",
+    [
+     [
+      "Alura: Visualização de dados com Python (14 h)",
+      "https://www.alura.com.br/curso-online-data-visualization-criando-graficos-python"
+     ]
+    ],
+    "fim do módulo 3 (Agrupando informações com gráfico de barras)."
+   ],
+   "2027-01-07": [
+    "Gráficos 2",
+    "Módulos 4 a 6: gráficos de tempo, tendência central e dispersão. Aqui entram média, mediana e desvio padrão.",
+    [
+     [
+      "Alura: Visualização de dados com Python (14 h)",
+      "https://www.alura.com.br/curso-online-data-visualization-criando-graficos-python"
+     ]
+    ],
+    "fim do módulo 6 (Aplicando medidas de dispersão em gráficos)."
+   ],
+   "2027-01-08": [
+    "Gráficos 3",
+    "Módulos 7 a 10: proporção, acréscimos e múltiplos períodos. Baixe o certificado.",
+    [
+     [
+      "Alura: Visualização de dados com Python (14 h)",
+      "https://www.alura.com.br/curso-online-data-visualization-criando-graficos-python"
+     ]
+    ],
+    "fim do módulo 10, o último, com o certificado baixado."
+   ],
+   "2027-01-09": [
+    "Projeto 1: dados",
+    "Escolha os dados (sugestão: Selic, IPCA e dólar do Banco Central). Carregue com pandas, trate datas e valores faltando, escreva 5 perguntas e responda as 2 primeiras.",
+    [
+     [
+      "Dados abertos do Banco Central",
+      "https://dadosabertos.bcb.gov.br/"
+     ]
+    ],
+    "dados limpos, 5 perguntas escritas e 2 respondidas."
+   ],
+   "2027-01-10": [
+    "Projeto 1: entrega",
+    "Responda as outras 3 perguntas, faça 4 gráficos e escreva o README com as conclusões. Suba tudo para o GitHub.",
+    [
+     [
+      "GitHub: sobre READMEs",
+      "https://docs.github.com/pt/repositories/managing-your-repositorys-settings-and-features/customizing-your-repository/about-readmes"
+     ]
+    ],
+    "5 perguntas respondidas, 4 gráficos e README no GitHub."
+   ],
+   "2027-01-11": [
+    "Primeiro modelo 1",
+    "Módulos 1 e 2: análise exploratória e transformação dos dados para o modelo.",
+    [
+     [
+      "Alura: Classificação com Machine Learning (8 h)",
+      "https://www.alura.com.br/curso-online-classificacao-aprendendo-classificar-dados-machine-learning"
+     ]
+    ],
+    "fim do módulo 2 (Transformação de dados)."
+   ],
+   "2027-01-12": [
+    "Primeiro modelo 2",
+    "Módulos 3 e 4: ajustar e escolher modelos. Baixe o certificado e escreva com suas palavras o que é overfitting.",
+    [
+     [
+      "Alura: Classificação com Machine Learning (8 h)",
+      "https://www.alura.com.br/curso-online-classificacao-aprendendo-classificar-dados-machine-learning"
+     ]
+    ],
+    "fim do módulo 4, o último, com o certificado baixado e sua definição de overfitting escrita."
+   ],
+   "2027-01-13": [
+    "Projeto 2: previsao-precos",
+    "Use os dados de casas do Kaggle para prever preço. O caminho é o mesmo do curso, mas com RandomForestRegressor, porque a resposta é um número. Separe treino e teste, meça o erro médio e publique no GitHub. O site é em inglês: clique em Data para baixar os arquivos, o resto é feito no seu PC.",
+    [
+     [
+      "Dados: Housing Prices no Kaggle",
+      "https://www.kaggle.com/competitions/home-data-for-ml-course"
+     ]
+    ],
+    "modelo treinado, erro médio no README e projeto no GitHub."
+   ],
+   "2027-01-14": [
+    "LLMs em Python",
+    "Curso de LLMs, módulos 1 a 4: chamar um modelo, classificar textos, devolver JSON com Pydantic e ligar funções externas. Para não pagar API, instale o Ollama e aponte a biblioteca da OpenAI para http://localhost:11434/v1. É só trocar o endereço e o nome do modelo.",
+    [
+     [
+      "Alura: LLMs e OpenAI em aplicações Python (6 h)",
+      "https://www.alura.com.br/curso-online-ai-apps-llms"
+     ],
+     [
+      "Baixar Ollama",
+      "https://ollama.com/download"
+     ],
+     [
+      "Ollama com a biblioteca da OpenAI (doc curta, em inglês)",
+      "https://docs.ollama.com/api/openai-compatibility"
+     ]
+    ],
+    "fim do módulo 4 (Integrando funções externas com LLMs)."
+   ],
+   "2027-01-15": [
+    "Ferramentas e prompts",
+    "Módulo 5 do curso de LLMs e certificado. Depois, módulos 1 a 3 de Engenharia de Prompt, testando cada técnica no seu modelo local.",
+    [
+     [
+      "Alura: LLMs e OpenAI em aplicações Python (6 h)",
+      "https://www.alura.com.br/curso-online-ai-apps-llms"
+     ],
+     [
+      "Alura: Engenharia de Prompt (6 h)",
+      "https://www.alura.com.br/curso-online-engenharia-prompt-criando-prompts-eficazes-ia-generativa"
+     ]
+    ],
+    "fim do curso de LLMs (módulo 5), com certificado, e do módulo 3 (Few-Shot Prompt) de Engenharia de Prompt."
+   ],
+   "2027-01-16": [
+    "llm-classificador",
+    "Módulos 4 e 5 de Engenharia de Prompt e certificado. Depois crie o repositório: leia um CSV de textos e grave categoria e sentimento de cada um, em JSON validado com Pydantic.",
+    [
+     [
+      "Alura: Engenharia de Prompt (6 h)",
+      "https://www.alura.com.br/curso-online-engenharia-prompt-criando-prompts-eficazes-ia-generativa"
+     ],
+     [
+      "Alura: LLMs e OpenAI em aplicações Python (6 h)",
+      "https://www.alura.com.br/curso-online-ai-apps-llms"
+     ]
+    ],
+    "fim do módulo 5 de Engenharia de Prompt, com certificado, e o CSV sendo classificado."
+   ],
+   "2027-01-17": [
+    "Virar API e container",
+    "Endpoint POST /classificar com FastAPI, testado pela página /docs. Depois coloque a API num container Docker. Os guias oficiais estão em português.",
+    [
+     [
+      "FastAPI: Primeiros passos",
+      "https://fastapi.tiangolo.com/pt/tutorial/first-steps/"
+     ],
+     [
+      "FastAPI: Corpo da requisição",
+      "https://fastapi.tiangolo.com/pt/tutorial/body/"
+     ],
+     [
+      "FastAPI: Modelo de resposta",
+      "https://fastapi.tiangolo.com/pt/tutorial/response-model/"
+     ],
+     [
+      "FastAPI em containers Docker",
+      "https://fastapi.tiangolo.com/pt/deployment/docker/"
+     ],
+     [
+      "Apoio na Alura: FastAPI e Python (8 h)",
+      "https://www.alura.com.br/curso-online-api-rest-fastapi-bancodedados-python-web"
+     ],
+     [
+      "Apoio na Alura: containers com Docker (8 h)",
+      "https://www.alura.com.br/curso-online-devops-construindo-gerindo-containers-docker"
+     ]
+    ],
+    "a API respondendo dentro do container Docker."
+   ],
+   "2027-01-18": [
+    "Avaliar, entregar e revisar",
+    "Rotule 30 textos à mão e meça a taxa de acerto. Escreva o README, fixe os 4 projetos no perfil, coloque os certificados no LinkedIn e escreva a autoavaliação do mês.",
+    [
+     [
+      "GitHub: sobre READMEs",
+      "https://docs.github.com/pt/repositories/managing-your-repositorys-settings-and-features/customizing-your-repository/about-readmes"
+     ],
+     [
+      "Como fixar projetos no perfil (GitHub Docs)",
+      "https://docs.github.com/pt/account-and-profile/how-tos/profile-customization/pinning-items-to-your-profile"
+     ]
+    ],
+    "taxa de acerto no README, 4 projetos fixados e autoavaliação escrita."
+   ]
+  },
+  "PROJ": {
+   "2027-01-02": "banco-python",
+   "2027-01-03": "banco-python",
+   "2027-01-09": "analise-dados",
+   "2027-01-10": "analise-dados",
+   "2027-01-13": "previsao-precos",
+   "2027-01-16": "llm-classificador",
+   "2027-01-17": "llm-classificador",
+   "2027-01-18": "llm-classificador"
+  },
+  "CERTDAY": {
+   "2026-12-28": "Alura: Python para dados",
+   "2026-12-30": "Alura: Git e GitHub",
+   "2027-01-05": "Alura: Pandas",
+   "2027-01-08": "Alura: Visualização de dados",
+   "2027-01-12": "Alura: Classificação com Machine Learning",
+   "2027-01-15": "Alura: LLMs em aplicações Python",
+   "2027-01-16": "Alura: Engenharia de Prompt"
+  },
+  "OFF": {
+   "2026-12-18": "Descanso",
+   "2026-12-19": "Descanso",
+   "2026-12-20": "Descanso",
+   "2026-12-21": "Descanso",
+   "2026-12-24": "Véspera de Natal",
+   "2026-12-25": "Natal",
+   "2026-12-31": "Véspera de Ano Novo",
+   "2027-01-01": "Ano Novo"
+  }
+ },
+ {
+  "id": "m2",
+  "n": "Mês 2",
+  "t": "Matemática e machine learning de verdade",
+  "ini": "2027-01-19",
+  "fim": "2027-02-15",
+  "W": [
+   {
+    "id": "m2s1",
+    "n": "Semana 1",
+    "t": "Matemática e estatística em português",
+    "ini": "2027-01-19",
+    "fim": "2027-01-24",
+    "h": "≈24 h",
+    "foco": "Levar a matemática do ensino médio ao que o ML usa, antes do curso do Andrew Ng.",
+    "top": [
+     "Vetores e funções",
+     "Derivadas e gradiente",
+     "Tendência e variação dos dados"
+    ],
+    "g": [
+     [
+      "m2s1a",
+      "Matemática para Data Science concluído, com certificado",
+      1
+     ],
+     [
+      "m2s1b",
+      "Estatística, resumindo e analisando dados, concluído, com certificado",
+      1
+     ],
+     [
+      "m2s1c",
+      "Uma página de anotações por curso, com suas palavras",
+      1
+     ]
+    ],
+    "proj": "Sem projeto: semana de base.",
+    "res": [
+     [
+      "Alura: Matemática para Data Science (14 h)",
+      "https://www.alura.com.br/curso-online-matematica-data-science-construindo-base",
+      ""
+     ],
+     [
+      "Alura: Estatística, resumindo e analisando dados (10 h)",
+      "https://www.alura.com.br/curso-online-estatistica-python-resumindo-analisando-dados",
+      ""
+     ]
+    ]
+   },
+   {
+    "id": "m2s2",
+    "n": "Semana 2",
+    "t": "Probabilidade, testes e NumPy",
+    "ini": "2027-01-25",
+    "fim": "2027-01-30",
+    "h": "≈24 h",
+    "foco": "Fechar a estatística e o NumPy, para começar o Andrew Ng já sabendo a base em português.",
+    "top": [
+     "Distribuições e amostragem",
+     "Intervalo de confiança e testes",
+     "Arrays e operações com NumPy"
+    ],
+    "g": [
+     [
+      "m2s2a",
+      "Probabilidade e amostragem concluído, com certificado",
+      1
+     ],
+     [
+      "m2s2b",
+      "Testes estatísticos concluído, com certificado",
+      1
+     ],
+     [
+      "m2s2c",
+      "NumPy concluído, com certificado",
+      1
+     ]
+    ],
+    "proj": "Sem projeto novo.",
+    "res": [
+     [
+      "Alura: Estatística, probabilidade e amostragem (10 h)",
+      "https://www.alura.com.br/curso-online-estatistica-probabilidade-e-amostragem",
+      ""
+     ],
+     [
+      "Alura: Testes estatísticos com Python (6 h)",
+      "https://www.alura.com.br/curso-online-data-science-introducao-a-testes-estatisticos-com-python",
+      ""
+     ],
+     [
+      "Alura: NumPy (8 h)",
+      "https://www.alura.com.br/curso-online-numpy-analise-numerica-eficiente-pythons",
+      ""
+     ],
+     [
+      "Khan Academy: Estatística e probabilidade",
+      "https://pt.khanacademy.org/math/statistics-probability",
+      ""
+     ]
+    ]
+   },
+   {
+    "id": "m2s3",
+    "n": "Semana 3",
+    "t": "Regressão, classificação e redes neurais",
+    "ini": "2027-01-31",
+    "fim": "2027-02-11",
+    "h": "≈40 h (8 e 9 de folga)",
+    "foco": "Os fundamentos de ML pela fonte mais respeitada. O ritmo é menor aqui, porque o curso é em inglês.",
+    "top": [
+     "Regressão com várias variáveis",
+     "Classificação e regularização",
+     "Redes neurais"
+    ],
+    "g": [
+     [
+      "m2s3a",
+      "Andrew Ng, curso 1 concluído, com certificado",
+      1
+     ],
+     [
+      "m2s3b",
+      "Andrew Ng, curso 2: semana 1 completa",
+      1
+     ],
+     [
+      "m2s3c",
+      "Currículo de uma página em PDF",
+      1
+     ]
+    ],
+    "proj": "Sem projeto novo: monte o currículo e comece a aplicar para estágios.",
+    "res": [
+     [
+      "Coursera: Andrew Ng, curso 1 (em inglês)",
+      "https://www.coursera.org/learn/machine-learning",
+      ""
+     ],
+     [
+      "Coursera: Andrew Ng, curso 2 (em inglês)",
+      "https://www.coursera.org/learn/advanced-learning-algorithms",
+      ""
+     ]
+    ]
+   },
+   {
+    "id": "m2s4",
+    "n": "Semana 4",
+    "t": "Projeto risco de crédito",
+    "ini": "2027-02-12",
+    "fim": "2027-02-15",
+    "h": "≈16 h",
+    "foco": "Um projeto com cara de banco: prever inadimplência, medir direito e servir como API.",
+    "top": [
+     "Dados desbalanceados",
+     "Validação cruzada, AUC, precisão e recall",
+     "Ajuste de hiperparâmetros",
+     "FastAPI e Docker"
+    ],
+    "g": [
+     [
+      "m2s4a",
+      "risco-credito no GitHub, com AUC medida por validação cruzada e README",
+      1
+     ],
+     [
+      "m2s4b",
+      "Endpoint /prever rodando em Docker",
+      1
+     ],
+     [
+      "m2s4c",
+      "Autoavaliação do mês nas anotações",
+      1
+     ],
+     [
+      "m2s4d",
+      "Enviar o resultado na competição do Kaggle",
+      0
+     ]
+    ],
+    "proj": "risco-credito: modelo de inadimplência servido como API.",
+    "res": [
+     [
+      "Dados: Give Me Some Credit no Kaggle",
+      "https://www.kaggle.com/competitions/GiveMeSomeCredit",
+      ""
+     ],
+     [
+      "Apoio na Alura: validação de modelos e métricas (8 h)",
+      "https://www.alura.com.br/curso-online-classificacao-validacao-modelos-metricas-avaliacao",
+      ""
+     ],
+     [
+      "Apoio na Alura: otimizando modelos (8 h)",
+      "https://www.alura.com.br/curso-online-classificacao-otimizando-modelos-machine-learning",
+      ""
+     ]
+    ]
+   }
+  ],
+  "DAYS": {
+   "2027-01-19": [
+    "Matemática 1",
+    "Módulos 1 e 2: operações, conjuntos e lógica. Boa parte você viu no ensino médio, então vá rápido.",
+    [
+     [
+      "Alura: Matemática para Data Science (14 h)",
+      "https://www.alura.com.br/curso-online-matematica-data-science-construindo-base"
+     ]
+    ],
+    "fim do módulo 2 (Conjuntos e lógica)."
+   ],
+   "2027-01-20": [
+    "Matemática 2: vetores",
+    "Módulo 3: álgebra linear e vetores. É como todo modelo enxerga os dados.",
+    [
+     [
+      "Alura: Matemática para Data Science (14 h)",
+      "https://www.alura.com.br/curso-online-matematica-data-science-construindo-base"
+     ]
+    ],
+    "fim do módulo 3 (Álgebra linear e vetores)."
+   ],
+   "2027-01-21": [
+    "Matemática 3: funções",
+    "Módulo 4: funções e modelagem matemática.",
+    [
+     [
+      "Alura: Matemática para Data Science (14 h)",
+      "https://www.alura.com.br/curso-online-matematica-data-science-construindo-base"
+     ]
+    ],
+    "fim do módulo 4 (Funções e modelagem matemática)."
+   ],
+   "2027-01-22": [
+    "Matemática 4: derivadas",
+    "Módulo 5: limites, derivadas e gradientes. O gradiente é o motor de todo treino de modelo. Baixe o certificado e faça o módulo 1 de Estatística.",
+    [
+     [
+      "Alura: Matemática para Data Science (14 h)",
+      "https://www.alura.com.br/curso-online-matematica-data-science-construindo-base"
+     ],
+     [
+      "Alura: Estatística, resumindo e analisando dados (10 h)",
+      "https://www.alura.com.br/curso-online-estatistica-python-resumindo-analisando-dados"
+     ]
+    ],
+    "fim do módulo 5 de Matemática, com certificado, e do módulo 1 (Entendendo os dados) de Estatística."
+   ],
+   "2027-01-23": [
+    "Estatística 1",
+    "Módulos 2 e 3: perfil do público e tendência dos dados.",
+    [
+     [
+      "Alura: Estatística, resumindo e analisando dados (10 h)",
+      "https://www.alura.com.br/curso-online-estatistica-python-resumindo-analisando-dados"
+     ]
+    ],
+    "fim do módulo 3 (Analisando a tendência dos dados)."
+   ],
+   "2027-01-24": [
+    "Estatística 2",
+    "Módulos 4 e 5: variação dos dados. Baixe o certificado.",
+    [
+     [
+      "Alura: Estatística, resumindo e analisando dados (10 h)",
+      "https://www.alura.com.br/curso-online-estatistica-python-resumindo-analisando-dados"
+     ]
+    ],
+    "fim do módulo 5, o último, com o certificado baixado."
+   ],
+   "2027-01-25": [
+    "Probabilidade 1",
+    "Módulos 1 a 3: distribuições binomial, de Poisson e normal.",
+    [
+     [
+      "Alura: Estatística, probabilidade e amostragem (10 h)",
+      "https://www.alura.com.br/curso-online-estatistica-probabilidade-e-amostragem"
+     ],
+     [
+      "Khan Academy: Estatística e probabilidade",
+      "https://pt.khanacademy.org/math/statistics-probability"
+     ]
+    ],
+    "fim do módulo 3 (Distribuição normal)."
+   ],
+   "2027-01-26": [
+    "Probabilidade 2",
+    "Módulos 4 e 5: amostragem, nível e intervalo de confiança.",
+    [
+     [
+      "Alura: Estatística, probabilidade e amostragem (10 h)",
+      "https://www.alura.com.br/curso-online-estatistica-probabilidade-e-amostragem"
+     ],
+     [
+      "Khan Academy: Estatística e probabilidade",
+      "https://pt.khanacademy.org/math/statistics-probability"
+     ]
+    ],
+    "fim do módulo 5 (Nível e intervalo de confiança)."
+   ],
+   "2027-01-27": [
+    "Probabilidade 3 e testes",
+    "Módulos 6 e 7: tamanho da amostra e projeto final. Baixe o certificado e faça o módulo 1 de testes estatísticos.",
+    [
+     [
+      "Alura: Estatística, probabilidade e amostragem (10 h)",
+      "https://www.alura.com.br/curso-online-estatistica-probabilidade-e-amostragem"
+     ],
+     [
+      "Alura: Testes estatísticos com Python (6 h)",
+      "https://www.alura.com.br/curso-online-data-science-introducao-a-testes-estatisticos-com-python"
+     ]
+    ],
+    "fim do módulo 7 de Probabilidade, com certificado, e do módulo 1 de Testes estatísticos."
+   ],
+   "2027-01-28": [
+    "Testes estatísticos",
+    "Módulos 2 a 6: quantis, testes com uma e duas amostras, normalidade. Baixe o certificado. Escreva uma folha de resumo da matemática e da estatística.",
+    [
+     [
+      "Alura: Testes estatísticos com Python (6 h)",
+      "https://www.alura.com.br/curso-online-data-science-introducao-a-testes-estatisticos-com-python"
+     ]
+    ],
+    "fim do módulo 6, o último, com o certificado baixado e a folha de resumo pronta."
+   ],
+   "2027-01-29": [
+    "NumPy 1",
+    "Módulos 1 e 2: conhecer a biblioteca e explorar os dados. Os laboratórios do Andrew Ng usam NumPy o tempo todo.",
+    [
+     [
+      "Alura: NumPy (8 h)",
+      "https://www.alura.com.br/curso-online-numpy-analise-numerica-eficiente-pythons"
+     ]
+    ],
+    "fim do módulo 2 (Exploração dos dados)."
+   ],
+   "2027-01-30": [
+    "NumPy 2",
+    "Módulos 3 e 4: operações entre arrays e números aleatórios. Baixe o certificado.",
+    [
+     [
+      "Alura: NumPy (8 h)",
+      "https://www.alura.com.br/curso-online-numpy-analise-numerica-eficiente-pythons"
+     ]
+    ],
+    "fim do módulo 4, o último, com o certificado baixado."
+   ],
+   "2027-01-31": [
+    "Andrew Ng: começar",
+    "Assine o Coursera Plus só por 1 mês. É o único curso em inglês do plano. Ligue a legenda em português se ela aparecer na lista de idiomas. Curso 1, semana 1: o que é ML e regressão linear.",
+    [
+     [
+      "Pago: assinar o Coursera Plus por 1 mês",
+      "https://www.coursera.org/courseraplus"
+     ],
+     [
+      "Coursera: Andrew Ng, curso 1 (em inglês)",
+      "https://www.coursera.org/learn/machine-learning"
+     ],
+     [
+      "Página da especialização do Andrew Ng",
+      "https://www.coursera.org/specializations/machine-learning-introduction"
+     ]
+    ],
+    "semana 1, até a função de custo da regressão linear."
+   ],
+   "2027-02-01": [
+    "Andrew Ng: gradiente descendente",
+    "Curso 1, fim da semana 1: função de custo, gradiente descendente e taxa de aprendizado. Você já viu o gradiente em português no dia 22/01.",
+    [
+     [
+      "Coursera: Andrew Ng, curso 1 (em inglês)",
+      "https://www.coursera.org/learn/machine-learning"
+     ]
+    ],
+    "fim da semana 1, com os testes feitos."
+   ],
+   "2027-02-02": [
+    "Regressão com várias variáveis 1",
+    "Curso 1, semana 2: regressão múltipla e vetorização.",
+    [
+     [
+      "Coursera: Andrew Ng, curso 1 (em inglês)",
+      "https://www.coursera.org/learn/machine-learning"
+     ]
+    ],
+    "semana 2, até o fim da parte de vetorização."
+   ],
+   "2027-02-03": [
+    "Regressão com várias variáveis 2",
+    "Curso 1, fim da semana 2: escala das variáveis e o laboratório avaliado.",
+    [
+     [
+      "Coursera: Andrew Ng, curso 1 (em inglês)",
+      "https://www.coursera.org/learn/machine-learning"
+     ]
+    ],
+    "fim da semana 2, com o laboratório avaliado entregue."
+   ],
+   "2027-02-04": [
+    "Classificação 1",
+    "Curso 1, semana 3: regressão logística e fronteira de decisão.",
+    [
+     [
+      "Coursera: Andrew Ng, curso 1 (em inglês)",
+      "https://www.coursera.org/learn/machine-learning"
+     ]
+    ],
+    "semana 3, até o fim da função de custo da regressão logística."
+   ],
+   "2027-02-05": [
+    "Classificação 2",
+    "Curso 1, fim da semana 3: overfitting, regularização e o laboratório avaliado. Baixe o certificado.",
+    [
+     [
+      "Coursera: Andrew Ng, curso 1 (em inglês)",
+      "https://www.coursera.org/learn/machine-learning"
+     ]
+    ],
+    "fim da semana 3, com o laboratório avaliado entregue e o certificado baixado. Os laboratórios opcionais podem ficar para depois."
+   ],
+   "2027-02-06": [
+    "Currículo e primeiras candidaturas",
+    "Monte um currículo de uma página com os 4 projetos e os certificados. Procure 5 vagas de estágio em dados ou IA e anote os requisitos que se repetem.",
+    [
+     [
+      "Como fixar projetos no perfil (GitHub Docs)",
+      "https://docs.github.com/pt/account-and-profile/how-tos/profile-customization/pinning-items-to-your-profile"
+     ]
+    ],
+    "currículo em PDF e lista de requisitos de 5 vagas."
+   ],
+   "2027-02-07": [
+    "Redes neurais 1",
+    "Curso 2, semana 1, primeira metade: como uma rede neural faz previsões.",
+    [
+     [
+      "Coursera: Andrew Ng, curso 2 (em inglês)",
+      "https://www.coursera.org/learn/advanced-learning-algorithms"
+     ]
+    ],
+    "semana 1 do curso 2, até o fim da parte de previsão com redes neurais."
+   ],
+   "2027-02-10": [
+    "Redes neurais 2",
+    "Curso 2, fim da semana 1: implementação e laboratório avaliado.",
+    [
+     [
+      "Coursera: Andrew Ng, curso 2 (em inglês)",
+      "https://www.coursera.org/learn/advanced-learning-algorithms"
+     ]
+    ],
+    "fim da semana 1 do curso 2, com o laboratório avaliado entregue."
+   ],
+   "2027-02-11": [
+    "Treinar redes neurais",
+    "Curso 2, semana 2, primeira metade: treino e funções de ativação.",
+    [
+     [
+      "Coursera: Andrew Ng, curso 2 (em inglês)",
+      "https://www.coursera.org/learn/advanced-learning-algorithms"
+     ]
+    ],
+    "semana 2 do curso 2, até o fim da parte de funções de ativação."
+   ],
+   "2027-02-12": [
+    "Risco de crédito: dados",
+    "Baixe os dados de inadimplência no Kaggle (aba Data). Explore com pandas: valores faltando, valores estranhos e desbalanceamento.",
+    [
+     [
+      "Dados: Give Me Some Credit no Kaggle",
+      "https://www.kaggle.com/competitions/GiveMeSomeCredit"
+     ]
+    ],
+    "notebook de exploração pronto e no GitHub."
+   ],
+   "2027-02-13": [
+    "Risco de crédito: modelo e métricas",
+    "Regressão logística como base e random forest para comparar. Meça a AUC com validação cruzada. O curso de apoio explica as métricas em português: use os módulos de que precisar.",
+    [
+     [
+      "Apoio na Alura: validação de modelos e métricas (8 h)",
+      "https://www.alura.com.br/curso-online-classificacao-validacao-modelos-metricas-avaliacao"
+     ]
+    ],
+    "AUC dos dois modelos medida com validação cruzada."
+   ],
+   "2027-02-14": [
+    "Risco de crédito: ajuste",
+    "Busca em grade e busca aleatória para melhorar o modelo. Escolha o limite de decisão pensando no custo de errar.",
+    [
+     [
+      "Apoio na Alura: otimizando modelos (8 h)",
+      "https://www.alura.com.br/curso-online-classificacao-otimizando-modelos-machine-learning"
+     ]
+    ],
+    "melhor modelo escolhido e limite de decisão justificado."
+   ],
+   "2027-02-15": [
+    "Risco de crédito: API e entrega",
+    "Endpoint /prever com FastAPI, Docker e README com resultados e decisões. Escreva a autoavaliação do mês.",
+    [
+     [
+      "FastAPI: Primeiros passos",
+      "https://fastapi.tiangolo.com/pt/tutorial/first-steps/"
+     ],
+     [
+      "FastAPI em containers Docker",
+      "https://fastapi.tiangolo.com/pt/deployment/docker/"
+     ],
+     [
+      "GitHub: sobre READMEs",
+      "https://docs.github.com/pt/repositories/managing-your-repositorys-settings-and-features/customizing-your-repository/about-readmes"
+     ]
+    ],
+    "API em Docker, README pronto e autoavaliação escrita."
+   ]
+  },
+  "PROJ": {
+   "2027-02-12": "risco-credito",
+   "2027-02-13": "risco-credito",
+   "2027-02-14": "risco-credito",
+   "2027-02-15": "risco-credito"
+  },
+  "CERTDAY": {
+   "2027-01-22": "Alura: Matemática para Data Science",
+   "2027-01-24": "Alura: Estatística, resumindo e analisando dados",
+   "2027-01-27": "Alura: Probabilidade e amostragem",
+   "2027-01-28": "Alura: Testes estatísticos",
+   "2027-01-30": "Alura: NumPy",
+   "2027-02-05": "Coursera: Supervised Machine Learning (Stanford e DeepLearning.AI)"
+  },
+  "OFF": {
+   "2027-02-08": "Carnaval",
+   "2027-02-09": "Carnaval"
+  }
+ },
+ {
+  "id": "m3",
+  "n": "Mês 3",
+  "t": "Deep learning com PyTorch",
+  "ini": "2027-02-16",
+  "fim": "2027-03-15",
+  "W": [
+   {
+    "id": "m3s1",
+    "n": "Semana 1",
+    "t": "Andrew Ng: redes e árvores",
+    "ini": "2027-02-16",
+    "fim": "2027-02-20",
+    "h": "≈20 h",
+    "foco": "Fechar o segundo curso da especialização.",
+    "top": [
+     "Viés e variância",
+     "Análise de erro",
+     "Árvores, random forest e XGBoost"
+    ],
+    "g": [
+     [
+      "m3s1a",
+      "Andrew Ng, curso 2 concluído, com certificado",
+      1
+     ]
+    ],
+    "proj": "Sem projeto novo: laboratórios do curso.",
+    "res": [
+     [
+      "Coursera: Andrew Ng, curso 2 (em inglês)",
+      "https://www.coursera.org/learn/advanced-learning-algorithms",
+      ""
+     ]
+    ]
+   },
+   {
+    "id": "m3s2",
+    "n": "Semana 2",
+    "t": "Fechar o certificado de Stanford",
+    "ini": "2027-02-21",
+    "fim": "2027-02-27",
+    "h": "≈28 h",
+    "foco": "Terminar a especialização dentro do único mês pago de Coursera.",
+    "top": [
+     "k-means e anomalias",
+     "Sistemas de recomendação",
+     "Aprendizado por reforço (noção)"
+    ],
+    "g": [
+     [
+      "m3s2a",
+      "Certificado da Machine Learning Specialization no LinkedIn",
+      1
+     ],
+     [
+      "m3s2b",
+      "Coursera Plus cancelado",
+      1
+     ]
+    ],
+    "proj": "Sem projeto novo: laboratórios do curso.",
+    "res": [
+     [
+      "Coursera: Andrew Ng, curso 3 (em inglês)",
+      "https://www.coursera.org/learn/unsupervised-learning-recommenders-reinforcement-learning",
+      ""
+     ],
+     [
+      "Página da especialização do Andrew Ng",
+      "https://www.coursera.org/specializations/machine-learning-introduction",
+      ""
+     ]
+    ]
+   },
+   {
+    "id": "m3s3",
+    "n": "Semana 3",
+    "t": "PyTorch e transformers",
+    "ini": "2027-02-28",
+    "fim": "2027-03-07",
+    "h": "≈32 h",
+    "foco": "De volta ao português: o framework que o mercado de IA usa, até construir um mini GPT.",
+    "top": [
+     "Redes neurais em PyTorch",
+     "Ciclo de treino",
+     "Atenção e transformers"
+    ],
+    "g": [
+     [
+      "m3s3a",
+      "PyTorch, detecção de fraudes, concluído, com certificado",
+      1
+     ],
+     [
+      "m3s3b",
+      "Treinando uma rede neural concluído, com certificado",
+      1
+     ],
+     [
+      "m3s3c",
+      "Transformers com PyTorch concluído, com certificado",
+      1
+     ],
+     [
+      "m3s3d",
+      "mini-gpt no GitHub, gerando texto em português",
+      1
+     ]
+    ],
+    "proj": "mini-gpt: um GPT pequeno treinado por você com textos em português.",
+    "res": [
+     [
+      "Alura: PyTorch, detecção de fraudes (8 h)",
+      "https://www.alura.com.br/curso-online-pytorch-redes-neurais",
+      ""
+     ],
+     [
+      "Alura: Treinando uma rede neural com PyTorch (8 h)",
+      "https://www.alura.com.br/curso-online-treinando-rede-neural-pytorch",
+      ""
+     ],
+     [
+      "Alura: Transformers com PyTorch (10 h)",
+      "https://www.alura.com.br/curso-online-pytorch-transformers",
+      ""
+     ]
+    ]
+   },
+   {
+    "id": "m3s4",
+    "n": "Semana 4",
+    "t": "Hugging Face e o primeiro ajuste de modelo",
+    "ini": "2027-03-08",
+    "fim": "2027-03-15",
+    "h": "≈32 h",
+    "foco": "Usar modelos prontos e ajustar um modelo em português na sua placa de vídeo.",
+    "top": [
+     "Modelos prontos da Hugging Face",
+     "Transferência de aprendizado",
+     "Acurácia e F1"
+    ],
+    "g": [
+     [
+      "m3s4a",
+      "Os 2 cursos de Hugging Face concluídos, com certificado",
+      1
+     ],
+     [
+      "m3s4b",
+      "sentimento-ptbr no GitHub, com acurácia medida e README",
+      1
+     ],
+     [
+      "m3s4c",
+      "Autoavaliação do mês nas anotações",
+      1
+     ],
+     [
+      "m3s4d",
+      "Publicar o modelo no Hugging Face Hub",
+      0
+     ]
+    ],
+    "proj": "sentimento-ptbr: ajuste de um BERT em português para classificar avaliações.",
+    "res": [
+     [
+      "Alura: Hugging Face, explorando modelos de IA (10 h)",
+      "https://www.alura.com.br/curso-online-hugging-face-explorando-aplicando-solucoes-modelos-ia",
+      ""
+     ],
+     [
+      "Alura: Hugging Face, transferindo aprendizado (8 h)",
+      "https://www.alura.com.br/curso-online-hugging-face-transferindo-aprendizado-modelos-nlp",
+      ""
+     ],
+     [
+      "BERTimbau (BERT em português)",
+      "https://huggingface.co/neuralmind/bert-base-portuguese-cased",
+      ""
+     ]
+    ]
+   }
+  ],
+  "DAYS": {
+   "2027-02-16": [
+    "Andrew Ng: treinar redes",
+    "Curso 2, fim da semana 2: classificação com várias classes e laboratório avaliado.",
+    [
+     [
+      "Coursera: Andrew Ng, curso 2 (em inglês)",
+      "https://www.coursera.org/learn/advanced-learning-algorithms"
+     ]
+    ],
+    "fim da semana 2 do curso 2, com o laboratório avaliado entregue."
+   ],
+   "2027-02-17": [
+    "Andrew Ng: melhorar um modelo 1",
+    "Curso 2, semana 3: viés, variância e curvas de aprendizado.",
+    [
+     [
+      "Coursera: Andrew Ng, curso 2 (em inglês)",
+      "https://www.coursera.org/learn/advanced-learning-algorithms"
+     ]
+    ],
+    "semana 3 do curso 2, até o fim da parte de viés e variância."
+   ],
+   "2027-02-18": [
+    "Andrew Ng: melhorar um modelo 2",
+    "Curso 2, fim da semana 3: análise de erro e laboratório avaliado.",
+    [
+     [
+      "Coursera: Andrew Ng, curso 2 (em inglês)",
+      "https://www.coursera.org/learn/advanced-learning-algorithms"
+     ]
+    ],
+    "fim da semana 3 do curso 2, com o laboratório avaliado entregue."
+   ],
+   "2027-02-19": [
+    "Andrew Ng: árvores 1",
+    "Curso 2, semana 4: árvores de decisão e entropia.",
+    [
+     [
+      "Coursera: Andrew Ng, curso 2 (em inglês)",
+      "https://www.coursera.org/learn/advanced-learning-algorithms"
+     ]
+    ],
+    "semana 4 do curso 2, até o fim da parte de árvores de decisão."
+   ],
+   "2027-02-20": [
+    "Andrew Ng: árvores 2",
+    "Curso 2, fim da semana 4: random forest e XGBoost. Baixe o certificado.",
+    [
+     [
+      "Coursera: Andrew Ng, curso 2 (em inglês)",
+      "https://www.coursera.org/learn/advanced-learning-algorithms"
+     ]
+    ],
+    "fim da semana 4 do curso 2, com o certificado baixado."
+   ],
+   "2027-02-21": [
+    "Andrew Ng: sem rótulos 1",
+    "Curso 3, semana 1: k-means.",
+    [
+     [
+      "Coursera: Andrew Ng, curso 3 (em inglês)",
+      "https://www.coursera.org/learn/unsupervised-learning-recommenders-reinforcement-learning"
+     ]
+    ],
+    "semana 1 do curso 3, até o fim do k-means."
+   ],
+   "2027-02-22": [
+    "Andrew Ng: sem rótulos 2",
+    "Curso 3, fim da semana 1: detecção de anomalias e laboratórios.",
+    [
+     [
+      "Coursera: Andrew Ng, curso 3 (em inglês)",
+      "https://www.coursera.org/learn/unsupervised-learning-recommenders-reinforcement-learning"
+     ]
+    ],
+    "fim da semana 1 do curso 3, com os laboratórios avaliados entregues."
+   ],
+   "2027-02-23": [
+    "Andrew Ng: recomendação 1",
+    "Curso 3, semana 2: filtragem colaborativa.",
+    [
+     [
+      "Coursera: Andrew Ng, curso 3 (em inglês)",
+      "https://www.coursera.org/learn/unsupervised-learning-recommenders-reinforcement-learning"
+     ]
+    ],
+    "semana 2 do curso 3, até o fim da filtragem colaborativa."
+   ],
+   "2027-02-24": [
+    "Andrew Ng: recomendação 2",
+    "Curso 3, fim da semana 2: recomendação por conteúdo e laboratórios.",
+    [
+     [
+      "Coursera: Andrew Ng, curso 3 (em inglês)",
+      "https://www.coursera.org/learn/unsupervised-learning-recommenders-reinforcement-learning"
+     ]
+    ],
+    "fim da semana 2 do curso 3, com os laboratórios avaliados entregues."
+   ],
+   "2027-02-25": [
+    "Andrew Ng: reforço",
+    "Curso 3, semana 3: estados, recompensas e equação de Bellman.",
+    [
+     [
+      "Coursera: Andrew Ng, curso 3 (em inglês)",
+      "https://www.coursera.org/learn/unsupervised-learning-recommenders-reinforcement-learning"
+     ]
+    ],
+    "semana 3 do curso 3, até o fim da equação de Bellman."
+   ],
+   "2027-02-26": [
+    "Andrew Ng: fechar a especialização",
+    "Laboratório final. Baixe o certificado do curso 3 e o da especialização e coloque no LinkedIn.",
+    [
+     [
+      "Coursera: Andrew Ng, curso 3 (em inglês)",
+      "https://www.coursera.org/learn/unsupervised-learning-recommenders-reinforcement-learning"
+     ],
+     [
+      "Página da especialização do Andrew Ng",
+      "https://www.coursera.org/specializations/machine-learning-introduction"
+     ]
+    ],
+    "fim do curso 3, com o certificado da especialização no LinkedIn."
+   ],
+   "2027-02-27": [
+    "Folga do Andrew Ng e cancelamento",
+    "Use o dia para terminar o que faltou. Cancele o Coursera hoje: a assinatura renova perto do fim do mês, confira a data exata na sua conta.",
+    [
+     [
+      "Coursera Plus: gerenciar e cancelar",
+      "https://www.coursera.org/courseraplus"
+     ],
+     [
+      "Coursera: Andrew Ng, curso 3 (em inglês)",
+      "https://www.coursera.org/learn/unsupervised-learning-recommenders-reinforcement-learning"
+     ]
+    ],
+    "nada pendente no curso e a assinatura cancelada."
+   ],
+   "2027-02-28": [
+    "PyTorch: redes neurais 1",
+    "Módulos 1 a 3: tensores, perceptron e arquitetura de redes. Instale o PyTorch com suporte à sua placa de vídeo.",
+    [
+     [
+      "Alura: PyTorch, detecção de fraudes (8 h)",
+      "https://www.alura.com.br/curso-online-pytorch-redes-neurais"
+     ]
+    ],
+    "fim do módulo 3 (Arquitetura de Redes Neurais Profundas)."
+   ],
+   "2027-03-01": [
+    "PyTorch: redes neurais 2",
+    "Módulos 4 e 5: treinar, avaliar e regularizar um detector de fraudes. Baixe o certificado.",
+    [
+     [
+      "Alura: PyTorch, detecção de fraudes (8 h)",
+      "https://www.alura.com.br/curso-online-pytorch-redes-neurais"
+     ]
+    ],
+    "fim do módulo 5, o último, com o certificado baixado."
+   ],
+   "2027-03-02": [
+    "PyTorch: ciclo de treino 1",
+    "Módulos 1 a 3: funções de perda, otimização e taxa de aprendizado.",
+    [
+     [
+      "Alura: Treinando uma rede neural com PyTorch (8 h)",
+      "https://www.alura.com.br/curso-online-treinando-rede-neural-pytorch"
+     ]
+    ],
+    "fim do módulo 3 (Otimizando uma rede em PyTorch)."
+   ],
+   "2027-03-03": [
+    "PyTorch: ciclo de treino 2",
+    "Módulos 4 e 5: DataLoader, datasets e validação. Baixe o certificado.",
+    [
+     [
+      "Alura: Treinando uma rede neural com PyTorch (8 h)",
+      "https://www.alura.com.br/curso-online-treinando-rede-neural-pytorch"
+     ]
+    ],
+    "fim do módulo 5, o último, com o certificado baixado."
+   ],
+   "2027-03-04": [
+    "Transformers 1",
+    "Módulos 1 e 2: preparar os dados, tokenização e codificação posicional.",
+    [
+     [
+      "Alura: Transformers com PyTorch (10 h)",
+      "https://www.alura.com.br/curso-online-pytorch-transformers"
+     ]
+    ],
+    "fim do módulo 2 (Tokenização e Codificação Posicional)."
+   ],
+   "2027-03-05": [
+    "Transformers 2",
+    "Módulos 3 e 4: atenção e modelos autorregressivos. É assim que um GPT funciona por dentro.",
+    [
+     [
+      "Alura: Transformers com PyTorch (10 h)",
+      "https://www.alura.com.br/curso-online-pytorch-transformers"
+     ]
+    ],
+    "fim do módulo 4 (Modelo Auto-Regressivo em Ação)."
+   ],
+   "2027-03-06": [
+    "Transformers 3 e mini-gpt",
+    "Módulo 5. Baixe o certificado e crie o repositório mini-gpt com o modelo do curso.",
+    [
+     [
+      "Alura: Transformers com PyTorch (10 h)",
+      "https://www.alura.com.br/curso-online-pytorch-transformers"
+     ]
+    ],
+    "fim do módulo 5, o último, com o certificado baixado e o repositório mini-gpt criado."
+   ],
+   "2027-03-07": [
+    "mini-gpt: treinar e entregar",
+    "Treine o seu modelo com textos em português na placa de vídeo. Escreva o README explicando cada peça com suas palavras.",
+    [
+     [
+      "Alura: Transformers com PyTorch (10 h)",
+      "https://www.alura.com.br/curso-online-pytorch-transformers"
+     ],
+     [
+      "GitHub: sobre READMEs",
+      "https://docs.github.com/pt/repositories/managing-your-repositorys-settings-and-features/customizing-your-repository/about-readmes"
+     ]
+    ],
+    "mini-gpt gerando texto em português e README no GitHub."
+   ],
+   "2027-03-08": [
+    "Hugging Face 1",
+    "Módulos 1 e 2: analisar sentimentos e categorizar produtos com modelos prontos.",
+    [
+     [
+      "Alura: Hugging Face, explorando modelos de IA (10 h)",
+      "https://www.alura.com.br/curso-online-hugging-face-explorando-aplicando-solucoes-modelos-ia"
+     ],
+     [
+      "Hugging Face: curso de LLMs, capítulo 1 em português",
+      "https://huggingface.co/learn/llm-course/pt/chapter1/1"
+     ]
+    ],
+    "fim do módulo 2 (Categorizando produtos)."
+   ],
+   "2027-03-09": [
+    "Hugging Face 2",
+    "Módulos 3 e 4: imagens e perguntas e respostas.",
+    [
+     [
+      "Alura: Hugging Face, explorando modelos de IA (10 h)",
+      "https://www.alura.com.br/curso-online-hugging-face-explorando-aplicando-solucoes-modelos-ia"
+     ]
+    ],
+    "fim do módulo 4 (Respondendo perguntas)."
+   ],
+   "2027-03-10": [
+    "Hugging Face 3",
+    "Módulos 5 e 6: chatbot com interface. Baixe o certificado e faça o módulo 1 do curso de transferência de aprendizado.",
+    [
+     [
+      "Alura: Hugging Face, explorando modelos de IA (10 h)",
+      "https://www.alura.com.br/curso-online-hugging-face-explorando-aplicando-solucoes-modelos-ia"
+     ],
+     [
+      "Alura: Hugging Face, transferindo aprendizado (8 h)",
+      "https://www.alura.com.br/curso-online-hugging-face-transferindo-aprendizado-modelos-nlp"
+     ]
+    ],
+    "fim do módulo 6 do primeiro curso, com certificado, e do módulo 1 de Transferindo aprendizado."
+   ],
+   "2027-03-11": [
+    "Ajustar um modelo 1",
+    "Módulos 2 e 3: preparar os dados de texto e adaptá-los ao modelo.",
+    [
+     [
+      "Alura: Hugging Face, transferindo aprendizado (8 h)",
+      "https://www.alura.com.br/curso-online-hugging-face-transferindo-aprendizado-modelos-nlp"
+     ]
+    ],
+    "fim do módulo 3 (Ajustando dados para o modelo)."
+   ],
+   "2027-03-12": [
+    "Ajustar um modelo 2",
+    "Módulos 4 e 5: transferir o aprendizado e colocar em produção. Baixe o certificado.",
+    [
+     [
+      "Alura: Hugging Face, transferindo aprendizado (8 h)",
+      "https://www.alura.com.br/curso-online-hugging-face-transferindo-aprendizado-modelos-nlp"
+     ]
+    ],
+    "fim do módulo 5, o último, com o certificado baixado."
+   ],
+   "2027-03-13": [
+    "sentimento-ptbr: dados e modelo",
+    "Escolha um conjunto de avaliações em português e ajuste o BERTimbau na sua placa de vídeo.",
+    [
+     [
+      "BERTimbau (BERT em português)",
+      "https://huggingface.co/neuralmind/bert-base-portuguese-cased"
+     ]
+    ],
+    "primeiro treino completo rodado na placa de vídeo."
+   ],
+   "2027-03-14": [
+    "Currículo e candidaturas",
+    "Adicione o certificado de Stanford e os projetos mini-gpt e risco-credito. Envie 5 candidaturas.",
+    [
+     [
+      "Como fixar projetos no perfil (GitHub Docs)",
+      "https://docs.github.com/pt/account-and-profile/how-tos/profile-customization/pinning-items-to-your-profile"
+     ]
+    ],
+    "currículo atualizado e 5 candidaturas enviadas."
+   ],
+   "2027-03-15": [
+    "sentimento-ptbr: avaliação e entrega",
+    "Meça acurácia e F1, compare com o llm-classificador do mês 1, escreva o README e a autoavaliação do mês.",
+    [
+     [
+      "GitHub: sobre READMEs",
+      "https://docs.github.com/pt/repositories/managing-your-repositorys-settings-and-features/customizing-your-repository/about-readmes"
+     ]
+    ],
+    "acurácia e F1 no README e autoavaliação escrita."
+   ]
+  },
+  "PROJ": {
+   "2027-03-06": "mini-gpt",
+   "2027-03-07": "mini-gpt",
+   "2027-03-13": "sentimento-ptbr",
+   "2027-03-15": "sentimento-ptbr"
+  },
+  "CERTDAY": {
+   "2027-02-20": "Coursera: Advanced Learning Algorithms (Stanford e DeepLearning.AI)",
+   "2027-02-26": "Coursera: Machine Learning Specialization (Stanford e DeepLearning.AI)",
+   "2027-03-01": "Alura: PyTorch, detecção de fraudes",
+   "2027-03-03": "Alura: Treinando uma rede neural com PyTorch",
+   "2027-03-06": "Alura: Transformers com PyTorch",
+   "2027-03-10": "Alura: Hugging Face, explorando modelos de IA",
+   "2027-03-12": "Alura: Hugging Face, transferindo aprendizado"
+  },
+  "OFF": {}
+ },
+ {
+  "id": "m4",
+  "n": "Mês 4",
+  "t": "Apps com LLM e RAG",
+  "ini": "2027-03-16",
+  "fim": "2027-04-15",
+  "W": [
+   {
+    "id": "m4s1",
+    "n": "Semana 1",
+    "t": "Imagens e fine-tuning",
+    "ini": "2027-03-16",
+    "fim": "2027-03-22",
+    "h": "≈28 h",
+    "foco": "Completar a base de deep learning e aprender a ajustar modelos no seu próprio PC.",
+    "top": [
+     "Redes convolucionais",
+     "LoRA e QLoRA",
+     "Quantização"
+    ],
+    "g": [
+     [
+      "m4s1a",
+      "Redes convolucionais concluído, com certificado",
+      1
+     ],
+     [
+      "m4s1b",
+      "Fine-tuning e quantização concluído, com certificado",
+      1
+     ],
+     [
+      "m4s1c",
+      "sentimento-ptbr refeito com LoRA e comparado",
+      1
+     ]
+    ],
+    "proj": "sentimento-ptbr ganha uma segunda versão, com LoRA.",
+    "res": [
+     [
+      "Alura: Redes convolucionais com PyTorch (10 h)",
+      "https://www.alura.com.br/curso-online-cnn-redes-neurais-convolucionais-deep-learning-pytorch",
+      ""
+     ],
+     [
+      "Alura: Fine-tuning e quantização de modelos de linguagem (10 h)",
+      "https://www.alura.com.br/curso-online-fine-tuning-ia",
+      ""
+     ]
+    ]
+   },
+   {
+    "id": "m4s2",
+    "n": "Semana 2",
+    "t": "APIs de LLM",
+    "ini": "2027-03-23",
+    "fim": "2027-03-30",
+    "h": "≈28 h (26 de folga)",
+    "foco": "Construir com os modelos do mercado: prompts, ferramentas e saídas estruturadas.",
+    "top": [
+     "Gemini e Claude por API",
+     "Custos e tokens",
+     "Tool calling",
+     "LangChain"
+    ],
+    "g": [
+     [
+      "m4s2a",
+      "Curso de Gemini e Python concluído, com certificado",
+      1
+     ],
+     [
+      "m4s2b",
+      "Curso de Claude e Python concluído, com certificado",
+      1
+     ],
+     [
+      "m4s2c",
+      "Script em que o LLM chama uma função sua",
+      1
+     ],
+     [
+      "m4s2d",
+      "Curso de Gemini e LangChain concluído, com certificado",
+      1
+     ]
+    ],
+    "proj": "Sem projeto novo: scripts no estudos-python.",
+    "res": [
+     [
+      "Alura: Gemini e Python, ferramentas com a API (8 h)",
+      "https://www.alura.com.br/curso-online-gemini-python-criando-ferramentas-api",
+      ""
+     ],
+     [
+      "Alura: Claude e Python, assistentes com a API (8 h)",
+      "https://www.alura.com.br/curso-online-claude-python-desenvolva-assistentes-api-anthropic",
+      ""
+     ],
+     [
+      "Alura: Gemini e LangChain, orquestrando LLMs (8 h)",
+      "https://www.alura.com.br/curso-online-python-gemini-orquestrando-llms-langchain",
+      ""
+     ]
+    ]
+   },
+   {
+    "id": "m4s3",
+    "n": "Semana 3",
+    "t": "RAG",
+    "ini": "2027-03-31",
+    "fim": "2027-04-06",
+    "h": "≈28 h",
+    "foco": "A técnica citada em 36% das vagas: fazer o LLM responder com base nos seus documentos.",
+    "top": [
+     "Embeddings e semelhança",
+     "Trechos de documentos",
+     "Banco vetorial",
+     "Avaliar um RAG"
+    ],
+    "g": [
+     [
+      "m4s3a",
+      "Arquiteturas RAG concluído, com certificado",
+      1
+     ],
+     [
+      "m4s3b",
+      "rag-copom responde citando a ata",
+      1
+     ],
+     [
+      "m4s3c",
+      "20 perguntas de teste e taxa de acerto no README",
+      1
+     ]
+    ],
+    "proj": "rag-copom: pergunte sobre as atas do Copom e receba a resposta com a fonte.",
+    "res": [
+     [
+      "Alura: Arquiteturas RAG com LLMs (8 h)",
+      "https://www.alura.com.br/curso-online-langchain-chatbots-rag",
+      ""
+     ],
+     [
+      "Dados abertos do Banco Central",
+      "https://dadosabertos.bcb.gov.br/",
+      ""
+     ],
+     [
+      "pgvector (doc em inglês, use só o começo)",
+      "https://github.com/pgvector/pgvector",
+      ""
+     ]
+    ]
+   },
+   {
+    "id": "m4s4",
+    "n": "Semana 4",
+    "t": "RAG avançado e candidaturas",
+    "ini": "2027-04-07",
+    "fim": "2027-04-15",
+    "h": "≈36 h",
+    "foco": "Melhorar o RAG com medição e deixar o projeto com cara de portfólio.",
+    "top": [
+     "RAG avançado",
+     "Reordenar trechos",
+     "Busca híbrida"
+    ],
+    "g": [
+     [
+      "m4s4a",
+      "Técnicas avançadas de RAG concluído, com certificado",
+      1
+     ],
+     [
+      "m4s4b",
+      "README do rag-copom com arquitetura, avaliação e limitações",
+      1
+     ],
+     [
+      "m4s4c",
+      "Pelo menos 5 candidaturas enviadas",
+      1
+     ],
+     [
+      "m4s4d",
+      "Autoavaliação do mês nas anotações",
+      1
+     ]
+    ],
+    "proj": "rag-copom pronto para mostrar.",
+    "res": [
+     [
+      "Alura: Técnicas avançadas de RAG (10 h)",
+      "https://www.alura.com.br/curso-online-langchain-rag-avancado",
+      ""
+     ],
+     [
+      "GitHub: sobre READMEs",
+      "https://docs.github.com/pt/repositories/managing-your-repositorys-settings-and-features/customizing-your-repository/about-readmes",
+      ""
+     ]
+    ]
+   }
+  ],
+  "DAYS": {
+   "2027-03-16": [
+    "Redes para imagens 1",
+    "Módulos 1 a 3: conceitos gerais e convolução em 1 e 2 dimensões.",
+    [
+     [
+      "Alura: Redes convolucionais com PyTorch (10 h)",
+      "https://www.alura.com.br/curso-online-cnn-redes-neurais-convolucionais-deep-learning-pytorch"
+     ]
+    ],
+    "fim do módulo 3 (Convolução 2D)."
+   ],
+   "2027-03-17": [
+    "Redes para imagens 2",
+    "Módulos 4 e 5: camada convolucional e outras camadas no PyTorch.",
+    [
+     [
+      "Alura: Redes convolucionais com PyTorch (10 h)",
+      "https://www.alura.com.br/curso-online-cnn-redes-neurais-convolucionais-deep-learning-pytorch"
+     ]
+    ],
+    "fim do módulo 5 (Outras camadas no PyTorch)."
+   ],
+   "2027-03-18": [
+    "Redes para imagens 3",
+    "Módulo 6: estratégias de treino. Baixe o certificado e aplique o que viu num notebook seu.",
+    [
+     [
+      "Alura: Redes convolucionais com PyTorch (10 h)",
+      "https://www.alura.com.br/curso-online-cnn-redes-neurais-convolucionais-deep-learning-pytorch"
+     ]
+    ],
+    "fim do módulo 6, o último, com o certificado baixado."
+   ],
+   "2027-03-19": [
+    "Fine-tuning 1",
+    "Módulo 1: panorama e dados do projeto do curso.",
+    [
+     [
+      "Alura: Fine-tuning e quantização de modelos de linguagem (10 h)",
+      "https://www.alura.com.br/curso-online-fine-tuning-ia"
+     ]
+    ],
+    "fim do módulo 1 (Panorama e dataset do projeto)."
+   ],
+   "2027-03-20": [
+    "Fine-tuning 2: LoRA",
+    "Módulo 2: ajuste com LoRA: treinar só uma pequena parte do modelo, o que cabe no seu PC.",
+    [
+     [
+      "Alura: Fine-tuning e quantização de modelos de linguagem (10 h)",
+      "https://www.alura.com.br/curso-online-fine-tuning-ia"
+     ]
+    ],
+    "fim do módulo 2 (Fine-tuning com LoRA)."
+   ],
+   "2027-03-21": [
+    "Fine-tuning 3: QLoRA",
+    "Módulos 3 a 5: quantização, QLoRA e publicação no Hugging Face. Baixe o certificado.",
+    [
+     [
+      "Alura: Fine-tuning e quantização de modelos de linguagem (10 h)",
+      "https://www.alura.com.br/curso-online-fine-tuning-ia"
+     ]
+    ],
+    "fim do módulo 5, o último, com o certificado baixado."
+   ],
+   "2027-03-22": [
+    "Fine-tuning no seu projeto",
+    "Refaça o sentimento-ptbr com LoRA e compare acurácia, tempo e memória com a versão anterior.",
+    [
+     [
+      "Alura: Fine-tuning e quantização de modelos de linguagem (10 h)",
+      "https://www.alura.com.br/curso-online-fine-tuning-ia"
+     ]
+    ],
+    "tabela com acurácia, tempo e memória das duas versões no README."
+   ],
+   "2027-03-23": [
+    "API do Gemini 1",
+    "Módulos 1 a 3: AI Studio, modelo multimodal e engenharia de prompt. Crie uma chave na camada grátis.",
+    [
+     [
+      "Alura: Gemini e Python, ferramentas com a API (8 h)",
+      "https://www.alura.com.br/curso-online-gemini-python-criando-ferramentas-api"
+     ]
+    ],
+    "fim do módulo 3 (Engenharia de prompt)."
+   ],
+   "2027-03-24": [
+    "API do Gemini 2",
+    "Módulos 4 e 5: custos, tokens, análise de sentimentos e tratamento de erros. Baixe o certificado.",
+    [
+     [
+      "Alura: Gemini e Python, ferramentas com a API (8 h)",
+      "https://www.alura.com.br/curso-online-gemini-python-criando-ferramentas-api"
+     ]
+    ],
+    "fim do módulo 5, o último, com o certificado baixado."
+   ],
+   "2027-03-25": [
+    "API do Claude 1",
+    "Módulos 1 e 2: console, API e modelos de prompt. A API do Claude é paga por uso: assista às aulas e, se não quiser gastar, faça os exercícios com o Gemini.",
+    [
+     [
+      "Alura: Claude e Python, assistentes com a API (8 h)",
+      "https://www.alura.com.br/curso-online-claude-python-desenvolva-assistentes-api-anthropic"
+     ]
+    ],
+    "fim do módulo 2 (Prompt Engineering e Prompt Template)."
+   ],
+   "2027-03-27": [
+    "API do Claude 2",
+    "Módulos 3 a 5: custos, erros e análise de fraudes. Baixe o certificado.",
+    [
+     [
+      "Alura: Claude e Python, assistentes com a API (8 h)",
+      "https://www.alura.com.br/curso-online-claude-python-desenvolva-assistentes-api-anthropic"
+     ]
+    ],
+    "fim do módulo 5, o último, com o certificado baixado."
+   ],
+   "2027-03-28": [
+    "Tool calling",
+    "Faça o LLM chamar uma função sua que busca a Selic do dia no Banco Central. É a base dos agentes.",
+    [
+     [
+      "Dados abertos do Banco Central",
+      "https://dadosabertos.bcb.gov.br/"
+     ],
+     [
+      "Alura: Gemini e Python, ferramentas com a API (8 h)",
+      "https://www.alura.com.br/curso-online-gemini-python-criando-ferramentas-api"
+     ]
+    ],
+    "o LLM responde a Selic do dia usando a sua função."
+   ],
+   "2027-03-29": [
+    "LangChain 1",
+    "Módulos 1 a 3: primeiros passos, modelos de prompt e saída estruturada.",
+    [
+     [
+      "Alura: Gemini e LangChain, orquestrando LLMs (8 h)",
+      "https://www.alura.com.br/curso-online-python-gemini-orquestrando-llms-langchain"
+     ]
+    ],
+    "fim do módulo 3 (Estruturando saídas)."
+   ],
+   "2027-03-30": [
+    "LangChain 2",
+    "Módulos 4 e 5: agentes orquestradores e ferramentas. Baixe o certificado.",
+    [
+     [
+      "Alura: Gemini e LangChain, orquestrando LLMs (8 h)",
+      "https://www.alura.com.br/curso-online-python-gemini-orquestrando-llms-langchain"
+     ]
+    ],
+    "fim do módulo 5, o último, com o certificado baixado."
+   ],
+   "2027-03-31": [
+    "RAG 1",
+    "Módulos 1 a 3: por que usar RAG, a arquitetura, embeddings e semelhança entre textos.",
+    [
+     [
+      "Alura: Arquiteturas RAG com LLMs (8 h)",
+      "https://www.alura.com.br/curso-online-langchain-chatbots-rag"
+     ]
+    ],
+    "fim do módulo 3 (Embeddings e Similaridade Semântica)."
+   ],
+   "2027-04-01": [
+    "RAG 2",
+    "Módulos 4 a 6: quebrar documentos em trechos, banco vetorial e o pipeline completo. Baixe o certificado.",
+    [
+     [
+      "Alura: Arquiteturas RAG com LLMs (8 h)",
+      "https://www.alura.com.br/curso-online-langchain-chatbots-rag"
+     ]
+    ],
+    "fim do módulo 6, o último, com o certificado baixado."
+   ],
+   "2027-04-02": [
+    "rag-copom: documentos",
+    "Baixe as atas do Copom no site do Banco Central, extraia o texto e quebre em trechos com data e reunião.",
+    [
+     [
+      "Dados abertos do Banco Central",
+      "https://dadosabertos.bcb.gov.br/"
+     ]
+    ],
+    "atas baixadas e quebradas em trechos com data e reunião."
+   ],
+   "2027-04-03": [
+    "rag-copom: pgvector",
+    "PostgreSQL com pgvector em Docker. Grave os embeddings e faça buscas.",
+    [
+     [
+      "pgvector (doc em inglês, use só o começo)",
+      "https://github.com/pgvector/pgvector"
+     ]
+    ],
+    "busca no pgvector devolvendo trechos certos."
+   ],
+   "2027-04-04": [
+    "rag-copom: resposta com fonte",
+    "Monte o prompt com os trechos encontrados e exija a citação da ata. Trate perguntas que os documentos não respondem.",
+    [
+     [
+      "Alura: Arquiteturas RAG com LLMs (8 h)",
+      "https://www.alura.com.br/curso-online-langchain-chatbots-rag"
+     ]
+    ],
+    "resposta com a citação da ata."
+   ],
+   "2027-04-05": [
+    "rag-copom: avaliação",
+    "Escreva 20 perguntas com a resposta esperada, meça os acertos, ajuste os trechos e meça de novo.",
+    [
+     [
+      "Alura: Arquiteturas RAG com LLMs (8 h)",
+      "https://www.alura.com.br/curso-online-langchain-chatbots-rag"
+     ]
+    ],
+    "taxa de acerto das 20 perguntas anotada antes e depois do ajuste."
+   ],
+   "2027-04-06": [
+    "rag-copom: API",
+    "Endpoint /perguntar com FastAPI e docker compose (API e Postgres).",
+    [
+     [
+      "FastAPI: Primeiros passos",
+      "https://fastapi.tiangolo.com/pt/tutorial/first-steps/"
+     ],
+     [
+      "FastAPI em containers Docker",
+      "https://fastapi.tiangolo.com/pt/deployment/docker/"
+     ]
+    ],
+    "API e banco subindo com um só comando."
+   ],
+   "2027-04-07": [
+    "rag-copom: README e demo",
+    "README com diagrama, números da avaliação e como rodar. Grave um GIF curto.",
+    [
+     [
+      "GitHub: sobre READMEs",
+      "https://docs.github.com/pt/repositories/managing-your-repositorys-settings-and-features/customizing-your-repository/about-readmes"
+     ]
+    ],
+    "README com diagrama e GIF no GitHub."
+   ],
+   "2027-04-08": [
+    "RAG avançado 1",
+    "Módulos 1 e 2: rever o RAG e entender o banco vetorial a fundo.",
+    [
+     [
+      "Alura: Técnicas avançadas de RAG (10 h)",
+      "https://www.alura.com.br/curso-online-langchain-rag-avancado"
+     ]
+    ],
+    "fim do módulo 2 (Entendendo o vectorstore)."
+   ],
+   "2027-04-09": [
+    "RAG avançado 2",
+    "Módulo 3: consultas melhores e modelos locais com Ollama.",
+    [
+     [
+      "Alura: Técnicas avançadas de RAG (10 h)",
+      "https://www.alura.com.br/curso-online-langchain-rag-avancado"
+     ]
+    ],
+    "fim do módulo 3 (Querys e Ollama)."
+   ],
+   "2027-04-10": [
+    "RAG avançado 3",
+    "Módulo 4: validação. Baixe o certificado.",
+    [
+     [
+      "Alura: Técnicas avançadas de RAG (10 h)",
+      "https://www.alura.com.br/curso-online-langchain-rag-avancado"
+     ]
+    ],
+    "fim do módulo 4, o último, com o certificado baixado."
+   ],
+   "2027-04-11": [
+    "Currículo e candidaturas",
+    "Atualize o currículo e o LinkedIn com o rag-copom e os certificados. Envie 5 candidaturas para estágio.",
+    [
+     [
+      "Como fixar projetos no perfil (GitHub Docs)",
+      "https://docs.github.com/pt/account-and-profile/how-tos/profile-customization/pinning-items-to-your-profile"
+     ]
+    ],
+    "5 candidaturas enviadas."
+   ],
+   "2027-04-12": [
+    "Local ou API?",
+    "Refaça o llm-classificador do mês 1 usando a API do Gemini e compare qualidade e custo com o modelo local.",
+    [
+     [
+      "Alura: Gemini e Python, ferramentas com a API (8 h)",
+      "https://www.alura.com.br/curso-online-gemini-python-criando-ferramentas-api"
+     ]
+    ],
+    "tabela de qualidade e custo no README."
+   ],
+   "2027-04-13": [
+    "rag-copom: reordenar trechos",
+    "Busque mais trechos e peça ao LLM para reordenar do mais útil ao menos útil. Meça se a taxa de acerto subiu.",
+    [
+     [
+      "Alura: Técnicas avançadas de RAG (10 h)",
+      "https://www.alura.com.br/curso-online-langchain-rag-avancado"
+     ]
+    ],
+    "taxa de acerto medida com a reordenação."
+   ],
+   "2027-04-14": [
+    "rag-copom: busca híbrida",
+    "Combine busca por palavra-chave do Postgres com busca vetorial. Meça de novo.",
+    [
+     [
+      "pgvector (doc em inglês, use só o começo)",
+      "https://github.com/pgvector/pgvector"
+     ]
+    ],
+    "taxa de acerto medida com a busca híbrida."
+   ],
+   "2027-04-15": [
+    "Revisão do mês",
+    "Reveja o que travou, atualize o README do rag-copom com os novos números e escreva a autoavaliação.",
+    [
+     [
+      "GitHub: sobre READMEs",
+      "https://docs.github.com/pt/repositories/managing-your-repositorys-settings-and-features/customizing-your-repository/about-readmes"
+     ]
+    ],
+    "README atualizado e autoavaliação escrita."
+   ]
+  },
+  "PROJ": {
+   "2027-03-22": "sentimento-ptbr",
+   "2027-04-02": "rag-copom",
+   "2027-04-03": "rag-copom",
+   "2027-04-04": "rag-copom",
+   "2027-04-05": "rag-copom",
+   "2027-04-06": "rag-copom",
+   "2027-04-07": "rag-copom",
+   "2027-04-12": "llm-classificador",
+   "2027-04-13": "rag-copom",
+   "2027-04-14": "rag-copom",
+   "2027-04-15": "rag-copom"
+  },
+  "CERTDAY": {
+   "2027-03-18": "Alura: Redes convolucionais com PyTorch",
+   "2027-03-21": "Alura: Fine-tuning e quantização",
+   "2027-03-24": "Alura: Gemini e Python",
+   "2027-03-27": "Alura: Claude e Python",
+   "2027-03-30": "Alura: Gemini e LangChain",
+   "2027-04-01": "Alura: Arquiteturas RAG com LLMs",
+   "2027-04-10": "Alura: Técnicas avançadas de RAG"
+  },
+  "OFF": {
+   "2027-03-26": "Sexta-feira Santa"
+  }
+ },
+ {
+  "id": "m5",
+  "n": "Mês 5",
+  "t": "Agentes e MCP",
+  "ini": "2027-04-16",
+  "fim": "2027-05-15",
+  "W": [
+   {
+    "id": "m5s1",
+    "n": "Semana 1",
+    "t": "Primeiros agentes",
+    "ini": "2027-04-16",
+    "fim": "2027-04-23",
+    "h": "≈28 h (21 de folga)",
+    "foco": "Sair do chatbot e fazer o LLM usar ferramentas e tomar decisões.",
+    "top": [
+     "Ferramentas",
+     "Contexto e memória",
+     "Sistemas multiagentes"
+    ],
+    "g": [
+     [
+      "m5s1a",
+      "LangChain, desenvolva agentes, concluído, com certificado",
+      1
+     ],
+     [
+      "m5s1b",
+      "Assistentes conversacionais concluído, com certificado",
+      1
+     ],
+     [
+      "m5s1c",
+      "Google ADK concluído, com certificado",
+      1
+     ]
+    ],
+    "proj": "Um assistente do curso adaptado para um tema seu.",
+    "res": [
+     [
+      "Alura: LangChain, desenvolva agentes (8 h)",
+      "https://www.alura.com.br/curso-online-langchain-desenvolva-agentes-inteligencia-artificial",
+      ""
+     ],
+     [
+      "Alura: Assistentes conversacionais com LangChain (8 h)",
+      "https://www.alura.com.br/curso-online-langchain-agente-ia",
+      ""
+     ],
+     [
+      "Alura: Google ADK, orquestrando agentes (8 h)",
+      "https://www.alura.com.br/curso-online-google-adk-agents",
+      ""
+     ]
+    ]
+   },
+   {
+    "id": "m5s2",
+    "n": "Semana 2",
+    "t": "LangGraph e MCP",
+    "ini": "2027-04-24",
+    "fim": "2027-04-30",
+    "h": "≈28 h",
+    "foco": "As ferramentas de agentes que o mercado cita.",
+    "top": [
+     "Grafos de estados",
+     "Aprovação humana",
+     "MCP e A2A"
+    ],
+    "g": [
+     [
+      "m5s2a",
+      "LangGraph concluído, com certificado",
+      1
+     ],
+     [
+      "m5s2b",
+      "Protocolos de agentes concluído, com certificado",
+      1
+     ],
+     [
+      "m5s2c",
+      "Um servidor MCP seu, em Python",
+      1
+     ]
+    ],
+    "proj": "Peças do projeto do mês.",
+    "res": [
+     [
+      "Alura: LangGraph, agentes e multiagentes (10 h)",
+      "https://www.alura.com.br/curso-online-langgraph-multiagentes",
+      ""
+     ],
+     [
+      "Alura: Protocolos de agentes: MCP e A2A (12 h)",
+      "https://www.alura.com.br/curso-online-protocolos-agentes-inteligentes",
+      ""
+     ]
+    ]
+   },
+   {
+    "id": "m5s3",
+    "n": "Semana 3",
+    "t": "Projeto guiado e SQL",
+    "ini": "2027-05-01",
+    "fim": "2027-05-08",
+    "h": "≈28 h (1º de folga)",
+    "foco": "Juntar as peças num projeto guiado e firmar o SQL, que toda vaga de dados pede.",
+    "top": [
+     "Estrutura de projeto com LLM",
+     "Monitoramento",
+     "Consultas e agregação em SQL"
+    ],
+    "g": [
+     [
+      "m5s3a",
+      "Projeto de Agentes Inteligentes concluído, com certificado",
+      1
+     ],
+     [
+      "m5s3b",
+      "Um agente simples sem framework",
+      1
+     ],
+     [
+      "m5s3c",
+      "Curso de SQL concluído, com certificado",
+      1
+     ]
+    ],
+    "proj": "Peças do projeto do mês.",
+    "res": [
+     [
+      "Alura: Projeto de Agentes Inteligentes (6 h)",
+      "https://www.alura.com.br/curso-online-projeto-agente-inteligente",
+      ""
+     ],
+     [
+      "Alura: SQL, consultas e manipulação de dados (14 h)",
+      "https://www.alura.com.br/curso-online-sqlite-aprendendo-construir-instrucoes-consultas",
+      ""
+     ]
+    ]
+   },
+   {
+    "id": "m5s4",
+    "n": "Semana 4",
+    "t": "Projeto agente-financeiro",
+    "ini": "2027-05-09",
+    "fim": "2027-05-15",
+    "h": "≈28 h",
+    "foco": "Um agente que pesquisa indicadores do Banco Central, consulta as atas do Copom e escreve um resumo.",
+    "top": [
+     "Ferramentas que chamam APIs reais",
+     "RAG e dados juntos",
+     "Avaliação e limites"
+    ],
+    "g": [
+     [
+      "m5s4a",
+      "agente-financeiro no GitHub, respondendo com fontes",
+      1
+     ],
+     [
+      "m5s4b",
+      "10 tarefas de teste com resultado no README",
+      1
+     ],
+     [
+      "m5s4c",
+      "Recusa pedidos fora do tema e não inventa números",
+      1
+     ],
+     [
+      "m5s4d",
+      "Autoavaliação do mês nas anotações",
+      1
+     ]
+    ],
+    "proj": "agente-financeiro: agente com ferramentas, RAG e MCP.",
+    "res": [
+     [
+      "Dados abertos do Banco Central",
+      "https://dadosabertos.bcb.gov.br/",
+      ""
+     ],
+     [
+      "Alura: LangGraph, agentes e multiagentes (10 h)",
+      "https://www.alura.com.br/curso-online-langgraph-multiagentes",
+      ""
+     ],
+     [
+      "Alura: Protocolos de agentes: MCP e A2A (12 h)",
+      "https://www.alura.com.br/curso-online-protocolos-agentes-inteligentes",
+      ""
+     ]
+    ]
+   }
+  ],
+  "DAYS": {
+   "2027-04-16": [
+    "Agentes com LangChain 1",
+    "Módulos 1 e 2: fundamentos, ambiente e a primeira ferramenta.",
+    [
+     [
+      "Alura: LangChain, desenvolva agentes (8 h)",
+      "https://www.alura.com.br/curso-online-langchain-desenvolva-agentes-inteligencia-artificial"
+     ]
+    ],
+    "fim do módulo 2."
+   ],
+   "2027-04-17": [
+    "Agentes com LangChain 2",
+    "Módulos 3 e 4: vários agentes e ferramentas com dados de fontes diferentes. Baixe o certificado.",
+    [
+     [
+      "Alura: LangChain, desenvolva agentes (8 h)",
+      "https://www.alura.com.br/curso-online-langchain-desenvolva-agentes-inteligencia-artificial"
+     ]
+    ],
+    "fim do módulo 4, o último, com o certificado baixado."
+   ],
+   "2027-04-18": [
+    "Assistentes conversacionais 1",
+    "Módulos 1 a 3: engenharia de IA, fundamentos de LangGraph e gerenciamento de contexto.",
+    [
+     [
+      "Alura: Assistentes conversacionais com LangChain (8 h)",
+      "https://www.alura.com.br/curso-online-langchain-agente-ia"
+     ]
+    ],
+    "fim do módulo 3 (Gerenciamento de Contexto)."
+   ],
+   "2027-04-19": [
+    "Assistentes conversacionais 2",
+    "Módulos 4 e 5: middlewares, segurança, avaliação e monitoramento. Baixe o certificado.",
+    [
+     [
+      "Alura: Assistentes conversacionais com LangChain (8 h)",
+      "https://www.alura.com.br/curso-online-langchain-agente-ia"
+     ]
+    ],
+    "fim do módulo 5, o último, com o certificado baixado."
+   ],
+   "2027-04-20": [
+    "Assistente com o seu tema",
+    "Adapte o assistente do curso para responder sobre um tema financeiro. Escreva o código sem copiar a aula.",
+    [
+     [
+      "Alura: Assistentes conversacionais com LangChain (8 h)",
+      "https://www.alura.com.br/curso-online-langchain-agente-ia"
+     ]
+    ],
+    "assistente respondendo 5 perguntas do seu tema."
+   ],
+   "2027-04-22": [
+    "Google ADK 1",
+    "Módulos 1 a 3: primeiros passos, agentes com ferramentas e sistemas multiagentes.",
+    [
+     [
+      "Alura: Google ADK, orquestrando agentes (8 h)",
+      "https://www.alura.com.br/curso-online-google-adk-agents"
+     ]
+    ],
+    "fim do módulo 3 (Sistemas multiagentes)."
+   ],
+   "2027-04-23": [
+    "Google ADK 2",
+    "Módulos 4 e 5: estado, memória e avaliação de agentes. Baixe o certificado.",
+    [
+     [
+      "Alura: Google ADK, orquestrando agentes (8 h)",
+      "https://www.alura.com.br/curso-online-google-adk-agents"
+     ]
+    ],
+    "fim do módulo 5, o último, com o certificado baixado."
+   ],
+   "2027-04-24": [
+    "LangGraph 1",
+    "Módulos 1 a 3: funções, componentes e tipos de busca.",
+    [
+     [
+      "Alura: LangGraph, agentes e multiagentes (10 h)",
+      "https://www.alura.com.br/curso-online-langgraph-multiagentes"
+     ]
+    ],
+    "fim do módulo 3 (Tipos de busca)."
+   ],
+   "2027-04-25": [
+    "LangGraph 2",
+    "Módulos 4 e 5: guardar o estado e pedir aprovação humana antes de agir.",
+    [
+     [
+      "Alura: LangGraph, agentes e multiagentes (10 h)",
+      "https://www.alura.com.br/curso-online-langgraph-multiagentes"
+     ]
+    ],
+    "fim do módulo 5 (Human in the Loop)."
+   ],
+   "2027-04-26": [
+    "LangGraph 3",
+    "Módulos 6 a 8: orquestrar agentes e terminar o projeto do curso. Baixe o certificado.",
+    [
+     [
+      "Alura: LangGraph, agentes e multiagentes (10 h)",
+      "https://www.alura.com.br/curso-online-langgraph-multiagentes"
+     ]
+    ],
+    "fim do módulo 8, o último, com o certificado baixado."
+   ],
+   "2027-04-27": [
+    "MCP 1",
+    "Módulos 1 e 2: sistemas multiagente e integração de agentes com A2A.",
+    [
+     [
+      "Alura: Protocolos de agentes: MCP e A2A (12 h)",
+      "https://www.alura.com.br/curso-online-protocolos-agentes-inteligentes"
+     ]
+    ],
+    "fim do módulo 2 (Integração de agentes com A2A)."
+   ],
+   "2027-04-28": [
+    "MCP 2",
+    "Módulo 3: Model Context Protocol na prática: como um agente descobre e usa ferramentas de fora.",
+    [
+     [
+      "Alura: Protocolos de agentes: MCP e A2A (12 h)",
+      "https://www.alura.com.br/curso-online-protocolos-agentes-inteligentes"
+     ]
+    ],
+    "fim do módulo 3 (Model Context Protocol na prática)."
+   ],
+   "2027-04-29": [
+    "MCP 3",
+    "Módulos 4 e 5: comunicação em tempo real e Backend for Agents. Baixe o certificado.",
+    [
+     [
+      "Alura: Protocolos de agentes: MCP e A2A (12 h)",
+      "https://www.alura.com.br/curso-online-protocolos-agentes-inteligentes"
+     ]
+    ],
+    "fim do módulo 5, o último, com o certificado baixado."
+   ],
+   "2027-04-30": [
+    "Seu servidor MCP",
+    "Crie um servidor MCP em Python que oferece a busca do rag-copom como ferramenta.",
+    [
+     [
+      "Alura: Protocolos de agentes: MCP e A2A (12 h)",
+      "https://www.alura.com.br/curso-online-protocolos-agentes-inteligentes"
+     ]
+    ],
+    "um agente consegue chamar a busca pelo seu servidor."
+   ],
+   "2027-05-02": [
+    "Projeto de agentes 1",
+    "Módulos 1 e 2: estrutura do projeto, prompts, embeddings e RAG.",
+    [
+     [
+      "Alura: Projeto de Agentes Inteligentes (6 h)",
+      "https://www.alura.com.br/curso-online-projeto-agente-inteligente"
+     ]
+    ],
+    "fim do módulo 2 (Prompts, embeddings e RAG com LangChain)."
+   ],
+   "2027-05-03": [
+    "Projeto de agentes 2",
+    "Módulos 3 e 4: agentes e monitoramento com LangSmith. Baixe o certificado.",
+    [
+     [
+      "Alura: Projeto de Agentes Inteligentes (6 h)",
+      "https://www.alura.com.br/curso-online-projeto-agente-inteligente"
+     ]
+    ],
+    "fim do módulo 4, o último, com o certificado baixado."
+   ],
+   "2027-05-04": [
+    "Agente sem framework",
+    "Faça um agente simples só com tool calling da API, para entender o que o LangGraph faz por você.",
+    [
+     [
+      "Alura: Gemini e Python, ferramentas com a API (8 h)",
+      "https://www.alura.com.br/curso-online-gemini-python-criando-ferramentas-api"
+     ]
+    ],
+    "agente escolhendo entre 2 funções suas."
+   ],
+   "2027-05-05": [
+    "SQL 1",
+    "Você já viu consultas em 2025, então o começo é revisão. Módulos 1 a 3: SELECT e WHERE.",
+    [
+     [
+      "Alura: SQL, consultas e manipulação de dados (14 h)",
+      "https://www.alura.com.br/curso-online-sqlite-aprendendo-construir-instrucoes-consultas"
+     ]
+    ],
+    "fim do módulo 3 (Filtrando dados com WHERE)."
+   ],
+   "2027-05-06": [
+    "SQL 2",
+    "Módulos 4 a 6: agregação, funções e criação de tabelas.",
+    [
+     [
+      "Alura: SQL, consultas e manipulação de dados (14 h)",
+      "https://www.alura.com.br/curso-online-sqlite-aprendendo-construir-instrucoes-consultas"
+     ]
+    ],
+    "fim do módulo 6 (Estruturando o banco de dados com DDL)."
+   ],
+   "2027-05-07": [
+    "SQL 3",
+    "Módulos 7 e 8: inserir, alterar e transformar problemas em respostas.",
+    [
+     [
+      "Alura: SQL, consultas e manipulação de dados (14 h)",
+      "https://www.alura.com.br/curso-online-sqlite-aprendendo-construir-instrucoes-consultas"
+     ]
+    ],
+    "fim do módulo 8 (Transformando problemas em insights)."
+   ],
+   "2027-05-08": [
+    "SQL 4 e fluxo ou agente?",
+    "Refaça sem olhar 5 consultas do curso e baixe o certificado. Depois escreva uma página: quando basta um fluxo fixo e quando vale usar um agente.",
+    [
+     [
+      "Alura: SQL, consultas e manipulação de dados (14 h)",
+      "https://www.alura.com.br/curso-online-sqlite-aprendendo-construir-instrucoes-consultas"
+     ]
+    ],
+    "certificado de SQL baixado e a página escrita."
+   ],
+   "2027-05-09": [
+    "agente-financeiro: ferramentas",
+    "Uma ferramenta busca séries do Banco Central (Selic, IPCA, câmbio) e outra consulta o rag-copom pelo seu servidor MCP.",
+    [
+     [
+      "Dados abertos do Banco Central",
+      "https://dadosabertos.bcb.gov.br/"
+     ]
+    ],
+    "as duas ferramentas respondem quando chamadas sozinhas."
+   ],
+   "2027-05-10": [
+    "agente-financeiro: o agente",
+    "Monte o agente em LangGraph: entende o pedido, escolhe ferramentas e escreve o resumo com fontes.",
+    [
+     [
+      "Alura: LangGraph, agentes e multiagentes (10 h)",
+      "https://www.alura.com.br/curso-online-langgraph-multiagentes"
+     ]
+    ],
+    "o agente responde uma pergunta usando as duas ferramentas."
+   ],
+   "2027-05-11": [
+    "agente-financeiro: avaliação",
+    "10 tarefas de teste com critério de correção. Rode, registre e ajuste o que falhar.",
+    [
+     [
+      "Alura: Google ADK, orquestrando agentes (8 h)",
+      "https://www.alura.com.br/curso-online-google-adk-agents"
+     ]
+    ],
+    "resultado das 10 tarefas registrado."
+   ],
+   "2027-05-12": [
+    "agente-financeiro: limites",
+    "Recusar pedidos fora do tema, nunca inventar número que não veio de ferramenta e limitar os passos.",
+    [
+     [
+      "Alura: Assistentes conversacionais com LangChain (8 h)",
+      "https://www.alura.com.br/curso-online-langchain-agente-ia"
+     ]
+    ],
+    "3 pedidos fora do tema recusados."
+   ],
+   "2027-05-13": [
+    "agente-financeiro: teste com gente",
+    "Peça para 2 pessoas usarem. Anote onde o agente erra e corrija.",
+    [
+     [
+      "Alura: LangGraph, agentes e multiagentes (10 h)",
+      "https://www.alura.com.br/curso-online-langgraph-multiagentes"
+     ]
+    ],
+    "erros anotados e corrigidos."
+   ],
+   "2027-05-14": [
+    "Candidaturas",
+    "Atualize o currículo com os projetos de agentes. Envie 5 candidaturas.",
+    [
+     [
+      "Como fixar projetos no perfil (GitHub Docs)",
+      "https://docs.github.com/pt/account-and-profile/how-tos/profile-customization/pinning-items-to-your-profile"
+     ]
+    ],
+    "5 candidaturas enviadas."
+   ],
+   "2027-05-15": [
+    "agente-financeiro: entrega",
+    "README com arquitetura, avaliação e limitações. Autoavaliação do mês.",
+    [
+     [
+      "GitHub: sobre READMEs",
+      "https://docs.github.com/pt/repositories/managing-your-repositorys-settings-and-features/customizing-your-repository/about-readmes"
+     ]
+    ],
+    "README pronto e autoavaliação escrita."
+   ]
+  },
+  "PROJ": {
+   "2027-04-30": "agente-financeiro",
+   "2027-05-09": "agente-financeiro",
+   "2027-05-10": "agente-financeiro",
+   "2027-05-11": "agente-financeiro",
+   "2027-05-12": "agente-financeiro",
+   "2027-05-13": "agente-financeiro",
+   "2027-05-15": "agente-financeiro"
+  },
+  "CERTDAY": {
+   "2027-04-17": "Alura: LangChain, desenvolva agentes",
+   "2027-04-19": "Alura: Assistentes conversacionais com LangChain",
+   "2027-04-23": "Alura: Google ADK",
+   "2027-04-26": "Alura: LangGraph",
+   "2027-04-29": "Alura: Protocolos de agentes, MCP e A2A",
+   "2027-05-03": "Alura: Projeto de Agentes Inteligentes",
+   "2027-05-08": "Alura: SQL"
+  },
+  "OFF": {
+   "2027-04-21": "Tiradentes",
+   "2027-05-01": "Dia do Trabalho"
+  }
+ },
+ {
+  "id": "m6",
+  "n": "Mês 6",
+  "t": "Produção e AWS",
+  "ini": "2027-05-16",
+  "fim": "2027-06-15",
+  "W": [
+   {
+    "id": "m6s1",
+    "n": "Semana 1",
+    "t": "Nuvem e IA na AWS",
+    "ini": "2027-05-16",
+    "fim": "2027-05-22",
+    "h": "≈28 h",
+    "foco": "Usar a AWS na prática antes de estudar para a prova.",
+    "top": [
+     "Nuvem e segurança",
+     "Amazon Bedrock",
+     "Agentes na AWS"
+    ],
+    "g": [
+     [
+      "m6s1a",
+      "Alerta de gasto criado antes de usar qualquer serviço",
+      1
+     ],
+     [
+      "m6s1b",
+      "Fundamentos de nuvem concluído, com certificado",
+      1
+     ],
+     [
+      "m6s1c",
+      "Amazon Bedrock, chatbots, concluído, com certificado",
+      1
+     ],
+     [
+      "m6s1d",
+      "Agentes de IA na AWS concluído, com certificado",
+      1
+     ]
+    ],
+    "proj": "Sem projeto novo.",
+    "res": [
+     [
+      "Alura: Fundamentos de nuvem (8 h)",
+      "https://www.alura.com.br/curso-online-fundamentos-nuvem-construindo-base",
+      ""
+     ],
+     [
+      "Alura: Amazon Bedrock e Python, chatbots (8 h)",
+      "https://www.alura.com.br/curso-online-amazon-bedrock-python-chatbots-ferramentas-geracao-imagens-ia",
+      ""
+     ],
+     [
+      "Alura: Agentes de IA na AWS (10 h)",
+      "https://www.alura.com.br/curso-online-amazon-bedrock-aws-ia",
+      ""
+     ]
+    ]
+   },
+   {
+    "id": "m6s2",
+    "n": "Semana 2",
+    "t": "Preparação para a prova",
+    "ini": "2027-05-23",
+    "fim": "2027-05-30",
+    "h": "≈28 h (27 de folga)",
+    "foco": "Estudar os 5 domínios da prova em português e aprofundar no Bedrock.",
+    "top": [
+     "Os 5 domínios da prova",
+     "Serviços de IA da AWS",
+     "IA responsável e governança"
+    ],
+    "g": [
+     [
+      "m6s2a",
+      "Resumo de uma página para cada domínio",
+      1
+     ],
+     [
+      "m6s2b",
+      "Questões oficiais do Skill Builder feitas",
+      1
+     ],
+     [
+      "m6s2c",
+      "Amazon Bedrock, embeddings, concluído, com certificado",
+      1
+     ]
+    ],
+    "proj": "rag-copom rodando com o Bedrock.",
+    "res": [
+     [
+      "Guia oficial da prova em português",
+      "https://docs.aws.amazon.com/pt_br/aws-certification/latest/ai-practitioner-01/ai-practitioner-01.html",
+      ""
+     ],
+     [
+      "Vídeo: preparação completa em português (Code With Fátima)",
+      "https://www.youtube.com/watch?v=Ni5TfvPvjQs",
+      ""
+     ],
+     [
+      "AWS Skill Builder (escolha português no idioma)",
+      "https://skillbuilder.aws/",
+      ""
+     ],
+     [
+      "Alura: Amazon Bedrock e Python, embeddings e modelos customizados (8 h)",
+      "https://www.alura.com.br/curso-online-amazon-bedrock-python-ferramentas-categorizacao-modelos-customizados-ia",
+      ""
+     ]
+    ]
+   },
+   {
+    "id": "m6s3",
+    "n": "Semana 3",
+    "t": "CI/CD e deploy",
+    "ini": "2027-05-31",
+    "fim": "2027-06-06",
+    "h": "≈28 h",
+    "foco": "O que separa um projeto de estudante de um sistema: testes automáticos, deploy e monitoramento.",
+    "top": [
+     "GitHub Actions",
+     "Docker e registros",
+     "Deploy na AWS",
+     "Registrar chamadas ao LLM"
+    ],
+    "g": [
+     [
+      "m6s3a",
+      "Docker e GitHub Actions concluído, com certificado",
+      1
+     ],
+     [
+      "m6s3b",
+      "API do agente-financeiro no ar na AWS",
+      1
+     ],
+     [
+      "m6s3c",
+      "Langfuse registrando as chamadas ao LLM",
+      1
+     ]
+    ],
+    "proj": "agente-financeiro vai para produção.",
+    "res": [
+     [
+      "Alura: Docker e GitHub Actions, do build ao deploy (20 h)",
+      "https://www.alura.com.br/curso-online-entrega-continua-docker-githubactions-python",
+      ""
+     ],
+     [
+      "Langfuse (doc em inglês, use só o início rápido)",
+      "https://langfuse.com/docs",
+      ""
+     ]
+    ]
+   },
+   {
+    "id": "m6s4",
+    "n": "Semana 4",
+    "t": "Avaliação, custo e entrega",
+    "ini": "2027-06-07",
+    "fim": "2027-06-15",
+    "h": "≈36 h",
+    "foco": "Avaliar, reduzir custo e documentar o sistema como um engenheiro.",
+    "top": [
+     "Testes automáticos de LLM",
+     "Cache e modelos menores",
+     "Versionar modelos"
+    ],
+    "g": [
+     [
+      "m6s4a",
+      "Avaliação de LLMs concluído, com certificado",
+      1
+     ],
+     [
+      "m6s4b",
+      "MLflow concluído, com certificado",
+      1
+     ],
+     [
+      "m6s4c",
+      "README do agente-financeiro com diagrama, custo e link",
+      1
+     ],
+     [
+      "m6s4d",
+      "Prova da AWS agendada em português",
+      1
+     ],
+     [
+      "m6s4e",
+      "Autoavaliação do mês nas anotações",
+      1
+     ]
+    ],
+    "proj": "agente-financeiro em produção, com testes, deploy e monitoramento.",
+    "res": [
+     [
+      "Alura: Avaliação de LLMs com GitHub Actions e Deepeval (10 h)",
+      "https://www.alura.com.br/curso-online-gitactions-mlflow-deepeval",
+      ""
+     ],
+     [
+      "Alura: MLflow, ciclo de vida de modelos (12 h)",
+      "https://www.alura.com.br/curso-online-mlflow-gestao-rastreabilidade-modelos",
+      ""
+     ]
+    ]
+   }
+  ],
+  "DAYS": {
+   "2027-05-16": [
+    "Conta AWS com segurança e nuvem 1",
+    "Crie a conta no nível gratuito (contas novas ganham créditos por até 6 meses), ative a verificação em duas etapas e um alerta de gasto de US$ 5 antes de qualquer coisa. Depois, módulos 1 e 2 do curso de nuvem.",
+    [
+     [
+      "AWS: nível gratuito",
+      "https://aws.amazon.com/pt/free/"
+     ],
+     [
+      "Alura: Fundamentos de nuvem (8 h)",
+      "https://www.alura.com.br/curso-online-fundamentos-nuvem-construindo-base"
+     ]
+    ],
+    "alerta de gasto ativo e fim do módulo 2 (Panorama das Clouds)."
+   ],
+   "2027-05-17": [
+    "Nuvem 2",
+    "Módulos 3 a 5: armazenamento, segurança e permissões. Baixe o certificado.",
+    [
+     [
+      "Alura: Fundamentos de nuvem (8 h)",
+      "https://www.alura.com.br/curso-online-fundamentos-nuvem-construindo-base"
+     ]
+    ],
+    "fim do módulo 5, o último, com o certificado baixado."
+   ],
+   "2027-05-18": [
+    "Bedrock 1",
+    "Módulos 1 e 2: conhecer o Bedrock e usar a API. Os modelos são pagos por uso: faça chamadas curtas e confira o gasto no fim do dia.",
+    [
+     [
+      "Alura: Amazon Bedrock e Python, chatbots (8 h)",
+      "https://www.alura.com.br/curso-online-amazon-bedrock-python-chatbots-ferramentas-geracao-imagens-ia"
+     ],
+     [
+      "Amazon Bedrock",
+      "https://aws.amazon.com/pt/bedrock/"
+     ]
+    ],
+    "fim do módulo 2 (Usando a API do Amazon Bedrock)."
+   ],
+   "2027-05-19": [
+    "Bedrock 2",
+    "Módulos 3 a 5: chatbot, RAG e geração de imagens. Baixe o certificado.",
+    [
+     [
+      "Alura: Amazon Bedrock e Python, chatbots (8 h)",
+      "https://www.alura.com.br/curso-online-amazon-bedrock-python-chatbots-ferramentas-geracao-imagens-ia"
+     ]
+    ],
+    "fim do módulo 5, o último, com o certificado baixado."
+   ],
+   "2027-05-20": [
+    "Agentes na AWS 1",
+    "Módulos 1 e 2: arquitetura e tool calling na AWS.",
+    [
+     [
+      "Alura: Agentes de IA na AWS (10 h)",
+      "https://www.alura.com.br/curso-online-amazon-bedrock-aws-ia"
+     ]
+    ],
+    "fim do módulo 2 (Tool Calling na AWS)."
+   ],
+   "2027-05-21": [
+    "Agentes na AWS 2",
+    "Módulos 3 e 4: memória, segurança e observabilidade.",
+    [
+     [
+      "Alura: Agentes de IA na AWS (10 h)",
+      "https://www.alura.com.br/curso-online-amazon-bedrock-aws-ia"
+     ]
+    ],
+    "fim do módulo 4 (Segurança e observabilidade de agentes)."
+   ],
+   "2027-05-22": [
+    "Agentes na AWS 3",
+    "Módulo 5: sistemas multiagentes, MCP e governança. Baixe o certificado.",
+    [
+     [
+      "Alura: Agentes de IA na AWS (10 h)",
+      "https://www.alura.com.br/curso-online-amazon-bedrock-aws-ia"
+     ]
+    ],
+    "fim do módulo 5, o último, com o certificado baixado."
+   ],
+   "2027-05-23": [
+    "Prova: domínios 1 e 2",
+    "Assista ao vídeo de preparação e leia no guia oficial os domínios Fundamentos de IA e ML (20%) e IA generativa (24%). Faça um resumo de uma página.",
+    [
+     [
+      "Vídeo: preparação completa em português (Code With Fátima)",
+      "https://www.youtube.com/watch?v=Ni5TfvPvjQs"
+     ],
+     [
+      "Guia oficial da prova em português",
+      "https://docs.aws.amazon.com/pt_br/aws-certification/latest/ai-practitioner-01/ai-practitioner-01.html"
+     ]
+    ],
+    "resumo dos domínios 1 e 2 escrito."
+   ],
+   "2027-05-24": [
+    "Prova: domínio 3",
+    "Aplicações de modelos de base, o maior da prova (28%): prompts, RAG, ajuste e avaliação. Você já praticou quase tudo: ligue cada item a um projeto seu.",
+    [
+     [
+      "Guia oficial da prova em português",
+      "https://docs.aws.amazon.com/pt_br/aws-certification/latest/ai-practitioner-01/ai-practitioner-01.html"
+     ]
+    ],
+    "resumo do domínio 3 escrito."
+   ],
+   "2027-05-25": [
+    "Prova: domínios 4 e 5",
+    "IA responsável (14%) e segurança e governança (14%). Resuma também os serviços de IA da AWS em uma página.",
+    [
+     [
+      "Guia oficial da prova em português",
+      "https://docs.aws.amazon.com/pt_br/aws-certification/latest/ai-practitioner-01/ai-practitioner-01.html"
+     ],
+     [
+      "Vídeo: preparação completa em português (Code With Fátima)",
+      "https://www.youtube.com/watch?v=Ni5TfvPvjQs"
+     ]
+    ],
+    "resumo dos domínios 4 e 5 e página dos serviços da AWS."
+   ],
+   "2027-05-26": [
+    "Questões oficiais da AWS",
+    "Faça o conjunto de questões oficiais do AI Practitioner no Skill Builder. Anote cada erro e o motivo.",
+    [
+     [
+      "AWS Skill Builder (escolha português no idioma)",
+      "https://skillbuilder.aws/"
+     ]
+    ],
+    "todas as questões feitas e os erros anotados."
+   ],
+   "2027-05-28": [
+    "Bedrock avançado 1",
+    "Módulos 1 e 2: embeddings e bases de conhecimento.",
+    [
+     [
+      "Alura: Amazon Bedrock e Python, embeddings e modelos customizados (8 h)",
+      "https://www.alura.com.br/curso-online-amazon-bedrock-python-ferramentas-categorizacao-modelos-customizados-ia"
+     ]
+    ],
+    "fim do módulo 2 (Usando bases de conhecimento)."
+   ],
+   "2027-05-29": [
+    "Bedrock avançado 2",
+    "Módulos 3 a 5: serviço web com IA e modelos customizados. Baixe o certificado.",
+    [
+     [
+      "Alura: Amazon Bedrock e Python, embeddings e modelos customizados (8 h)",
+      "https://www.alura.com.br/curso-online-amazon-bedrock-python-ferramentas-categorizacao-modelos-customizados-ia"
+     ]
+    ],
+    "fim do módulo 5, o último, com o certificado baixado."
+   ],
+   "2027-05-30": [
+    "rag-copom com o Bedrock",
+    "Troque o LLM do rag-copom por um do Bedrock e compare custo e tempo de resposta.",
+    [
+     [
+      "Amazon Bedrock",
+      "https://aws.amazon.com/pt/bedrock/"
+     ]
+    ],
+    "comparação de custo e tempo no README."
+   ],
+   "2027-05-31": [
+    "CI/CD 1",
+    "Comece o curso, na ordem das aulas. O assunto é entregar código sozinho, com testes e deploy automáticos.",
+    [
+     [
+      "Alura: Docker e GitHub Actions, do build ao deploy (20 h)",
+      "https://www.alura.com.br/curso-online-entrega-continua-docker-githubactions-python"
+     ],
+     [
+      "GitHub Actions em português",
+      "https://docs.github.com/pt/actions"
+     ]
+    ],
+    "por volta da atividade 20 de 103. A Alura não mostra os módulos deste curso na página pública."
+   ],
+   "2027-06-01": [
+    "CI/CD 2",
+    "Siga as aulas na ordem. Refaça cada passo no seu repositório.",
+    [
+     [
+      "Alura: Docker e GitHub Actions, do build ao deploy (20 h)",
+      "https://www.alura.com.br/curso-online-entrega-continua-docker-githubactions-python"
+     ]
+    ],
+    "por volta da atividade 40 de 103."
+   ],
+   "2027-06-02": [
+    "CI/CD 3",
+    "Siga as aulas na ordem. Se usar a AWS, apague os recursos no fim do dia para não gerar custo.",
+    [
+     [
+      "Alura: Docker e GitHub Actions, do build ao deploy (20 h)",
+      "https://www.alura.com.br/curso-online-entrega-continua-docker-githubactions-python"
+     ]
+    ],
+    "por volta da atividade 60 de 103."
+   ],
+   "2027-06-03": [
+    "CI/CD 4",
+    "Siga as aulas na ordem. Apague os recursos da AWS no fim do dia para não gerar custo.",
+    [
+     [
+      "Alura: Docker e GitHub Actions, do build ao deploy (20 h)",
+      "https://www.alura.com.br/curso-online-entrega-continua-docker-githubactions-python"
+     ],
+     [
+      "AWS: nível gratuito",
+      "https://aws.amazon.com/pt/free/"
+     ]
+    ],
+    "por volta da atividade 80 de 103."
+   ],
+   "2027-06-04": [
+    "CI/CD 5",
+    "Últimas aulas do curso. Baixe o certificado.",
+    [
+     [
+      "Alura: Docker e GitHub Actions, do build ao deploy (20 h)",
+      "https://www.alura.com.br/curso-online-entrega-continua-docker-githubactions-python"
+     ]
+    ],
+    "atividade 103, a última, com o certificado baixado."
+   ],
+   "2027-06-05": [
+    "agente-financeiro no ar",
+    "Coloque os testes do agente no GitHub Actions e publique a API na AWS.",
+    [
+     [
+      "Alura: Docker e GitHub Actions, do build ao deploy (20 h)",
+      "https://www.alura.com.br/curso-online-entrega-continua-docker-githubactions-python"
+     ],
+     [
+      "AWS: nível gratuito",
+      "https://aws.amazon.com/pt/free/"
+     ]
+    ],
+    "API no ar e testes rodando a cada push."
+   ],
+   "2027-06-06": [
+    "Registrar as chamadas",
+    "Use o Langfuse para registrar custo e tempo de cada chamada ao LLM. A ideia é a mesma do LangSmith, que você viu em português no mês 5.",
+    [
+     [
+      "Langfuse (doc em inglês, use só o início rápido)",
+      "https://langfuse.com/docs"
+     ]
+    ],
+    "chamadas aparecendo no Langfuse com custo e tempo."
+   ],
+   "2027-06-07": [
+    "Avaliação automática 1",
+    "Módulos 1 e 2: arquitetura do projeto e estratégias de teste para LLM.",
+    [
+     [
+      "Alura: Avaliação de LLMs com GitHub Actions e Deepeval (10 h)",
+      "https://www.alura.com.br/curso-online-gitactions-mlflow-deepeval"
+     ]
+    ],
+    "fim do módulo 2 (Esquemas e estratégias)."
+   ],
+   "2027-06-08": [
+    "Avaliação automática 2",
+    "Módulos 3 e 4: métricas e o fluxo no GitHub Actions.",
+    [
+     [
+      "Alura: Avaliação de LLMs com GitHub Actions e Deepeval (10 h)",
+      "https://www.alura.com.br/curso-online-gitactions-mlflow-deepeval"
+     ]
+    ],
+    "fim do módulo 4 (Entendendo o workflow)."
+   ],
+   "2027-06-09": [
+    "Avaliação automática 3",
+    "Módulo 5: avaliar com outro LLM. Baixe o certificado e use no agente-financeiro.",
+    [
+     [
+      "Alura: Avaliação de LLMs com GitHub Actions e Deepeval (10 h)",
+      "https://www.alura.com.br/curso-online-gitactions-mlflow-deepeval"
+     ]
+    ],
+    "fim do módulo 5, o último, com o certificado baixado e uma avaliação rodando no agente-financeiro."
+   ],
+   "2027-06-10": [
+    "Custo e tempo de resposta",
+    "Guarde respostas repetidas, use um modelo menor nas tarefas fáceis e limite os tokens. Meça antes e depois.",
+    [
+     [
+      "Langfuse (doc em inglês, use só o início rápido)",
+      "https://langfuse.com/docs"
+     ]
+    ],
+    "custo e tempo medidos antes e depois."
+   ],
+   "2027-06-11": [
+    "MLflow 1",
+    "Módulos 1 a 4: registrar e comparar experimentos.",
+    [
+     [
+      "Alura: MLflow, ciclo de vida de modelos (12 h)",
+      "https://www.alura.com.br/curso-online-mlflow-gestao-rastreabilidade-modelos"
+     ]
+    ],
+    "fim do módulo 4 (Autolog e comparação de modelos)."
+   ],
+   "2027-06-12": [
+    "MLflow 2",
+    "Módulos 5 e 6: escolher e versionar o melhor modelo.",
+    [
+     [
+      "Alura: MLflow, ciclo de vida de modelos (12 h)",
+      "https://www.alura.com.br/curso-online-mlflow-gestao-rastreabilidade-modelos"
+     ]
+    ],
+    "fim do módulo 6 (Model Registry)."
+   ],
+   "2027-06-13": [
+    "MLflow 3",
+    "Módulos 7 a 10: servir o modelo e montar um pipeline. Baixe o certificado.",
+    [
+     [
+      "Alura: MLflow, ciclo de vida de modelos (12 h)",
+      "https://www.alura.com.br/curso-online-mlflow-gestao-rastreabilidade-modelos"
+     ]
+    ],
+    "fim do módulo 10, o último, com o certificado baixado."
+   ],
+   "2027-06-14": [
+    "Documentar e revisar para a prova",
+    "README do agente-financeiro com diagrama, custo por pergunta e link da API. Depois releia os resumos dos 5 domínios.",
+    [
+     [
+      "GitHub: sobre READMEs",
+      "https://docs.github.com/pt/repositories/managing-your-repositorys-settings-and-features/customizing-your-repository/about-readmes"
+     ],
+     [
+      "Guia oficial da prova em português",
+      "https://docs.aws.amazon.com/pt_br/aws-certification/latest/ai-practitioner-01/ai-practitioner-01.html"
+     ]
+    ],
+    "README pronto e os 5 resumos relidos."
+   ],
+   "2027-06-15": [
+    "Revisão do mês",
+    "Autoavaliação. Agende a prova da AWS para 18/06 e escolha português no idioma.",
+    [
+     [
+      "Página da certificação",
+      "https://aws.amazon.com/pt/certification/certified-ai-practitioner/"
+     ]
+    ],
+    "prova agendada e autoavaliação escrita."
+   ]
+  },
+  "PROJ": {
+   "2027-05-30": "rag-copom",
+   "2027-06-05": "agente-financeiro",
+   "2027-06-06": "agente-financeiro",
+   "2027-06-09": "agente-financeiro",
+   "2027-06-10": "agente-financeiro",
+   "2027-06-14": "agente-financeiro"
+  },
+  "CERTDAY": {
+   "2027-05-17": "Alura: Fundamentos de nuvem",
+   "2027-05-19": "Alura: Amazon Bedrock, chatbots",
+   "2027-05-22": "Alura: Agentes de IA na AWS",
+   "2027-05-29": "Alura: Amazon Bedrock, embeddings e modelos customizados",
+   "2027-06-04": "Alura: Docker e GitHub Actions, do build ao deploy",
+   "2027-06-09": "Alura: Avaliação de LLMs com Deepeval",
+   "2027-06-13": "Alura: MLflow"
+  },
+  "OFF": {
+   "2027-05-27": "Corpus Christi"
+  }
+ },
+ {
+  "id": "m7",
+  "n": "Mês 7",
+  "t": "Certificação, fine-tuning e entrevista",
+  "ini": "2027-06-16",
+  "fim": "2027-07-15",
+  "W": [
+   {
+    "id": "m7s1",
+    "n": "Semana 1",
+    "t": "Prova da AWS e fine-tuning",
+    "ini": "2027-06-16",
+    "fim": "2027-06-22",
+    "h": "≈28 h",
+    "foco": "Passar na prova e ajustar um modelo aberto no seu PC.",
+    "top": [
+     "Simulados",
+     "Ajuste com Unsloth",
+     "Servir modelos"
+    ],
+    "g": [
+     [
+      "m7s1a",
+      "Certificação AWS Certified AI Practitioner aprovada",
+      1
+     ],
+     [
+      "m7s1b",
+      "Unsloth concluído, com certificado",
+      1
+     ],
+     [
+      "m7s1c",
+      "finetune-financas no GitHub, comparado com o modelo original",
+      1
+     ]
+    ],
+    "proj": "finetune-financas: ajuste de um modelo pequeno para finanças.",
+    "res": [
+     [
+      "AWS Skill Builder (escolha português no idioma)",
+      "https://skillbuilder.aws/",
+      ""
+     ],
+     [
+      "Guia oficial da prova em português",
+      "https://docs.aws.amazon.com/pt_br/aws-certification/latest/ai-practitioner-01/ai-practitioner-01.html",
+      ""
+     ],
+     [
+      "Alura: Unsloth, fine-tuning do Llama 3 (8 h)",
+      "https://www.alura.com.br/curso-online-unsloth-domine-fine-tuning-poder-llama-3",
+      ""
+     ]
+    ]
+   },
+   {
+    "id": "m7s2",
+    "n": "Semana 2",
+    "t": "Projeto final",
+    "ini": "2027-06-23",
+    "fim": "2027-06-29",
+    "h": "≈28 h",
+    "foco": "O projeto que você mostra primeiro na entrevista: junta RAG, agente, avaliação e deploy.",
+    "top": [
+     "Escopo de produto",
+     "Juntar as peças dos meses 4 a 6",
+     "Interface simples"
+    ],
+    "g": [
+     [
+      "m7s2a",
+      "Projeto final com escopo, RAG, agente e avaliação funcionando",
+      1
+     ],
+     [
+      "m7s2b",
+      "Interface simples para alguém testar",
+      1
+     ]
+    ],
+    "proj": "Projeto final: assistente de pesquisa financeira.",
+    "res": [
+     [
+      "Alura: Arquitetura de IA: LLMs, RAG e MLOps (10 h)",
+      "https://www.alura.com.br/curso-online-arquitetura-de-solucoes-com-ia-e-agentes",
+      ""
+     ],
+     [
+      "Alura: Avaliação de LLMs com GitHub Actions e Deepeval (10 h)",
+      "https://www.alura.com.br/curso-online-gitactions-mlflow-deepeval",
+      ""
+     ],
+     [
+      "Alura: Docker e GitHub Actions, do build ao deploy (20 h)",
+      "https://www.alura.com.br/curso-online-entrega-continua-docker-githubactions-python",
+      ""
+     ]
+    ]
+   },
+   {
+    "id": "m7s3",
+    "n": "Semana 3",
+    "t": "Arquitetura e algoritmos",
+    "ini": "2027-06-30",
+    "fim": "2027-07-06",
+    "h": "≈28 h",
+    "foco": "Preparação para entrevista técnica, em português.",
+    "top": [
+     "Desenhar sistemas com LLM",
+     "Listas, pilhas, filas e árvores"
+    ],
+    "g": [
+     [
+      "m7s3a",
+      "Projeto final entregue com README e demo",
+      1
+     ],
+     [
+      "m7s3b",
+      "Arquitetura de IA concluído, com certificado",
+      1
+     ],
+     [
+      "m7s3c",
+      "3 desenhos de sistema explicados em voz alta",
+      1
+     ],
+     [
+      "m7s3d",
+      "Estrutura de dados concluído, com certificado",
+      1
+     ]
+    ],
+    "proj": "Projeto final: entrega.",
+    "res": [
+     [
+      "Alura: Arquitetura de IA: LLMs, RAG e MLOps (10 h)",
+      "https://www.alura.com.br/curso-online-arquitetura-de-solucoes-com-ia-e-agentes",
+      ""
+     ],
+     [
+      "Alura: Estrutura de dados com Python (12 h)",
+      "https://www.alura.com.br/curso-online-estrutura-de-dados-python",
+      ""
+     ]
+    ]
+   },
+   {
+    "id": "m7s4",
+    "n": "Semana 4",
+    "t": "Entrevista e próximos passos",
+    "ini": "2027-07-07",
+    "fim": "2027-07-15",
+    "h": "≈36 h",
+    "foco": "Fechar a preparação, aplicar com força e chegar à faculdade com o portfólio pronto.",
+    "top": [
+     "Exercícios",
+     "Currículo, LinkedIn e GitHub",
+     "Simulação de entrevista"
+    ],
+    "g": [
+     [
+      "m7s4a",
+      "30 exercícios resolvidos e explicados",
+      1
+     ],
+     [
+      "m7s4b",
+      "Currículo e LinkedIn com os projetos e as certificações",
+      1
+     ],
+     [
+      "m7s4c",
+      "Pelo menos 15 candidaturas enviadas",
+      1
+     ],
+     [
+      "m7s4d",
+      "2 simulações de entrevista feitas",
+      1
+     ],
+     [
+      "m7s4e",
+      "Autoavaliação final nas anotações",
+      1
+     ]
+    ],
+    "proj": "Portfólio completo.",
+    "res": [
+     [
+      "Beecrowd: exercícios",
+      "https://judge.beecrowd.com/pt/",
+      ""
+     ],
+     [
+      "Como fixar projetos no perfil (GitHub Docs)",
+      "https://docs.github.com/pt/account-and-profile/how-tos/profile-customization/pinning-items-to-your-profile",
+      ""
+     ]
+    ]
+   }
+  ],
+  "DAYS": {
+   "2027-06-16": [
+    "Simulado 1",
+    "Refaça as questões oficiais do Skill Builder com tempo marcado e revise as erradas no guia.",
+    [
+     [
+      "AWS Skill Builder (escolha português no idioma)",
+      "https://skillbuilder.aws/"
+     ],
+     [
+      "Guia oficial da prova em português",
+      "https://docs.aws.amazon.com/pt_br/aws-certification/latest/ai-practitioner-01/ai-practitioner-01.html"
+     ]
+    ],
+    "questões refeitas e erros revisados no guia."
+   ],
+   "2027-06-17": [
+    "Simulado 2",
+    "Repita só os assuntos que errou e releia os resumos dos 5 domínios.",
+    [
+     [
+      "AWS Skill Builder (escolha português no idioma)",
+      "https://skillbuilder.aws/"
+     ],
+     [
+      "Vídeo: preparação completa em português (Code With Fátima)",
+      "https://www.youtube.com/watch?v=Ni5TfvPvjQs"
+     ]
+    ],
+    "nenhum assunto errado sem revisão."
+   ],
+   "2027-06-18": [
+    "Prova AWS AI Practitioner",
+    "Dia da prova, em português. Depois, coloque o selo no LinkedIn.",
+    [
+     [
+      "Pago: prova AWS Certified AI Practitioner",
+      "https://aws.amazon.com/pt/certification/certified-ai-practitioner/"
+     ]
+    ],
+    "prova feita."
+   ],
+   "2027-06-19": [
+    "Unsloth 1",
+    "Módulos 1 e 2: carregar um modelo Llama e preparar os textos para o ajuste.",
+    [
+     [
+      "Alura: Unsloth, fine-tuning do Llama 3 (8 h)",
+      "https://www.alura.com.br/curso-online-unsloth-domine-fine-tuning-poder-llama-3"
+     ]
+    ],
+    "fim do módulo 2 (Preparando os textos para o fine-tuning)."
+   ],
+   "2027-06-20": [
+    "Unsloth 2",
+    "Módulos 3 a 5: ajustar o modelo e usar no seu PC com Ollama e LM Studio. Baixe o certificado.",
+    [
+     [
+      "Alura: Unsloth, fine-tuning do Llama 3 (8 h)",
+      "https://www.alura.com.br/curso-online-unsloth-domine-fine-tuning-poder-llama-3"
+     ]
+    ],
+    "fim do módulo 5, o último, com o certificado baixado."
+   ],
+   "2027-06-21": [
+    "finetune-financas: ajuste",
+    "Ajuste um modelo pequeno com perguntas e respostas sobre finanças em português e compare com o original.",
+    [
+     [
+      "Alura: Unsloth, fine-tuning do Llama 3 (8 h)",
+      "https://www.alura.com.br/curso-online-unsloth-domine-fine-tuning-poder-llama-3"
+     ],
+     [
+      "Alura: Fine-tuning e quantização de modelos de linguagem (10 h)",
+      "https://www.alura.com.br/curso-online-fine-tuning-ia"
+     ]
+    ],
+    "modelo ajustado e comparado com o original em 10 perguntas."
+   ],
+   "2027-06-22": [
+    "finetune-financas: servir",
+    "Sirva o modelo com o Ollama, compare respostas, custo e velocidade com uma API e escreva o README.",
+    [
+     [
+      "Baixar Ollama",
+      "https://ollama.com/download"
+     ],
+     [
+      "GitHub: sobre READMEs",
+      "https://docs.github.com/pt/repositories/managing-your-repositorys-settings-and-features/customizing-your-repository/about-readmes"
+     ]
+    ],
+    "modelo rodando no Ollama e README no GitHub."
+   ],
+   "2027-06-23": [
+    "Projeto final (1 de 7)",
+    "Escreva o escopo: problema, usuário, o que entra e o que fica de fora.",
+    [
+     [
+      "Alura: Arquitetura de IA: LLMs, RAG e MLOps (10 h)",
+      "https://www.alura.com.br/curso-online-arquitetura-de-solucoes-com-ia-e-agentes"
+     ]
+    ],
+    "escopo de uma página escrito."
+   ],
+   "2027-06-24": [
+    "Projeto final (2 de 7)",
+    "Junte rag-copom e agente-financeiro num só serviço.",
+    [
+     [
+      "Alura: Arquiteturas RAG com LLMs (8 h)",
+      "https://www.alura.com.br/curso-online-langchain-chatbots-rag"
+     ]
+    ],
+    "os dois projetos respondendo pelo mesmo serviço."
+   ],
+   "2027-06-25": [
+    "Projeto final (3 de 7)",
+    "Adicione o modelo ajustado como opção para tarefas simples.",
+    [
+     [
+      "Alura: Unsloth, fine-tuning do Llama 3 (8 h)",
+      "https://www.alura.com.br/curso-online-unsloth-domine-fine-tuning-poder-llama-3"
+     ]
+    ],
+    "modelo ajustado respondendo uma tarefa simples."
+   ],
+   "2027-06-26": [
+    "Projeto final (4 de 7)",
+    "Interface simples para testar, como a do chatbot do curso de Hugging Face.",
+    [
+     [
+      "Alura: Hugging Face, explorando modelos de IA (10 h)",
+      "https://www.alura.com.br/curso-online-hugging-face-explorando-aplicando-solucoes-modelos-ia"
+     ]
+    ],
+    "outra pessoa consegue usar a tela sem ajuda."
+   ],
+   "2027-06-27": [
+    "Projeto final (5 de 7)",
+    "Avaliação do sistema inteiro: 20 tarefas.",
+    [
+     [
+      "Alura: Avaliação de LLMs com GitHub Actions e Deepeval (10 h)",
+      "https://www.alura.com.br/curso-online-gitactions-mlflow-deepeval"
+     ]
+    ],
+    "resultado das 20 tarefas registrado."
+   ],
+   "2027-06-28": [
+    "Projeto final (6 de 7)",
+    "Deploy com GitHub Actions e registro das chamadas.",
+    [
+     [
+      "Alura: Docker e GitHub Actions, do build ao deploy (20 h)",
+      "https://www.alura.com.br/curso-online-entrega-continua-docker-githubactions-python"
+     ]
+    ],
+    "sistema no ar, com registro das chamadas."
+   ],
+   "2027-06-29": [
+    "Projeto final (7 de 7)",
+    "Corrija o que a avaliação mostrou.",
+    [
+     [
+      "Alura: Avaliação de LLMs com GitHub Actions e Deepeval (10 h)",
+      "https://www.alura.com.br/curso-online-gitactions-mlflow-deepeval"
+     ]
+    ],
+    "os erros mais graves corrigidos e medidos de novo."
+   ],
+   "2027-06-30": [
+    "Projeto final: entrega",
+    "README com arquitetura, avaliação, custo e demo. Fixe no topo do GitHub.",
+    [
+     [
+      "GitHub: sobre READMEs",
+      "https://docs.github.com/pt/repositories/managing-your-repositorys-settings-and-features/customizing-your-repository/about-readmes"
+     ],
+     [
+      "Como fixar projetos no perfil (GitHub Docs)",
+      "https://docs.github.com/pt/account-and-profile/how-tos/profile-customization/pinning-items-to-your-profile"
+     ]
+    ],
+    "README e demo no GitHub, projeto fixado."
+   ],
+   "2027-07-01": [
+    "Arquitetura de IA 1",
+    "Módulos 1 e 2: a IA como parte do sistema e padrões de RAG e agentes. Desenhe um chatbot de atendimento com RAG.",
+    [
+     [
+      "Alura: Arquitetura de IA: LLMs, RAG e MLOps (10 h)",
+      "https://www.alura.com.br/curso-online-arquitetura-de-solucoes-com-ia-e-agentes"
+     ]
+    ],
+    "fim do módulo 2 (RAG e agentes autônomos) e primeiro desenho pronto."
+   ],
+   "2027-07-02": [
+    "Arquitetura de IA 2",
+    "Módulo 3: custo, tempo de resposta e falhas. Desenhe um agente que executa tarefas com aprovação humana.",
+    [
+     [
+      "Alura: Arquitetura de IA: LLMs, RAG e MLOps (10 h)",
+      "https://www.alura.com.br/curso-online-arquitetura-de-solucoes-com-ia-e-agentes"
+     ]
+    ],
+    "fim do módulo 3 (custos, latência e resiliência) e segundo desenho pronto."
+   ],
+   "2027-07-03": [
+    "Arquitetura de IA 3",
+    "Módulos 4 e 5: observabilidade e governança. Baixe o certificado e desenhe um classificador de documentos em grande escala.",
+    [
+     [
+      "Alura: Arquitetura de IA: LLMs, RAG e MLOps (10 h)",
+      "https://www.alura.com.br/curso-online-arquitetura-de-solucoes-com-ia-e-agentes"
+     ]
+    ],
+    "fim do módulo 5, o último, com o certificado baixado e o terceiro desenho pronto."
+   ],
+   "2027-07-04": [
+    "Estrutura de dados 1",
+    "Módulos 1 e 2: lista ligada e lista duplamente ligada.",
+    [
+     [
+      "Alura: Estrutura de dados com Python (12 h)",
+      "https://www.alura.com.br/curso-online-estrutura-de-dados-python"
+     ]
+    ],
+    "fim do módulo 2 (Lista Duplamente Ligada)."
+   ],
+   "2027-07-05": [
+    "Estrutura de dados 2",
+    "Módulos 3 e 4: pilha e fila.",
+    [
+     [
+      "Alura: Estrutura de dados com Python (12 h)",
+      "https://www.alura.com.br/curso-online-estrutura-de-dados-python"
+     ]
+    ],
+    "fim do módulo 4 (Fila)."
+   ],
+   "2027-07-06": [
+    "Estrutura de dados 3",
+    "Módulo 5: árvore. Baixe o certificado.",
+    [
+     [
+      "Alura: Estrutura de dados com Python (12 h)",
+      "https://www.alura.com.br/curso-online-estrutura-de-dados-python"
+     ]
+    ],
+    "fim do módulo 5, o último, com o certificado baixado."
+   ],
+   "2027-07-07": [
+    "Exercícios de entrevista 1",
+    "8 exercícios no Beecrowd com listas e dicionários. Explique cada solução em voz alta.",
+    [
+     [
+      "Beecrowd: exercícios",
+      "https://judge.beecrowd.com/pt/"
+     ]
+    ],
+    "8 exercícios aceitos."
+   ],
+   "2027-07-08": [
+    "Exercícios de entrevista 2",
+    "8 exercícios no Beecrowd com pilha e fila. Explique cada solução em voz alta.",
+    [
+     [
+      "Beecrowd: exercícios",
+      "https://judge.beecrowd.com/pt/"
+     ]
+    ],
+    "mais 8 exercícios aceitos."
+   ],
+   "2027-07-09": [
+    "Exercícios de entrevista 3",
+    "8 exercícios no Beecrowd com busca e ordenação. Explique cada solução em voz alta.",
+    [
+     [
+      "Beecrowd: exercícios",
+      "https://judge.beecrowd.com/pt/"
+     ]
+    ],
+    "mais 8 exercícios aceitos."
+   ],
+   "2027-07-10": [
+    "Perfil do GitHub e LinkedIn",
+    "README de perfil no GitHub, projetos fixados e LinkedIn com título de AI Engineer e as certificações.",
+    [
+     [
+      "Como fixar projetos no perfil (GitHub Docs)",
+      "https://docs.github.com/pt/account-and-profile/how-tos/profile-customization/pinning-items-to-your-profile"
+     ]
+    ],
+    "perfil do GitHub e LinkedIn atualizados."
+   ],
+   "2027-07-11": [
+    "Simulação de entrevista (1 de 2)",
+    "Peça a alguém, ou ao Claude, uma entrevista sobre seus projetos. Grave e reveja.",
+    [
+     [
+      "Painel: roadmap",
+      "#roadmap"
+     ]
+    ],
+    "primeira simulação feita e revista."
+   ],
+   "2027-07-12": [
+    "Simulação de entrevista (2 de 2)",
+    "Entrevista técnica: um desenho de sistema e dois exercícios. Anote o que melhorar.",
+    [
+     [
+      "Beecrowd: exercícios",
+      "https://judge.beecrowd.com/pt/"
+     ],
+     [
+      "Alura: Arquitetura de IA: LLMs, RAG e MLOps (10 h)",
+      "https://www.alura.com.br/curso-online-arquitetura-de-solucoes-com-ia-e-agentes"
+     ]
+    ],
+    "lista do que melhorar escrita."
+   ],
+   "2027-07-13": [
+    "Exercícios: árvores",
+    "6 exercícios com árvores e recursão. Explique cada solução em voz alta.",
+    [
+     [
+      "Beecrowd: exercícios",
+      "https://judge.beecrowd.com/pt/"
+     ],
+     [
+      "Alura: Estrutura de dados com Python (12 h)",
+      "https://www.alura.com.br/curso-online-estrutura-de-dados-python"
+     ]
+    ],
+    "6 exercícios aceitos."
+   ],
+   "2027-07-14": [
+    "Candidaturas",
+    "Envie candidaturas para estágios em IA e dados e responda as conversas pendentes.",
+    [
+     [
+      "Painel: roadmap",
+      "#roadmap"
+     ]
+    ],
+    "15 candidaturas enviadas no total do mês."
+   ],
+   "2027-07-15": [
+    "Fechamento",
+    "Autoavaliação final, candidaturas da semana e plano de estudos junto com a faculdade.",
+    [
+     [
+      "Painel: roadmap",
+      "#roadmap"
+     ]
+    ],
+    "autoavaliação final e plano escrito."
+   ]
+  },
+  "PROJ": {
+   "2027-06-20": "finetune-financas",
+   "2027-06-21": "finetune-financas",
+   "2027-06-22": "finetune-financas",
+   "2027-06-23": "projeto-final",
+   "2027-06-24": "projeto-final",
+   "2027-06-25": "projeto-final",
+   "2027-06-26": "projeto-final",
+   "2027-06-27": "projeto-final",
+   "2027-06-28": "projeto-final",
+   "2027-06-29": "projeto-final",
+   "2027-06-30": "projeto-final"
+  },
+  "CERTDAY": {
+   "2027-06-18": "AWS Certified AI Practitioner",
+   "2027-06-20": "Alura: Unsloth, fine-tuning do Llama 3",
+   "2027-07-03": "Alura: Arquitetura de IA",
+   "2027-07-06": "Alura: Estrutura de dados com Python"
+  },
+  "OFF": {}
+ }
+]
