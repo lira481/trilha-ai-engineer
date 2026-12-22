@@ -4,6 +4,8 @@ import Link from "next/link";
 import { usePathname } from "next/navigation";
 import { useRef } from "react";
 import { downloadCopy, restoreCopy } from "@/lib/progress";
+import { toggleTheme } from "@/lib/theme";
+import { Moon, Sun } from "./icons";
 
 const pages = [
   { href: "/", label: "Trilha" },
@@ -33,6 +35,10 @@ export function Header() {
       <div className="-mx-1 flex">
         <button type="button" className={action} onClick={downloadCopy}>Salvar cópia</button>
         <button type="button" className={action} onClick={() => file.current?.click()}>Restaurar cópia</button>
+        <button type="button" className={`${action} grid min-w-11 place-items-center`} onClick={toggleTheme}>
+          <span className="when-light"><Moon /><span className="sr-only">Mudar para a versão escura</span></span>
+          <span className="when-dark"><Sun /><span className="sr-only">Mudar para a versão clara</span></span>
+        </button>
         <input
           ref={file}
           type="file"

@@ -19,6 +19,15 @@
 :root[data-theme="light"] { color-scheme: light; }
 :root[data-theme="dark"] { color-scheme: dark; }
 
+/* Botão de tema: mostra a lua na versão clara e o sol na escura. */
+.when-dark { display: none; }
+:root[data-theme="dark"] .when-light { display: none; }
+:root[data-theme="dark"] .when-dark { display: block; }
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]) .when-light { display: none; }
+  :root:not([data-theme="light"]) .when-dark { display: block; }
+}
+
 /* Uma cor por mês. --c pinta formas; --ct é a mesma cor ajustada para texto. */
 [data-month] { --ct: light-dark(color-mix(in oklab, var(--c) 78%, #000), color-mix(in oklab, var(--c) 72%, #fff)); }
 [data-month="0"] { --c: light-dark(#0071e3, #2997ff); }
