@@ -1,7 +1,7 @@
 "use client";
 
-import { AnimatePresence, motion, useReducedMotion, useScroll, useSpring } from "motion/react";
-import { useRef } from "react";
+import { AnimatePresence, motion, useMotionValue, useReducedMotion, useSpring } from "motion/react";
+import { useEffect, useRef } from "react";
 import { setDay, useProgress } from "@/lib/progress";
 import { daysOf, shortDate, weekday, type Day, type Month, type Week } from "@/lib/roadmap";
 import { Check, Chevron } from "./icons";
@@ -15,6 +15,31 @@ const originOf = (el: Element): Origin => {
   const r = el.getBoundingClientRect();
   return { x: r.left + r.width / 2, y: r.top + r.height / 2 };
 };
+
+/** Linha do tronco: cresce até perto do fim da tela conforme a rolagem. */
+function Trunk() {
+  const ref = useRef<HTMLElement>(null);
+  const still = useReducedMotion();
+  const target = useMotionValue(0);
+  const drawn = useSpring(target, { stiffness: 120, damping: 30 });
+
+  useEffect(() => {
+    const measure = () => {
+      const tree = ref.current?.parentElement?.getBoundingClientRect();
+      if (tree?.height) target.set(Math.min(1, Math.max(0, (window.innerHeight * 0.92 - tree.top) / tree.height)));
+    };
+    // O tamanho da página muda quando um mês abre ou fecha, sem haver rolagem.
+    const ro = new ResizeObserver(measure);
+    ro.observe(document.body);
+    addEventListener("scroll", measure, { passive: true });
+    return () => {
+      ro.disconnect();
+      removeEventListener("scroll", measure);
+    };
+  }, [target]);
+
+  return <motion.i ref={ref} className="trunk" style={{ scaleY: still ? 1 : drawn }} />;
+}
 
 /** Trecho do tronco aceso na cor do mês. */
 const Lit = ({ on }: { on: boolean }) => (
@@ -122,10 +147,7 @@ export function MonthBranch({ month, expanded, toggle, today, open }: { month: M
   const { days } = useProgress();
   const list = daysOf(month);
   const done = list.filter((d) => days[d.date]).length;
-  const tree = useRef<HTMLDivElement>(null);
   const still = useReducedMotion();
-  const { scrollYProgress } = useScroll({ target: tree, offset: ["start 92%", "end 92%"] });
-  const drawn = useSpring(scrollYProgress, { stiffness: 120, damping: 30 });
   let n = 0;
   // Folgas e semanas acendem quando o último dia de estudo antes delas foi concluído.
   const litBefore = (date: string) => Boolean(days[list.findLast((d) => d.date < date)?.date ?? ""]);
@@ -166,8 +188,8 @@ export function MonthBranch({ month, expanded, toggle, today, open }: { month: M
                 Prévia: no fim de cada mês o plano é ajustado conforme o que você realmente fez.
               </p>
             )}
-            <div ref={tree} className="tree pb-10">
-              <motion.i className="trunk" style={{ scaleY: still ? 1 : drawn }} />
+            <div className="tree pb-10">
+              <Trunk />
               {month.weeks.map((week) => (
                 <div key={week.id}>
                   <WeekNode week={week} lit={litBefore(week.start)} open={open} />
