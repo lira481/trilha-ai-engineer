@@ -84,7 +84,20 @@ function entriesOf(m: RawMonth, start: string, end: string): Entry[] {
   return out;
 }
 
-export const months: Month[] = (raw as unknown as RawMonth[]).map((m, index) => ({
+/** Devolve os trechos ocultos ao lugar deles. O caminho é "m1/DAYS/2026-12-22/2/0/0". */
+function withOverlay(source: RawMonth[], overlay: Record<string, string>): RawMonth[] {
+  const copy = structuredClone(source);
+  for (const [path, text] of Object.entries(overlay)) {
+    const [id, ...keys] = path.split("/");
+    const last = keys.pop()!;
+    let node = copy.find((m) => m.id === id) as unknown as Record<string, unknown> | undefined;
+    for (const k of keys) node = node?.[k] as Record<string, unknown> | undefined;
+    if (node) node[last] = text;
+  }
+  return copy;
+}
+
+const build = (overlay: Record<string, string>): Month[] => withOverlay(raw as unknown as RawMonth[], overlay).map((m, index) => ({
   id: m.id,
   index,
   name: m.n,
@@ -106,6 +119,16 @@ export const months: Month[] = (raw as unknown as RawMonth[]).map((m, index) => 
     entries: entriesOf(m, w.ini, w.fim),
   })),
 }));
+
+/** Versão pública. Datas e ids são iguais nas duas versões; só alguns textos mudam. */
+export const months = build({});
+
+let cached: { overlay: Record<string, string>; months: Month[] } | undefined;
+/** Versão completa, para o dono. */
+export function fullMonths(overlay: Record<string, string>) {
+  if (cached?.overlay !== overlay) cached = { overlay, months: build(overlay) };
+  return cached.months;
+}
 
 export const daysOf = (m: Month): Day[] =>
   m.weeks.flatMap((w) => w.entries.flatMap((e) => (e.kind === "day" ? [e.day] : [])));

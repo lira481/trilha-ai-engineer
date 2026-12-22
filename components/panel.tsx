@@ -1,10 +1,12 @@
 "use client";
 
+import NextLink from "next/link";
 import { AnimatePresence, motion, useReducedMotion } from "motion/react";
 import { useCallback, useEffect, useRef, useState } from "react";
-import { setDay, setGoal, setNote, useProgress } from "@/lib/progress";
-import { allDays, allWeeks, monthOfDay, shortDate, weekday, type Day, type Link, type Week } from "@/lib/roadmap";
+import { setDay, setGoal, setNote, useOwner, useProgress } from "@/lib/progress";
+import { allDays, allWeeks, daysOf, monthOfDay, shortDate, weekday, type Day, type Link, type Month, type Week } from "@/lib/roadmap";
 import { Arrow, Check, Chevron, Close } from "./icons";
+import { Problem } from "./problem";
 import type { Origin } from "./tree";
 
 const Badge = ({ children }: { children: string }) => (
@@ -26,7 +28,7 @@ function Links({ items }: { items: Link[] }) {
         return (
           <li key={l.label + l.url}>
             {l.url.startsWith("#") ? (
-              <span className={cls}>{body}</span>
+              <NextLink href={l.url === "#areas" ? "/areas" : "/visao-geral"} className={`${cls} transition-colors hover:bg-well`}>{body}</NextLink>
             ) : (
               <a href={l.url} target="_blank" rel="noopener noreferrer" className={`${cls} transition-colors hover:bg-well`}>
                 {body}
@@ -41,13 +43,18 @@ function Links({ items }: { items: Link[] }) {
 }
 
 function Note({ id, label, placeholder }: { id: string; label: string; placeholder: string }) {
-  const value = useProgress().notes[id] ?? "";
+  const { notes, unsaved } = useProgress();
+  const value = notes[id] ?? "";
   return (
     <label className="block">
-      <span className="mb-2 block text-[15px] font-semibold">{label}</span>
+      <span className="mb-2 flex justify-between text-[15px] font-semibold">
+        {label}
+        <span className="font-normal text-muted" aria-live="polite">{unsaved ? "Salvando…" : value && "Salvo"}</span>
+      </span>
       <textarea
         id={`nota-${id}`}
         rows={3}
+        maxLength={20000}
         value={value}
         placeholder={placeholder}
         onChange={(e) => setNote(id, e.target.value)}
@@ -59,10 +66,12 @@ function Note({ id, label, placeholder }: { id: string; label: string; placehold
 
 function DayBody({ day }: { day: Day }) {
   const done = Boolean(useProgress().days[day.date]);
+  const owner = useOwner();
   return (
     <>
       <p className="text-[16px] text-muted">
         {weekday(day.date)}, {shortDate(day.date)}
+        {weekday(day.date) === "domingo" && " · Domingo: estudo normal; se atrasou, use para recuperar"}
       </p>
       <h2 id="painel-titulo" className="display mt-1 pr-10 text-[clamp(28px,4vw,38px)]">{day.title}</h2>
       <p className="mt-5 text-[18px] leading-relaxed">{day.text}</p>
@@ -78,23 +87,30 @@ function DayBody({ day }: { day: Day }) {
         </ul>
       )}
       <div className="mt-6"><Links items={day.links} /></div>
-      <div className="mt-6"><Note id={day.date} label="Anotação do dia" placeholder="O que travou, o que ficou claro…" /></div>
-      <button
-        type="button"
-        aria-pressed={done}
-        onClick={() => setDay(day.date, !done)}
-        className={`mt-6 flex h-13 w-full items-center justify-center gap-2 rounded-full text-[17px] font-semibold transition-colors ${done ? "pop bg-well text-month-text" : "bg-month-text text-on"}`}
-      >
-        {done && <Check className="size-5" />}
-        {done ? "Dia concluído" : "Concluir o dia"}
-      </button>
+      {owner ? (
+        <>
+          <div className="mt-6"><Note id={day.date} label="Anotação do dia" placeholder="O que travou, o que ficou claro…" /></div>
+          <button
+            type="button"
+            aria-pressed={done}
+            onClick={() => setDay(day.date, !done)}
+            className={`mt-6 flex h-13 w-full items-center justify-center gap-2 rounded-full text-[17px] font-semibold transition-colors ${done ? "pop bg-well text-month-text" : "bg-month-text text-on"}`}
+          >
+            {done && <Check className="size-5" />}
+            {done ? "Dia concluído" : "Concluir o dia"}
+          </button>
+        </>
+      ) : (
+        done && <p className="mt-6 flex items-center gap-2 font-semibold text-month-text"><Check className="size-5" /> Dia concluído</p>
+      )}
     </>
   );
 }
 
 function WeekBody({ week }: { week: Week }) {
   const { goals } = useProgress();
-  const prev = allWeeks[allWeeks.indexOf(week) - 1];
+  const owner = useOwner();
+  const prev = allWeeks[allWeeks.findIndex((w) => w.id === week.id) - 1];
   const pending = prev?.goals.some((g) => g.required && !goals[g.id]);
   return (
     <>
@@ -103,7 +119,7 @@ function WeekBody({ week }: { week: Week }) {
       </p>
       <h2 id="painel-titulo" className="display mt-1 pr-10 text-[clamp(28px,4vw,38px)]">{week.title}</h2>
       <p className="mt-5 text-[18px] leading-relaxed">{week.focus}</p>
-      {pending && (
+      {owner && pending && (
         <p className="mt-4 text-[15px] text-muted">
           Ainda faltam metas obrigatórias da {prev.name}. Termine-as antes de começar aqui (o domingo existe para isso).
         </p>
@@ -112,8 +128,8 @@ function WeekBody({ week }: { week: Week }) {
       <ul>
         {week.goals.map((g) => (
           <li key={g.id}>
-            <label className="flex min-h-12 cursor-pointer items-start gap-3 py-2.5">
-              <input type="checkbox" className="peer sr-only" checked={Boolean(goals[g.id])} onChange={(e) => setGoal(g.id, e.target.checked)} />
+            <label className="flex min-h-12 items-start gap-3 py-2.5">
+              <input type="checkbox" className="peer sr-only" disabled={!owner} checked={Boolean(goals[g.id])} onChange={(e) => setGoal(g.id, e.target.checked)} />
               <span className="mt-px grid size-6 shrink-0 place-items-center rounded-full text-transparent ring-2 ring-line ring-inset transition-colors peer-checked:bg-month-text peer-checked:text-on peer-checked:ring-0 peer-focus-visible:outline-3 peer-focus-visible:outline-month">
                 <Check className="size-3.5" />
               </span>
@@ -129,21 +145,23 @@ function WeekBody({ week }: { week: Week }) {
       <p>{week.project}</p>
       <h3 className="mt-6 mb-3 text-[19px] font-semibold">Materiais</h3>
       <Links items={week.materials} />
-      <div className="mt-6">
-        <Note id={week.id} label="Anotações da semana" placeholder="O que travou, o que ficou claro, dúvidas para levar pro Claude…" />
-      </div>
+      {owner && (
+        <div className="mt-6">
+          <Note id={week.id} label="Anotações da semana" placeholder="O que travou, o que ficou claro, dúvidas para levar pro Claude…" />
+        </div>
+      )}
     </>
   );
 }
 
 const spring = { type: "spring", stiffness: 260, damping: 28 } as const;
 
-export function Panel({ id, origin, go, close }: { id: string; origin: Origin; go: (id: string) => void; close: () => void }) {
+export function Panel({ months, id, origin, go, close }: { months: Month[]; id: string; origin: Origin; go: (id: string) => void; close: () => void }) {
   const ref = useRef<HTMLDialogElement>(null);
   const [dir, setDir] = useState(0);
   const still = useReducedMotion();
-  const day = allDays.find((d) => d.date === id);
-  const week = allWeeks.find((w) => w.id === id);
+  const day = months.flatMap(daysOf).find((d) => d.date === id);
+  const week = months.flatMap((m) => m.weeks).find((w) => w.id === id);
   const month = monthOfDay(day?.date ?? week!.start)!;
   const items: string[] = day ? allDays.map((d) => d.date) : allWeeks.map((w) => w.id);
   const at = items.indexOf(id);
@@ -229,6 +247,7 @@ export function Panel({ id, origin, go, close }: { id: string; origin: Origin; g
           </div>
         </motion.div>
       </div>
+      <Problem />
     </dialog>
   );
 }

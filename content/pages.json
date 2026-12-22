@@ -1,0 +1,511 @@
+{
+ "overview": {
+  "title": "Sete meses até a primeira vaga em IA",
+  "intro": "Todos os meses já têm calendário dia a dia: toque no botão de cada um. Os meses 2 a 7 são uma prévia; no fim de cada mês o próximo é ajustado com base no que você realmente fez. A ordem segue o que as vagas pedem: Python primeiro, ML como base, e o peso maior em sistemas com LLM (RAG, agentes, produção).",
+  "steps": [
+   [
+    "Mês 1 · 22/12 a 18/01",
+    "Python do zero em português, Git, testes, pandas, gráficos, primeiro modelo de machine learning, LLM no seu PC, FastAPI e Docker. 4 projetos."
+   ],
+   [
+    "Mês 2 · 19/01 a 15/02",
+    "Matemática, estatística, probabilidade e NumPy na Alura. Em 31/01 começa a especialização do Andrew Ng (Stanford), com 1 mês de Coursera Plus. Projeto: modelo de risco de crédito servido como API. Comece a aplicar para estágios."
+   ],
+   [
+    "Mês 3 · até 15/03",
+    "Fim da especialização do Andrew Ng, com o certificado, e cancelamento do Coursera. Depois, PyTorch, transformers e Hugging Face em português. Projetos: um mini GPT e um classificador de sentimento."
+   ],
+   [
+    "Mês 4 · até 15/04",
+    "Redes para imagens, fine-tuning com LoRA, APIs do Gemini e do Claude, LangChain e RAG. Projeto: rag-copom, que responde sobre as atas do Copom citando a fonte."
+   ],
+   [
+    "Mês 5 · até 15/05",
+    "Agentes com LangChain, LangGraph e Google ADK, MCP e SQL. Projeto: agente-financeiro, que consulta o Banco Central e as atas do Copom."
+   ],
+   [
+    "Mês 6 · até 15/06",
+    "Nuvem, Amazon Bedrock e agentes na AWS, preparação para a prova em português, CI/CD, deploy, avaliação automática e MLflow. O agente-financeiro vai para produção."
+   ],
+   [
+    "Mês 7 · até 15/07",
+    "Prova AWS Certified AI Practitioner em português, fine-tuning com Unsloth, projeto final, arquitetura de IA, estrutura de dados e preparação para entrevistas."
+   ]
+  ],
+  "rule": [
+   "Regra de ouro dos projetos",
+   "Você digita todo o código. A IA entra como professor: explica um erro, um conceito, revisa o que você já escreveu. Ela não escreve a solução. Assim, cada linha do GitHub é algo que você sabe explicar numa entrevista."
+  ],
+  "marketTitle": "O que as vagas de AI Engineer pedem",
+  "marketIntro": "Análise de mais de mil vagas de AI Engineer em 2026 (aishippingblog.com). Percentual de vagas que citam cada item.",
+  "market": [
+   [
+    "Python",
+    82.5
+   ],
+   [
+    "AWS",
+    40.1
+   ],
+   [
+    "RAG",
+    35.9
+   ],
+   [
+    "Docker",
+    31
+   ],
+   [
+    "CI/CD",
+    29.3
+   ],
+   [
+    "Engenharia de prompt",
+    29.1
+   ],
+   [
+    "Integração de LLMs",
+    25.4
+   ],
+   [
+    "LangChain",
+    18.8
+   ],
+   [
+    "Agentes",
+    14.4
+   ],
+   [
+    "FastAPI",
+    10.7
+   ],
+   [
+    "Bancos vetoriais",
+    10.8
+   ],
+   [
+    "Fine-tuning",
+    8.5
+   ]
+  ],
+  "lead": "Sete meses, de 22/12/2026 a 15/07/2027, com cursos em português, com cerca de 4 horas por dia, fins de semana inclusive. Cada semana tem metas que destravam a próxima. No fim de cada mês a gente revisa e ajusta o seguinte."
+ },
+ "areas": {
+  "title": "As carreiras de IA dentro das empresas",
+  "intro": "Você disse que não conhece todas. Este é o mapa. O roadmap mira em AI Engineer, que é a área que mais contrata para quem vem de desenvolvimento, e passa pela base de ML e dados, que abre as portas de cientista de dados e ML Engineer se você mudar de ideia no caminho.",
+  "rows": [
+   [
+    "AI Engineer (IA aplicada, GenAI)",
+    "Constrói produtos com LLMs: assistentes, RAG sobre documentos da empresa, agentes que executam tarefas, integrações com sistemas.",
+    "Python, APIs de LLM, RAG, bancos vetoriais, agentes, FastAPI, Docker, cloud",
+    "Gosta de construir software e ver funcionando. É a mais próxima do back-end que você já estudou.",
+    1
+   ],
+   [
+    "Machine Learning Engineer",
+    "Treina modelos e os coloca em produção: recomendação, detecção de fraude, previsão.",
+    "Python, scikit-learn, PyTorch, MLOps, Docker, Kubernetes",
+    "Gosta de engenharia e também do modelo em si."
+   ],
+   [
+    "Cientista de dados",
+    "Usa estatística e modelos para responder perguntas de negócio: risco de crédito, perfil de investidor, churn. Muito comum em bancos e corretoras.",
+    "Python, SQL, estatística, pandas, scikit-learn",
+    "Gosta de números, hipóteses e de explicar resultados."
+   ],
+   [
+    "MLOps / LLMOps",
+    "Cuida da infraestrutura: pipelines de treino, deploy, monitoramento, custo dos modelos.",
+    "Docker, Kubernetes, CI/CD, MLflow, cloud",
+    "Gosta de infraestrutura e automação."
+   ],
+   [
+    "Engenheiro de dados",
+    "Constrói os pipelines que levam dados limpos para análises e modelos. Sem dados bons, não há IA.",
+    "SQL, Python, Spark, Airflow, dbt, cloud",
+    "Gosta de banco de dados e organizar fluxos."
+   ],
+   [
+    "Analista de dados",
+    "Faz consultas, dashboards e relatórios. Porta de entrada comum para a área.",
+    "SQL, Excel, Power BI, Python básico",
+    "Quer entrar mais rápido e crescer dentro da empresa."
+   ],
+   [
+    "Pesquisador de IA",
+    "Cria e melhora modelos novos. Quase sempre pede mestrado ou doutorado.",
+    "Matemática avançada, PyTorch, artigos científicos",
+    "Ama matemática e pesquisa acadêmica."
+   ],
+   [
+    "Produto e soluções em IA",
+    "Define o que construir com IA, conversa com clientes, desenha a solução. Programa pouco.",
+    "Prompt, conhecimento de LLMs, negócio",
+    "Prefere estratégia e pessoas a código."
+   ]
+  ]
+ },
+ "courses": {
+  "title": "Cursos e certificados",
+  "intro": "Os da Alura estão incluídos na assinatura e dão certificado de conclusão. Os que pesam mais para um recrutador são o do Andrew Ng e o da AWS.",
+  "rows": [
+   [
+    "Python para dados (20 h)",
+    "Alura",
+    "Mês 1",
+    "Certificado de conclusão",
+    "https://www.alura.com.br/curso-online-iniciando-data-science-python"
+   ],
+   [
+    "Git e GitHub (8 h)",
+    "Alura",
+    "Mês 1",
+    "Certificado de conclusão",
+    "https://www.alura.com.br/curso-online-git-github-dominando-controle-versao-codigo"
+   ],
+   [
+    "Python e testes com pytest (8 h)",
+    "Alura",
+    "Mês 1",
+    "Certificado de conclusão",
+    "https://www.alura.com.br/curso-online-python-tdd-explorando-testes-unitarios"
+   ],
+   [
+    "Pandas, conhecendo a biblioteca (8 h)",
+    "Alura",
+    "Mês 1",
+    "Certificado de conclusão",
+    "https://www.alura.com.br/curso-online-pandas-conhecendo-biblioteca"
+   ],
+   [
+    "Visualização de dados com Python (14 h)",
+    "Alura",
+    "Mês 1",
+    "Certificado de conclusão",
+    "https://www.alura.com.br/curso-online-data-visualization-criando-graficos-python"
+   ],
+   [
+    "Classificação com Machine Learning (8 h)",
+    "Alura",
+    "Mês 1",
+    "Certificado de conclusão",
+    "https://www.alura.com.br/curso-online-classificacao-aprendendo-classificar-dados-machine-learning"
+   ],
+   [
+    "LLMs e OpenAI em aplicações Python (6 h)",
+    "Alura",
+    "Mês 1",
+    "Certificado de conclusão",
+    "https://www.alura.com.br/curso-online-ai-apps-llms"
+   ],
+   [
+    "Engenharia de Prompt (6 h)",
+    "Alura",
+    "Mês 1",
+    "Certificado de conclusão",
+    "https://www.alura.com.br/curso-online-engenharia-prompt-criando-prompts-eficazes-ia-generativa"
+   ],
+   [
+    "FastAPI e Python (8 h)",
+    "Alura",
+    "Mês 1 (apoio)",
+    "Certificado de conclusão",
+    "https://www.alura.com.br/curso-online-api-rest-fastapi-bancodedados-python-web"
+   ],
+   [
+    "Containers com Docker (8 h)",
+    "Alura",
+    "Mês 1 (apoio)",
+    "Certificado de conclusão",
+    "https://www.alura.com.br/curso-online-devops-construindo-gerindo-containers-docker"
+   ],
+   [
+    "Matemática para Data Science (14 h)",
+    "Alura",
+    "Mês 2",
+    "Certificado de conclusão",
+    "https://www.alura.com.br/curso-online-matematica-data-science-construindo-base"
+   ],
+   [
+    "NumPy (8 h)",
+    "Alura",
+    "Mês 2",
+    "Certificado de conclusão",
+    "https://www.alura.com.br/curso-online-numpy-analise-numerica-eficiente-pythons"
+   ],
+   [
+    "Estatística, resumindo e analisando dados (10 h)",
+    "Alura",
+    "Mês 2",
+    "Certificado de conclusão",
+    "https://www.alura.com.br/curso-online-estatistica-python-resumindo-analisando-dados"
+   ],
+   [
+    "Estatística, probabilidade e amostragem (10 h)",
+    "Alura",
+    "Mês 2",
+    "Certificado de conclusão",
+    "https://www.alura.com.br/curso-online-estatistica-probabilidade-e-amostragem"
+   ],
+   [
+    "Testes estatísticos com Python (6 h)",
+    "Alura",
+    "Mês 2",
+    "Certificado de conclusão",
+    "https://www.alura.com.br/curso-online-data-science-introducao-a-testes-estatisticos-com-python"
+   ],
+   [
+    "Validação de modelos e métricas (8 h)",
+    "Alura",
+    "Mês 2 (apoio)",
+    "Certificado de conclusão",
+    "https://www.alura.com.br/curso-online-classificacao-validacao-modelos-metricas-avaliacao"
+   ],
+   [
+    "Otimizando modelos (8 h)",
+    "Alura",
+    "Mês 2 (apoio)",
+    "Certificado de conclusão",
+    "https://www.alura.com.br/curso-online-classificacao-otimizando-modelos-machine-learning"
+   ],
+   [
+    "Machine Learning Specialization, Andrew Ng",
+    "Coursera, em inglês",
+    "Meses 2 e 3",
+    "Certificado de Stanford e DeepLearning.AI",
+    "https://www.coursera.org/specializations/machine-learning-introduction"
+   ],
+   [
+    "PyTorch, detecção de fraudes (8 h)",
+    "Alura",
+    "Mês 3",
+    "Certificado de conclusão",
+    "https://www.alura.com.br/curso-online-pytorch-redes-neurais"
+   ],
+   [
+    "Treinando uma rede neural com PyTorch (8 h)",
+    "Alura",
+    "Mês 3",
+    "Certificado de conclusão",
+    "https://www.alura.com.br/curso-online-treinando-rede-neural-pytorch"
+   ],
+   [
+    "Transformers com PyTorch (10 h)",
+    "Alura",
+    "Mês 3",
+    "Certificado de conclusão",
+    "https://www.alura.com.br/curso-online-pytorch-transformers"
+   ],
+   [
+    "Hugging Face, explorando modelos de IA (10 h)",
+    "Alura",
+    "Mês 3",
+    "Certificado de conclusão",
+    "https://www.alura.com.br/curso-online-hugging-face-explorando-aplicando-solucoes-modelos-ia"
+   ],
+   [
+    "Hugging Face, transferindo aprendizado (8 h)",
+    "Alura",
+    "Mês 3",
+    "Certificado de conclusão",
+    "https://www.alura.com.br/curso-online-hugging-face-transferindo-aprendizado-modelos-nlp"
+   ],
+   [
+    "Redes convolucionais com PyTorch (10 h)",
+    "Alura",
+    "Mês 4",
+    "Certificado de conclusão",
+    "https://www.alura.com.br/curso-online-cnn-redes-neurais-convolucionais-deep-learning-pytorch"
+   ],
+   [
+    "Fine-tuning e quantização de modelos de linguagem (10 h)",
+    "Alura",
+    "Mês 4",
+    "Certificado de conclusão",
+    "https://www.alura.com.br/curso-online-fine-tuning-ia"
+   ],
+   [
+    "Gemini e Python, ferramentas com a API (8 h)",
+    "Alura",
+    "Mês 4",
+    "Certificado de conclusão",
+    "https://www.alura.com.br/curso-online-gemini-python-criando-ferramentas-api"
+   ],
+   [
+    "Claude e Python, assistentes com a API (8 h)",
+    "Alura",
+    "Mês 4",
+    "Certificado de conclusão",
+    "https://www.alura.com.br/curso-online-claude-python-desenvolva-assistentes-api-anthropic"
+   ],
+   [
+    "Gemini e LangChain, orquestrando LLMs (8 h)",
+    "Alura",
+    "Mês 4",
+    "Certificado de conclusão",
+    "https://www.alura.com.br/curso-online-python-gemini-orquestrando-llms-langchain"
+   ],
+   [
+    "Arquiteturas RAG com LLMs (8 h)",
+    "Alura",
+    "Mês 4",
+    "Certificado de conclusão",
+    "https://www.alura.com.br/curso-online-langchain-chatbots-rag"
+   ],
+   [
+    "Técnicas avançadas de RAG (10 h)",
+    "Alura",
+    "Mês 4",
+    "Certificado de conclusão",
+    "https://www.alura.com.br/curso-online-langchain-rag-avancado"
+   ],
+   [
+    "LangChain, desenvolva agentes (8 h)",
+    "Alura",
+    "Mês 5",
+    "Certificado de conclusão",
+    "https://www.alura.com.br/curso-online-langchain-desenvolva-agentes-inteligencia-artificial"
+   ],
+   [
+    "Assistentes conversacionais com LangChain (8 h)",
+    "Alura",
+    "Mês 5",
+    "Certificado de conclusão",
+    "https://www.alura.com.br/curso-online-langchain-agente-ia"
+   ],
+   [
+    "Google ADK, orquestrando agentes (8 h)",
+    "Alura",
+    "Mês 5",
+    "Certificado de conclusão",
+    "https://www.alura.com.br/curso-online-google-adk-agents"
+   ],
+   [
+    "LangGraph, agentes e multiagentes (10 h)",
+    "Alura",
+    "Mês 5",
+    "Certificado de conclusão",
+    "https://www.alura.com.br/curso-online-langgraph-multiagentes"
+   ],
+   [
+    "Protocolos de agentes: MCP e A2A (12 h)",
+    "Alura",
+    "Mês 5",
+    "Certificado de conclusão",
+    "https://www.alura.com.br/curso-online-protocolos-agentes-inteligentes"
+   ],
+   [
+    "Projeto de Agentes Inteligentes (6 h)",
+    "Alura",
+    "Mês 5",
+    "Certificado de conclusão",
+    "https://www.alura.com.br/curso-online-projeto-agente-inteligente"
+   ],
+   [
+    "SQL, consultas e manipulação de dados (14 h)",
+    "Alura",
+    "Mês 5",
+    "Certificado de conclusão",
+    "https://www.alura.com.br/curso-online-sqlite-aprendendo-construir-instrucoes-consultas"
+   ],
+   [
+    "Fundamentos de nuvem (8 h)",
+    "Alura",
+    "Mês 6",
+    "Certificado de conclusão",
+    "https://www.alura.com.br/curso-online-fundamentos-nuvem-construindo-base"
+   ],
+   [
+    "Amazon Bedrock e Python, chatbots (8 h)",
+    "Alura",
+    "Mês 6",
+    "Certificado de conclusão",
+    "https://www.alura.com.br/curso-online-amazon-bedrock-python-chatbots-ferramentas-geracao-imagens-ia"
+   ],
+   [
+    "Agentes de IA na AWS (10 h)",
+    "Alura",
+    "Mês 6",
+    "Certificado de conclusão",
+    "https://www.alura.com.br/curso-online-amazon-bedrock-aws-ia"
+   ],
+   [
+    "Amazon Bedrock e Python, embeddings e modelos customizados (8 h)",
+    "Alura",
+    "Mês 6",
+    "Certificado de conclusão",
+    "https://www.alura.com.br/curso-online-amazon-bedrock-python-ferramentas-categorizacao-modelos-customizados-ia"
+   ],
+   [
+    "Docker e GitHub Actions, do build ao deploy (20 h)",
+    "Alura",
+    "Mês 6",
+    "Certificado de conclusão",
+    "https://www.alura.com.br/curso-online-entrega-continua-docker-githubactions-python"
+   ],
+   [
+    "Avaliação de LLMs com GitHub Actions e Deepeval (10 h)",
+    "Alura",
+    "Mês 6",
+    "Certificado de conclusão",
+    "https://www.alura.com.br/curso-online-gitactions-mlflow-deepeval"
+   ],
+   [
+    "MLflow, ciclo de vida de modelos (12 h)",
+    "Alura",
+    "Mês 6",
+    "Certificado de conclusão",
+    "https://www.alura.com.br/curso-online-mlflow-gestao-rastreabilidade-modelos"
+   ],
+   [
+    "Preparação para o AWS AI Practitioner",
+    "AWS Skill Builder e guia oficial",
+    "Mês 6",
+    "Preparação grátis; a prova é paga",
+    "https://docs.aws.amazon.com/pt_br/aws-certification/latest/ai-practitioner-01/ai-practitioner-01.html"
+   ],
+   [
+    "Unsloth, fine-tuning do Llama 3 (8 h)",
+    "Alura",
+    "Mês 7",
+    "Certificado de conclusão",
+    "https://www.alura.com.br/curso-online-unsloth-domine-fine-tuning-poder-llama-3"
+   ],
+   [
+    "Arquitetura de IA: LLMs, RAG e MLOps (10 h)",
+    "Alura",
+    "Mês 7",
+    "Certificado de conclusão",
+    "https://www.alura.com.br/curso-online-arquitetura-de-solucoes-com-ia-e-agentes"
+   ],
+   [
+    "Estrutura de dados com Python (12 h)",
+    "Alura",
+    "Mês 7",
+    "Certificado de conclusão",
+    "https://www.alura.com.br/curso-online-estrutura-de-dados-python"
+   ],
+   [
+    "AWS Certified AI Practitioner",
+    "AWS",
+    "Mês 7",
+    "Certificação oficial, prova em português",
+    "https://aws.amazon.com/pt/certification/certified-ai-practitioner/"
+   ],
+   [
+    "Python 3, Mundo 1 (Gustavo Guanabara)",
+    "Curso em Vídeo, no YouTube",
+    "Mês 1, para tirar dúvidas",
+    "Grátis",
+    "https://www.youtube.com/playlist?list=PLHz_AreHm4dlKP6QQCekuIPky1CiwmdI6"
+   ],
+   [
+    "Estatística e probabilidade",
+    "Khan Academy",
+    "Mês 2, para praticar",
+    "Grátis",
+    "https://pt.khanacademy.org/math/statistics-probability"
+   ]
+  ]
+ }
+}

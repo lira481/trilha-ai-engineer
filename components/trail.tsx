@@ -1,10 +1,10 @@
 "use client";
 
 import { AnimatePresence, motion } from "motion/react";
-import { useEffect, useState } from "react";
+import { useEffect, useEffectEvent, useState } from "react";
 import { glide } from "@/lib/glide";
 import { streak, useProgress } from "@/lib/progress";
-import { allDays, allWeeks, currentMonth, months, shortDate } from "@/lib/roadmap";
+import { allDays, allWeeks, currentMonth, fullMonths, months as publicMonths, shortDate } from "@/lib/roadmap";
 import { useToday } from "@/lib/today";
 import { Panel } from "./panel";
 import { Ring } from "./ring";
@@ -15,7 +15,8 @@ const ease = [0.2, 0.7, 0.2, 1] as const;
 
 export function Trail() {
   const today = useToday();
-  const { days, goals } = useProgress();
+  const { days, goals, secret, status } = useProgress();
+  const months = secret ? fullMonths(secret.overlay) : publicMonths;
   const now = currentMonth(today);
   const [toggled, setToggled] = useState<Record<string, boolean>>({});
   const [seen, setSeen] = useState(now.id);
@@ -29,7 +30,7 @@ export function Trail() {
 
   useEffect(() => {
     const io = new IntersectionObserver((es) => es.forEach((e) => e.isIntersecting && setSeen(e.target.id)), { rootMargin: "-45% 0px -54% 0px" });
-    months.forEach((m) => io.observe(document.getElementById(m.id)!));
+    publicMonths.forEach((m) => io.observe(document.getElementById(m.id)!));
     return () => io.disconnect();
   }, []);
 
@@ -42,6 +43,17 @@ export function Trail() {
     show(id);
     glide(id, "start");
   };
+
+  // Links como /#m3 abrem o mês direto.
+  const openHash = useEffectEvent(() => {
+    const id = location.hash.slice(1);
+    if (publicMonths.some((m) => m.id === id)) goMonth(id);
+  });
+  useEffect(() => {
+    openHash();
+    addEventListener("hashchange", openHash);
+    return () => removeEventListener("hashchange", openHash);
+  }, []);
 
   return (
     <>
@@ -67,11 +79,11 @@ export function Trail() {
       </nav>
 
       <main className="mx-auto max-w-[1120px] px-4 sm:px-6">
-        <header className="flex flex-col items-center pt-[clamp(56px,11vh,120px)] text-center">
+        <header className="flex flex-col items-center pt-[clamp(40px,8vh,96px)] text-center">
           <motion.h1 className="display max-w-[900px] text-[clamp(44px,8.2vw,96px)]" initial={{ y: 24 }} animate={{ y: 0 }} transition={{ duration: 0.9, ease }}>
             AI Engineer, do Python ao primeiro agente
           </motion.h1>
-          <motion.dl className="mt-12 flex flex-wrap items-center justify-center gap-x-14 gap-y-6" initial={{ y: 24 }} animate={{ y: 0 }} transition={{ duration: 0.9, delay: 0.08, ease }}>
+          <motion.dl aria-busy={status === "loading"} className="mt-12 flex aria-busy:opacity-40 transition-opacity duration-500 flex-wrap items-center justify-center gap-x-14 gap-y-6" initial={{ y: 24 }} animate={{ y: 0 }} transition={{ duration: 0.9, delay: 0.08, ease }}>
             <div className="flex items-center gap-4 text-left">
               <Ring value={done / allDays.length} size={64} width={6} />
               <div className="flex flex-col-reverse">
@@ -108,7 +120,7 @@ export function Trail() {
       </main>
 
       <AnimatePresence>
-        {panel && <Panel key="painel" id={panel.id} origin={panel.origin} go={(id) => setPanel({ ...panel, id })} close={() => setPanel(null)} />}
+        {panel && <Panel key="painel" months={months} id={panel.id} origin={panel.origin} go={(id) => setPanel({ ...panel, id })} close={() => setPanel(null)} />}
       </AnimatePresence>
     </>
   );

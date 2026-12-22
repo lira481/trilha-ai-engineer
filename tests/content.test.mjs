@@ -19,7 +19,9 @@ test("7 meses, 29 semanas e 197 dias", () => {
 });
 
 test("nenhum trecho privado no arquivo público", () =>
-  assert.doesNotMatch(JSON.stringify(months), /R\$|\bXP\b|superintendente/));
+  assert.doesNotMatch(JSON.stringify([months, json("../content/pages.json")]), /R\$|\bXP\b|superintendente/));
+
+test("as páginas do menu não mudaram", () => assert.equal(sha(json("../content/pages.json")), sums.paginas));
 
 test("público + trechos ocultos = painel original", { skip: !existsSync(overlayUrl) }, () => {
   const full = structuredClone(months);

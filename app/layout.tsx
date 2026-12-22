@@ -1,10 +1,12 @@
 import type { Metadata, Viewport } from "next";
 import type { ReactNode } from "react";
 import "@fontsource-variable/inter/opsz.css";
+import { Header } from "@/components/header";
+import { Problem } from "@/components/problem";
 import "./globals.css";
 
 export const metadata: Metadata = {
-  title: "Trilha AI Engineer",
+  title: { default: "Trilha AI Engineer", template: "%s · Trilha AI Engineer" },
   description: "Sete meses de estudo, do Python ao primeiro agente, em forma de árvore.",
 };
 
@@ -18,7 +20,11 @@ export const viewport: Viewport = {
 export default function RootLayout({ children }: { children: ReactNode }) {
   return (
     <html lang="pt-BR">
-      <body>{children}</body>
+      <body>
+        <Header />
+        {children}
+        <Problem />
+      </body>
     </html>
   );
 }

@@ -139,6 +139,34 @@
     to { box-shadow: 0 0 0 26px transparent; }
   }
 
+  /* Textos que vêm prontos do painel antigo e a tabela de cursos. */
+  .prose h2 { font-size: clamp(30px, 5vw, 52px); font-weight: 650; letter-spacing: -0.035em; line-height: 1.08; margin: 0 0 20px; }
+  .prose h3 { font-size: 24px; font-weight: 600; letter-spacing: -0.025em; margin: 48px 0 14px; }
+  .prose .sub { font-size: 19px; color: var(--muted); max-width: 720px; }
+  .prose .mut { color: var(--muted); font-size: 15px; margin: 4px 0 14px; }
+  .prose a { color: var(--accent); font-weight: 500; }
+  .prose a:hover { text-decoration: underline; }
+  .prose .plain { list-style: disc; padding-left: 20px; }
+  .prose .q { list-style: decimal; padding-left: 24px; }
+  .prose li { margin-block: 10px; }
+  .prose .card { padding: 24px; }
+  .prose .card h3 { margin-top: 0; }
+  .prose .card p { margin-block: 10px; }
+  .prose .grid2, .prose .alt { display: grid; gap: 28px; grid-template-columns: repeat(auto-fit, minmax(min(100%, 290px), 1fr)); align-items: start; }
+  .prose .mk { display: grid; grid-template-columns: 70px 1fr 80px; gap: 16px; align-items: center; margin-top: 18px; }
+  .prose .bar { height: 10px; border-radius: 9px; background: var(--well); overflow: hidden; }
+  .prose .bar div { height: 100%; background: var(--accent); border-radius: 9px; }
+  .prose table { width: 100%; border-collapse: collapse; font-size: 16px; }
+  .prose th { text-align: left; font-size: 14px; font-weight: 500; color: var(--muted); }
+  .prose th, .prose td { padding: 14px 12px; vertical-align: top; border-bottom: 1px solid var(--hairline); }
+  .prose tr:last-child td { border-bottom: 0; }
+  @media (max-width: 640px) {
+    .prose thead { display: none; }
+    .prose tr { display: block; padding: 12px; border-bottom: 1px solid var(--hairline); }
+    .prose td { display: grid; grid-template-columns: 104px 1fr; gap: 8px; padding: 3px 0; border: 0; }
+    .prose td::before { content: attr(data-l); color: var(--muted); font-size: 14px; }
+  }
+
   dialog { color: inherit; }
   dialog::backdrop { background: transparent; }
 

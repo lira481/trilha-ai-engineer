@@ -2,9 +2,10 @@
 
 import { AnimatePresence, motion, useMotionValue, useReducedMotion, useSpring } from "motion/react";
 import { useEffect, useRef } from "react";
-import { setDay, useProgress } from "@/lib/progress";
+import { setDay, useOwner, useProgress } from "@/lib/progress";
 import { daysOf, shortDate, weekday, type Day, type Month, type Week } from "@/lib/roadmap";
 import { Check, Chevron } from "./icons";
+import { Review } from "./review";
 import { Ring } from "./ring";
 
 export type Origin = { x: number; y: number };
@@ -54,6 +55,7 @@ function Mark({ children }: { children: string }) {
 
 function DayRow({ day, side, today, open }: { day: Day; side: "left" | "right"; today: boolean; open: Open }) {
   const done = Boolean(useProgress().days[day.date]);
+  const owner = useOwner();
   const still = useReducedMotion();
   const marks = [
     (day.certificate || day.links.some((l) => l.certificate)) && "Certificado",
@@ -97,19 +99,27 @@ function DayRow({ day, side, today, open }: { day: Day; side: "left" | "right"; 
           <span className="mt-0.5 block text-[18px] leading-snug font-semibold tracking-[-0.02em]">{day.title}</span>
           {marks.length > 0 && <span className="mt-2 flex flex-wrap gap-1.5">{marks.map((m) => <Mark key={m}>{m}</Mark>)}</span>}
         </button>
-        <button
-          type="button"
-          aria-pressed={done}
-          aria-label={`${done ? "Desmarcar" : "Concluir"} ${shortDate(day.date)}, ${day.title}`}
-          onClick={() => setDay(day.date, !done)}
-          className="group absolute top-3 right-3 grid size-11 place-items-center rounded-full"
-        >
-          <span
-            className={`grid size-7 place-items-center rounded-full transition-colors ${done ? "pop bg-month-text text-on" : "text-transparent ring-2 ring-line ring-inset group-hover:text-muted"}`}
+        {owner ? (
+          <button
+            type="button"
+            aria-pressed={done}
+            aria-label={`${done ? "Desmarcar" : "Concluir"} ${shortDate(day.date)}, ${day.title}`}
+            onClick={() => setDay(day.date, !done)}
+            className="group absolute top-3 right-3 grid size-11 place-items-center rounded-full"
           >
-            <Check />
-          </span>
-        </button>
+            <span
+              className={`grid size-7 place-items-center rounded-full transition-colors ${done ? "pop bg-month-text text-on" : "text-transparent ring-2 ring-line ring-inset group-hover:text-muted"}`}
+            >
+              <Check />
+            </span>
+          </button>
+        ) : (
+          done && (
+            <span className="absolute top-5 right-5 grid size-7 place-items-center rounded-full bg-month-text text-on" role="img" aria-label="Concluído">
+              <Check />
+            </span>
+          )
+        )}
       </motion.div>
     </div>
   );
@@ -188,6 +198,7 @@ export function MonthBranch({ month, expanded, toggle, today, open }: { month: M
                 Prévia: no fim de cada mês o plano é ajustado conforme o que você realmente fez.
               </p>
             )}
+            <Review month={month} />
             <div className="tree pb-10">
               <Trunk />
               {month.weeks.map((week) => (
