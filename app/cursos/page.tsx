@@ -14,10 +14,10 @@ export default function Page() {
           <tbody>
             {pages.courses.rows.map(([name, where, when, proof, url]) => (
               <tr key={url}>
-                <td data-l="Curso"><a href={url} target="_blank" rel="noopener noreferrer" className="flex min-h-11 items-center">{name}</a></td>
-                <td data-l="Onde">{where}</td>
-                <td data-l="Quando usar">{when}</td>
-                <td data-l="Comprovante">{proof}</td>
+                <td><a href={url} target="_blank" rel="noopener noreferrer" className="flex min-h-11 items-center">{name}</a></td>
+                <td>{where}</td>
+                <td>{when}</td>
+                <td>{proof}</td>
               </tr>
             ))}
           </tbody>

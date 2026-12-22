@@ -14,6 +14,7 @@
   --scrim: light-dark(rgb(29 29 31 / 0.1), rgb(0 0 0 / 0.5));
   --glass-edge: light-dark(rgb(255 255 255 / 0.9), rgb(255 255 255 / 0.16));
   --well: light-dark(rgb(0 0 0 / 0.04), rgb(255 255 255 / 0.07));
+  --chip: light-dark(#ededf0, #37373c);
   --accent: light-dark(#0066cc, #7ab8ff);
   --on: light-dark(#fff, #0c1a29);
 }
@@ -40,6 +41,7 @@
   --color-accent: var(--accent);
   --color-on: var(--on);
   --color-control: var(--control);
+  --breakpoint-wide: 820px;
   /* Escala única de tamanhos: nota, texto, destaque, título, cabeçalho e abertura. */
   --text-note: 14px;
   --text-body: 16px;
@@ -66,6 +68,7 @@
   /* 56 vezes a largura do zero dá cerca de 70 letras por linha nesta fonte. */
   p { max-width: 56ch; text-wrap: pretty; }
   button { cursor: pointer; }
+  a, button, label { -webkit-tap-highlight-color: transparent; touch-action: manipulation; }
   :focus-visible { outline: 2px solid var(--accent); outline-offset: 3px; }
 }
 
@@ -99,12 +102,20 @@
     box-shadow: 0 0 0 1px var(--hairline), 0 2px 10px rgb(0 0 0 / 0.04);
     transition: box-shadow 0.35s ease, background-color 0.35s ease, translate 0.45s cubic-bezier(0.2, 1.2, 0.3, 1), scale 0.45s cubic-bezier(0.2, 1.2, 0.3, 1);
   }
-  .card:has(> button:hover) {
-    background: var(--card-hover);
-    translate: 0 -2px;
-    scale: 1.012;
-    box-shadow: 0 0 0 1px var(--hairline), 0 14px 34px -10px rgb(0 0 0 / 0.2);
+  @media (hover: hover) {
+    .card:has(> button:hover) {
+      background: var(--card-hover);
+      translate: 0 -2px;
+      scale: 1.012;
+      box-shadow: 0 0 0 1px var(--hairline), 0 14px 34px -10px rgb(0 0 0 / 0.2);
+    }
   }
+  /* No toque não existe "passar o mouse": o cartão responde ao dedo. */
+  @media (hover: none) {
+    .card:has(> button:active) { background: var(--card-hover); scale: 0.985; }
+  }
+
+  .menu { position: fixed; inset: 52px 12px auto auto; width: 220px; margin: 0; padding: 6px; border: 0; border-radius: 16px; }
   .card[data-today="true"] { box-shadow: 0 0 0 2px var(--accent); }
   .card[data-done="true"] { background: color-mix(in srgb, var(--accent) 9%, var(--card)); }
 
@@ -130,6 +141,12 @@
     .row .branch, .row[data-side="right"] .branch { left: var(--x); width: 28px; transform: scaleX(-1); }
     .off { justify-content: flex-start; padding-left: 40px; }
     .node-wide { padding-left: 40px; }
+    /* Os cartões já nascem visíveis: numa rolagem rápida com o dedo, esperar a animação deixava a tela vazia. */
+    .row .card { opacity: 1 !important; transform: none !important; }
+    .trunk { transform: none !important; }
+    .branch path { opacity: 1 !important; stroke-dasharray: none !important; stroke-dashoffset: 0 !important; }
+    /* O desfoque atrás de uma barra quase opaca não aparece e pesa na rolagem do celular. */
+    nav.glass { background: var(--card); -webkit-backdrop-filter: none; backdrop-filter: none; }
   }
 
   .pop { animation: pop 0.5s cubic-bezier(0.2, 0.8, 0.2, 1); }
@@ -147,9 +164,11 @@
   .prose tr:last-child td { border-bottom: 0; }
   @media (max-width: 640px) {
     .prose thead { display: none; }
-    .prose tr { display: block; padding: 12px; border-bottom: 1px solid var(--hairline); }
-    .prose td { display: grid; grid-template-columns: 104px 1fr; gap: 8px; padding: 3px 0; border: 0; }
-    .prose td::before { content: attr(data-l); color: var(--muted); font-size: 14px; }
+    .prose tr { display: flex; flex-wrap: wrap; padding: 8px 12px 14px; border-bottom: 1px solid var(--hairline); }
+    .prose tr:last-child { border-bottom: 0; }
+    .prose td { height: auto; padding: 0; border: 0; color: var(--muted); font-size: 14px; }
+    .prose td:first-child { width: 100%; font-size: 16px; }
+    .prose td:nth-child(n + 3)::before { content: "·"; margin-inline: 6px; }
   }
 
   dialog { color: inherit; }

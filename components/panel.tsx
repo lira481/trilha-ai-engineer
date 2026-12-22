@@ -1,7 +1,7 @@
 "use client";
 
 import NextLink from "next/link";
-import { AnimatePresence, motion, useReducedMotion } from "motion/react";
+import { AnimatePresence, motion, useDragControls, useReducedMotion } from "motion/react";
 import { useCallback, useEffect, useRef, useState } from "react";
 import { setDay, setGoal, setNote, useProgress } from "@/lib/progress";
 import { allDays, allWeeks, monthOfDay, shortDate, weekday, type Day, type Link, type Week } from "@/lib/roadmap";
@@ -67,7 +67,7 @@ function DayBody({ day }: { day: Day }) {
   const done = Boolean(useProgress().days[day.date]);
   return (
     <>
-      <p className="text-body text-muted">
+      <p className="pr-12 text-body text-muted">
         {weekday(day.date)}, {shortDate(day.date)}
         {weekday(day.date) === "domingo" && " · Domingo: estudo normal; se atrasou, use para recuperar"}
       </p>
@@ -105,7 +105,7 @@ function WeekBody({ week }: { week: Week }) {
   const pending = prev?.goals.some((g) => g.required && !goals[g.id]);
   return (
     <>
-      <p className="text-body text-muted">
+      <p className="pr-12 text-body text-muted">
         {week.name} · {shortDate(week.start)} a {shortDate(week.end)} · {week.hours}
       </p>
       <h2 id="painel-titulo" className="display mt-1 pr-10 text-head">{week.title}</h2>
@@ -149,6 +149,9 @@ export function Panel({ id, origin, go, close }: { id: string; origin: Origin; g
   const ref = useRef<HTMLDialogElement>(null);
   const [dir, setDir] = useState(0);
   const still = useReducedMotion();
+  // No celular o painel é uma folha que sobe de baixo e pode ser arrastada para fechar.
+  const [sheet] = useState(() => matchMedia("(max-width: 639px)").matches);
+  const drag = useDragControls();
   const day = allDays.find((d) => d.date === id);
   const week = allWeeks.find((w) => w.id === id);
   const month = monthOfDay(day?.date ?? week!.start)!;
@@ -182,7 +185,6 @@ export function Panel({ id, origin, go, close }: { id: string; origin: Origin; g
   return (
     <dialog
       ref={ref}
-     
       aria-labelledby="painel-titulo"
       className="fixed inset-0 m-0 h-dvh max-h-none w-screen max-w-none overflow-hidden bg-transparent p-0"
       onCancel={(e) => {
@@ -202,22 +204,31 @@ export function Panel({ id, origin, go, close }: { id: string; origin: Origin; g
         exit={{ opacity: 0 }}
         onClick={close}
       />
-      <div className="pointer-events-none absolute inset-0 grid place-items-center p-3 sm:p-6">
+      <div className="pointer-events-none absolute inset-0 grid items-end pt-4 sm:place-items-center sm:p-6">
         <motion.div
-          className="glass pointer-events-auto relative flex max-h-[min(860px,100%)] w-full max-w-[640px] flex-col overflow-hidden rounded-[20px]"
-          initial={still ? { opacity: 0 } : { opacity: 0, scale: 0.55, x: (origin.x - window.innerWidth / 2) * 0.8, y: (origin.y - window.innerHeight / 2) * 0.8 }}
+          className="glass pointer-events-auto relative flex h-full w-full flex-col overflow-hidden rounded-t-[20px] sm:h-auto sm:max-h-[min(860px,100%)] sm:max-w-[640px] sm:rounded-[20px]"
+          initial={still ? { opacity: 0 } : sheet ? { y: "100%" } : { opacity: 0, scale: 0.55, x: (origin.x - window.innerWidth / 2) * 0.8, y: (origin.y - window.innerHeight / 2) * 0.8 }}
           animate={{ opacity: 1, scale: 1, x: 0, y: 0 }}
-          exit={still ? { opacity: 0 } : { opacity: 0, scale: 0.9, y: 20, transition: { duration: 0.2 } }}
-          transition={spring}
+          exit={still ? { opacity: 0 } : sheet ? { y: "100%", transition: { duration: 0.25, ease: [0.4, 0, 1, 1] } } : { opacity: 0, scale: 0.9, y: 20, transition: { duration: 0.2 } }}
+          transition={sheet ? { type: "spring", stiffness: 320, damping: 36 } : spring}
+          drag={sheet ? "y" : false}
+          dragControls={drag}
+          dragListener={false}
+          dragConstraints={{ top: 0, bottom: 0 }}
+          dragElastic={{ top: 0, bottom: 1 }}
+          onDragEnd={(_, { offset, velocity }) => (offset.y > 120 || velocity.y > 500) && close()}
         >
-          <button type="button" onClick={close} aria-label="Fechar" className="absolute top-4 right-4 z-10 grid size-11 place-items-center rounded-full bg-well text-muted transition-colors hover:text-ink">
+          <div className="flex h-7 shrink-0 touch-none justify-center pt-2 sm:hidden" onPointerDown={(e) => drag.start(e)} aria-hidden>
+            <i className="h-1 w-9 rounded-full bg-control" />
+          </div>
+          <button type="button" onClick={close} aria-label="Fechar" className="absolute top-4 right-4 z-10 grid size-11 place-items-center rounded-full bg-[var(--chip)] text-muted transition-colors hover:text-ink">
             <Close />
           </button>
-          <div className="overflow-x-clip overflow-y-auto overscroll-contain" key={id}>
+          <div className="flex-1 overflow-x-clip overflow-y-auto overscroll-contain" key={id}>
             <AnimatePresence mode="popLayout" initial={false}>
               <motion.div
                 key={id}
-                className="px-6 pt-8 pb-7 sm:px-10 sm:pt-10"
+                className="px-5 pt-3 pb-7 sm:px-10 sm:pt-10"
                 initial={dir ? { opacity: 0, x: dir * slide } : false}
                 animate={{ opacity: 1, x: 0 }}
                 transition={spring}
