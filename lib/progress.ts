@@ -22,7 +22,21 @@ const set = (patch: Partial<State>) => {
 const flags = (keys: string[]): Flags => Object.fromEntries(keys.map((k) => [k, true]));
 const on = (f: Flags) => Object.keys(f).filter((k) => f[k]).sort();
 
+/**
+ * Dias que viraram descanso depois de o site estar no ar, em ordem. Cada um empurrou os estudos seguintes
+ * para o próximo dia de estudo. O progresso salvo antes disso anda junto, para ficar no mesmo conteúdo.
+ */
+const delays = ["2026-12-22"];
+const moveKey = (key: string, from: string) =>
+  /^\d{4}-\d\d-\d\d$/.test(key) && key >= from ? (allDays.find((d) => d.date > key)?.date ?? key) : key;
+const catchUp = (saved: Saved, applied: number): Saved =>
+  delays.slice(applied).reduce(({ days, goals, notes }, from) => {
+    const move = <T,>(o: Record<string, T>) => Object.fromEntries(Object.entries(o).map(([k, v]) => [moveKey(k, from), v]));
+    return { days: move(days), goals, notes: move(notes) };
+  }, saved);
+
 const toFile = ({ days, goals, notes }: Saved) => ({
+  adiamentos: delays.length,
   dias: on(days),
   metas: on(goals),
   anotacoes: Object.fromEntries(Object.entries(notes).filter(([, body]) => body)),
@@ -31,10 +45,11 @@ const toFile = ({ days, goals, notes }: Saved) => ({
 /** Lê o mesmo formato do navegador e do arquivo de cópia. Devolve null se não for uma cópia da trilha. */
 export function parse(text: string): Saved | null {
   try {
-    const { dias, metas, anotacoes } = JSON.parse(text);
+    const { adiamentos, dias, metas, anotacoes } = JSON.parse(text);
     const texts = (v: unknown): v is string[] => Array.isArray(v) && v.every((x) => typeof x === "string");
     if (!texts(dias) || !texts(metas) || !anotacoes || typeof anotacoes !== "object" || !texts(Object.values(anotacoes))) return null;
-    return { days: flags(dias), goals: flags(metas), notes: anotacoes };
+    const saved = { days: flags(dias), goals: flags(metas), notes: anotacoes };
+    return catchUp(saved, typeof adiamentos === "number" ? adiamentos : 0);
   } catch {
     return null;
   }

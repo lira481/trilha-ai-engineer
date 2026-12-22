@@ -4,14 +4,14 @@
   "n": "Mês 1",
   "t": "Python, dados e o primeiro app com LLM",
   "ini": "2026-12-17",
-  "fim": "2027-01-18",
+  "fim": "2027-01-19",
   "W": [
    {
     "id": "s1",
     "n": "Semana 1",
     "t": "Python em português",
     "ini": "2026-12-17",
-    "fim": "2026-12-28",
+    "fim": "2026-12-29",
     "h": "≈20 h (24 e 25 de folga)",
     "foco": "Aprender a sintaxe do Python de verdade, em português, com um curso só e muitos exercícios.",
     "top": [
@@ -65,8 +65,8 @@
     "id": "s2",
     "n": "Semana 2",
     "t": "Git e o primeiro projeto",
-    "ini": "2026-12-29",
-    "fim": "2027-01-03",
+    "ini": "2026-12-30",
+    "fim": "2027-01-04",
     "h": "≈16 h (31 e 1º de folga)",
     "foco": "Guardar o que você faz no GitHub e refazer o seu projeto Java em Python.",
     "top": [
@@ -114,8 +114,8 @@
     "id": "s3",
     "n": "Semana 3",
     "t": "Pandas, gráficos e projeto de dados",
-    "ini": "2027-01-04",
-    "fim": "2027-01-10",
+    "ini": "2027-01-05",
+    "fim": "2027-01-11",
     "h": "≈28 h",
     "foco": "As bibliotecas de dados que toda vaga de IA assume que você sabe, e um projeto com dados reais.",
     "top": [
@@ -169,8 +169,8 @@
     "id": "s4",
     "n": "Semana 4",
     "t": "Machine learning e LLMs",
-    "ini": "2027-01-11",
-    "fim": "2027-01-15",
+    "ini": "2027-01-12",
+    "fim": "2027-01-16",
     "h": "≈20 h",
     "foco": "O primeiro modelo treinado por você e o primeiro LLM rodando no seu PC.",
     "top": [
@@ -224,8 +224,8 @@
     "id": "s5",
     "n": "Reta final",
     "t": "Primeiro app com LLM",
-    "ini": "2027-01-16",
-    "fim": "2027-01-18",
+    "ini": "2027-01-17",
+    "fim": "2027-01-19",
     "h": "≈12 h",
     "foco": "Transformar o LLM em software: resposta validada, API, Docker e medição de acerto.",
     "top": [
@@ -310,7 +310,7 @@
     ],
     "Python, VS Code e Git instalados."
    ],
-   "2026-12-22": [
+   "2026-12-23": [
     "Python: ambiente e variáveis",
     "Compre a Alura Plus de 1 ano e entre na plataforma. Curso de Python para dados, módulos 1 e 2: ambiente, variáveis, tipos e operadores. Você já fez o hello world, então vá direto aos exercícios. Resolva 5 problemas simples no Beecrowd.",
     [
@@ -329,7 +329,7 @@
     ],
     "fim do módulo 2 (Entendendo variáveis, seus tipos e operadores)."
    ],
-   "2026-12-23": [
+   "2026-12-26": [
     "Python: condicionais e repetição",
     "Módulos 3 e 4: if, elif, else, while e for. Resolva 5 problemas do Beecrowd que usem if e laço. Se travar num assunto, veja a aula do Guanabara sobre ele.",
     [
@@ -348,7 +348,7 @@
     ],
     "fim do módulo 4 (Aprendendo estruturas de repetição)."
    ],
-   "2026-12-26": [
+   "2026-12-27": [
     "Python: listas, dicionários e funções",
     "Módulos 5 e 6: estruturas de dados, funções e bibliotecas. Mais 5 problemas do Beecrowd.",
     [
@@ -363,7 +363,7 @@
     ],
     "fim do módulo 6 (Explorando funções e bibliotecas)."
    ],
-   "2026-12-27": [
+   "2026-12-28": [
     "Python: erros e orientação a objetos",
     "Módulos 7 e 8: tratamento de erros, depuração e classes. Compare com o que você já viu de classes em Java.",
     [
@@ -378,7 +378,7 @@
     ],
     "fim do módulo 8 (Programação orientada a objetos)."
    ],
-   "2026-12-28": [
+   "2026-12-29": [
     "Python: projeto do curso",
     "Módulo 9: o projeto aplicado. Escreva você o código e use a IA só para explicar erros. Termine, baixe o certificado e resolva mais 5 problemas.",
     [
@@ -393,7 +393,7 @@
     ],
     "fim do módulo 9, o último, com o certificado baixado e 20 exercícios do Beecrowd feitos no total."
    ],
-   "2026-12-29": [
+   "2026-12-30": [
     "Git e GitHub 1",
     "Módulos 1 a 3: analisar mudanças, organizar o trabalho e manipular versões. Crie o repositório estudos-python com os exercícios da semana.",
     [
@@ -408,7 +408,7 @@
     ],
     "fim do módulo 3 (Manipulando as versões)."
    ],
-   "2026-12-30": [
+   "2027-01-02": [
     "Git e GitHub 2",
     "Módulos 4 e 5: gerar entregas e controlar commits. Baixe o certificado e deixe o estudos-python com pelo menos 8 commits pequenos.",
     [
@@ -419,7 +419,7 @@
     ],
     "fim do módulo 5, o último, com o certificado baixado e os 8 commits no GitHub."
    ],
-   "2027-01-02": [
+   "2027-01-03": [
     "banco-python: classes e exceções",
     "Recrie Conta e ContaCorrente do seu projeto Java em Python, com dataclasses e SaldoInsuficiente como exceção. Crie o repositório banco-python.",
     [
@@ -438,7 +438,7 @@
     ],
     "classes Conta e ContaCorrente funcionando, com a exceção de saldo, no GitHub."
    ],
-   "2027-01-03": [
+   "2027-01-04": [
     "banco-python: arquivos e testes",
     "Salve e carregue as contas em JSON. Faça os módulos 1 e 2 do curso (testes automatizados e pytest) e escreva 5 testes para o seu banco. O resto do curso é extra.",
     [
@@ -453,7 +453,7 @@
     ],
     "fim do módulo 2 (Pytest) e 5 testes seus passando."
    ],
-   "2027-01-04": [
+   "2027-01-05": [
     "Pandas 1",
     "Módulos 1 e 2: conhecer a base e análise exploratória. Digite tudo num notebook seu.",
     [
@@ -464,7 +464,7 @@
     ],
     "fim do módulo 2 (Análise exploratória de dados)."
    ],
-   "2027-01-05": [
+   "2027-01-06": [
     "Pandas 2",
     "Módulos 3 e 4: tratar, filtrar e manipular dados. Baixe o certificado.",
     [
@@ -475,7 +475,7 @@
     ],
     "fim do módulo 4, o último, com o certificado baixado."
    ],
-   "2027-01-06": [
+   "2027-01-07": [
     "Gráficos 1",
     "Módulos 1 a 3: o que é visualização de dados e gráficos de barra.",
     [
@@ -486,7 +486,7 @@
     ],
     "fim do módulo 3 (Agrupando informações com gráfico de barras)."
    ],
-   "2027-01-07": [
+   "2027-01-08": [
     "Gráficos 2",
     "Módulos 4 a 6: gráficos de tempo, tendência central e dispersão. Aqui entram média, mediana e desvio padrão.",
     [
@@ -497,7 +497,7 @@
     ],
     "fim do módulo 6 (Aplicando medidas de dispersão em gráficos)."
    ],
-   "2027-01-08": [
+   "2027-01-09": [
     "Gráficos 3",
     "Módulos 7 a 10: proporção, acréscimos e múltiplos períodos. Baixe o certificado.",
     [
@@ -508,7 +508,7 @@
     ],
     "fim do módulo 10, o último, com o certificado baixado."
    ],
-   "2027-01-09": [
+   "2027-01-10": [
     "Projeto 1: dados",
     "Escolha os dados (sugestão: Selic, IPCA e dólar do Banco Central). Carregue com pandas, trate datas e valores faltando, escreva 5 perguntas e responda as 2 primeiras.",
     [
@@ -519,7 +519,7 @@
     ],
     "dados limpos, 5 perguntas escritas e 2 respondidas."
    ],
-   "2027-01-10": [
+   "2027-01-11": [
     "Projeto 1: entrega",
     "Responda as outras 3 perguntas, faça 4 gráficos e escreva o README com as conclusões. Suba tudo para o GitHub.",
     [
@@ -530,7 +530,7 @@
     ],
     "5 perguntas respondidas, 4 gráficos e README no GitHub."
    ],
-   "2027-01-11": [
+   "2027-01-12": [
     "Primeiro modelo 1",
     "Módulos 1 e 2: análise exploratória e transformação dos dados para o modelo.",
     [
@@ -541,7 +541,7 @@
     ],
     "fim do módulo 2 (Transformação de dados)."
    ],
-   "2027-01-12": [
+   "2027-01-13": [
     "Primeiro modelo 2",
     "Módulos 3 e 4: ajustar e escolher modelos. Baixe o certificado e escreva com suas palavras o que é overfitting.",
     [
@@ -552,7 +552,7 @@
     ],
     "fim do módulo 4, o último, com o certificado baixado e sua definição de overfitting escrita."
    ],
-   "2027-01-13": [
+   "2027-01-14": [
     "Projeto 2: previsao-precos",
     "Use os dados de casas do Kaggle para prever preço. O caminho é o mesmo do curso, mas com RandomForestRegressor, porque a resposta é um número. Separe treino e teste, meça o erro médio e publique no GitHub. O site é em inglês: clique em Data para baixar os arquivos, o resto é feito no seu PC.",
     [
@@ -563,7 +563,7 @@
     ],
     "modelo treinado, erro médio no README e projeto no GitHub."
    ],
-   "2027-01-14": [
+   "2027-01-15": [
     "LLMs em Python",
     "Curso de LLMs, módulos 1 a 4: chamar um modelo, classificar textos, devolver JSON com Pydantic e ligar funções externas. Para não pagar API, instale o Ollama e aponte a biblioteca da OpenAI para http://localhost:11434/v1. É só trocar o endereço e o nome do modelo.",
     [
@@ -582,7 +582,7 @@
     ],
     "fim do módulo 4 (Integrando funções externas com LLMs)."
    ],
-   "2027-01-15": [
+   "2027-01-16": [
     "Ferramentas e prompts",
     "Módulo 5 do curso de LLMs e certificado. Depois, módulos 1 a 3 de Engenharia de Prompt, testando cada técnica no seu modelo local.",
     [
@@ -597,7 +597,7 @@
     ],
     "fim do curso de LLMs (módulo 5), com certificado, e do módulo 3 (Few-Shot Prompt) de Engenharia de Prompt."
    ],
-   "2027-01-16": [
+   "2027-01-17": [
     "llm-classificador",
     "Módulos 4 e 5 de Engenharia de Prompt e certificado. Depois crie o repositório: leia um CSV de textos e grave categoria e sentimento de cada um, em JSON validado com Pydantic.",
     [
@@ -612,7 +612,7 @@
     ],
     "fim do módulo 5 de Engenharia de Prompt, com certificado, e o CSV sendo classificado."
    ],
-   "2027-01-17": [
+   "2027-01-18": [
     "Virar API e container",
     "Endpoint POST /classificar com FastAPI, testado pela página /docs. Depois coloque a API num container Docker. Os guias oficiais estão em português.",
     [
@@ -643,7 +643,7 @@
     ],
     "a API respondendo dentro do container Docker."
    ],
-   "2027-01-18": [
+   "2027-01-19": [
     "Avaliar, entregar e revisar",
     "Rotule 30 textos à mão e meça a taxa de acerto. Escreva o README, fixe os 4 projetos no perfil, coloque os certificados no LinkedIn e escreva a autoavaliação do mês.",
     [
@@ -660,29 +660,30 @@
    ]
   },
   "PROJ": {
-   "2027-01-02": "banco-python",
    "2027-01-03": "banco-python",
-   "2027-01-09": "analise-dados",
+   "2027-01-04": "banco-python",
    "2027-01-10": "analise-dados",
-   "2027-01-13": "previsao-precos",
-   "2027-01-16": "llm-classificador",
+   "2027-01-11": "analise-dados",
+   "2027-01-14": "previsao-precos",
    "2027-01-17": "llm-classificador",
-   "2027-01-18": "llm-classificador"
+   "2027-01-18": "llm-classificador",
+   "2027-01-19": "llm-classificador"
   },
   "CERTDAY": {
-   "2026-12-28": "Alura: Python para dados",
-   "2026-12-30": "Alura: Git e GitHub",
-   "2027-01-05": "Alura: Pandas",
-   "2027-01-08": "Alura: Visualização de dados",
-   "2027-01-12": "Alura: Classificação com Machine Learning",
-   "2027-01-15": "Alura: LLMs em aplicações Python",
-   "2027-01-16": "Alura: Engenharia de Prompt"
+   "2026-12-29": "Alura: Python para dados",
+   "2027-01-02": "Alura: Git e GitHub",
+   "2027-01-06": "Alura: Pandas",
+   "2027-01-09": "Alura: Visualização de dados",
+   "2027-01-13": "Alura: Classificação com Machine Learning",
+   "2027-01-16": "Alura: LLMs em aplicações Python",
+   "2027-01-17": "Alura: Engenharia de Prompt"
   },
   "OFF": {
    "2026-12-18": "Descanso",
    "2026-12-19": "Descanso",
    "2026-12-20": "Descanso",
    "2026-12-21": "Descanso",
+   "2026-12-22": "Descanso",
    "2026-12-24": "Véspera de Natal",
    "2026-12-25": "Natal",
    "2026-12-31": "Véspera de Ano Novo",
@@ -693,15 +694,15 @@
   "id": "m2",
   "n": "Mês 2",
   "t": "Matemática e machine learning de verdade",
-  "ini": "2027-01-19",
-  "fim": "2027-02-15",
+  "ini": "2027-01-20",
+  "fim": "2027-02-16",
   "W": [
    {
     "id": "m2s1",
     "n": "Semana 1",
     "t": "Matemática e estatística em português",
-    "ini": "2027-01-19",
-    "fim": "2027-01-24",
+    "ini": "2027-01-20",
+    "fim": "2027-01-25",
     "h": "≈24 h",
     "foco": "Levar a matemática do ensino médio ao que o ML usa, antes do curso do Andrew Ng.",
     "top": [
@@ -744,8 +745,8 @@
     "id": "m2s2",
     "n": "Semana 2",
     "t": "Probabilidade, testes e NumPy",
-    "ini": "2027-01-25",
-    "fim": "2027-01-30",
+    "ini": "2027-01-26",
+    "fim": "2027-01-31",
     "h": "≈24 h",
     "foco": "Fechar a estatística e o NumPy, para começar o Andrew Ng já sabendo a base em português.",
     "top": [
@@ -798,8 +799,8 @@
     "id": "m2s3",
     "n": "Semana 3",
     "t": "Regressão, classificação e redes neurais",
-    "ini": "2027-01-31",
-    "fim": "2027-02-11",
+    "ini": "2027-02-01",
+    "fim": "2027-02-12",
     "h": "≈40 h (8 e 9 de folga)",
     "foco": "Os fundamentos de ML pela fonte mais respeitada. O ritmo é menor aqui, porque o curso é em inglês.",
     "top": [
@@ -842,8 +843,8 @@
     "id": "m2s4",
     "n": "Semana 4",
     "t": "Projeto risco de crédito",
-    "ini": "2027-02-12",
-    "fim": "2027-02-15",
+    "ini": "2027-02-13",
+    "fim": "2027-02-16",
     "h": "≈16 h",
     "foco": "Um projeto com cara de banco: prever inadimplência, medir direito e servir como API.",
     "top": [
@@ -895,7 +896,7 @@
    }
   ],
   "DAYS": {
-   "2027-01-19": [
+   "2027-01-20": [
     "Matemática 1",
     "Módulos 1 e 2: operações, conjuntos e lógica. Boa parte você viu no ensino médio, então vá rápido.",
     [
@@ -906,7 +907,7 @@
     ],
     "fim do módulo 2 (Conjuntos e lógica)."
    ],
-   "2027-01-20": [
+   "2027-01-21": [
     "Matemática 2: vetores",
     "Módulo 3: álgebra linear e vetores. É como todo modelo enxerga os dados.",
     [
@@ -917,7 +918,7 @@
     ],
     "fim do módulo 3 (Álgebra linear e vetores)."
    ],
-   "2027-01-21": [
+   "2027-01-22": [
     "Matemática 3: funções",
     "Módulo 4: funções e modelagem matemática.",
     [
@@ -928,7 +929,7 @@
     ],
     "fim do módulo 4 (Funções e modelagem matemática)."
    ],
-   "2027-01-22": [
+   "2027-01-23": [
     "Matemática 4: derivadas",
     "Módulo 5: limites, derivadas e gradientes. O gradiente é o motor de todo treino de modelo. Baixe o certificado e faça o módulo 1 de Estatística.",
     [
@@ -943,7 +944,7 @@
     ],
     "fim do módulo 5 de Matemática, com certificado, e do módulo 1 (Entendendo os dados) de Estatística."
    ],
-   "2027-01-23": [
+   "2027-01-24": [
     "Estatística 1",
     "Módulos 2 e 3: perfil do público e tendência dos dados.",
     [
@@ -954,7 +955,7 @@
     ],
     "fim do módulo 3 (Analisando a tendência dos dados)."
    ],
-   "2027-01-24": [
+   "2027-01-25": [
     "Estatística 2",
     "Módulos 4 e 5: variação dos dados. Baixe o certificado.",
     [
@@ -965,7 +966,7 @@
     ],
     "fim do módulo 5, o último, com o certificado baixado."
    ],
-   "2027-01-25": [
+   "2027-01-26": [
     "Probabilidade 1",
     "Módulos 1 a 3: distribuições binomial, de Poisson e normal.",
     [
@@ -980,7 +981,7 @@
     ],
     "fim do módulo 3 (Distribuição normal)."
    ],
-   "2027-01-26": [
+   "2027-01-27": [
     "Probabilidade 2",
     "Módulos 4 e 5: amostragem, nível e intervalo de confiança.",
     [
@@ -995,7 +996,7 @@
     ],
     "fim do módulo 5 (Nível e intervalo de confiança)."
    ],
-   "2027-01-27": [
+   "2027-01-28": [
     "Probabilidade 3 e testes",
     "Módulos 6 e 7: tamanho da amostra e projeto final. Baixe o certificado e faça o módulo 1 de testes estatísticos.",
     [
@@ -1010,7 +1011,7 @@
     ],
     "fim do módulo 7 de Probabilidade, com certificado, e do módulo 1 de Testes estatísticos."
    ],
-   "2027-01-28": [
+   "2027-01-29": [
     "Testes estatísticos",
     "Módulos 2 a 6: quantis, testes com uma e duas amostras, normalidade. Baixe o certificado. Escreva uma folha de resumo da matemática e da estatística.",
     [
@@ -1021,7 +1022,7 @@
     ],
     "fim do módulo 6, o último, com o certificado baixado e a folha de resumo pronta."
    ],
-   "2027-01-29": [
+   "2027-01-30": [
     "NumPy 1",
     "Módulos 1 e 2: conhecer a biblioteca e explorar os dados. Os laboratórios do Andrew Ng usam NumPy o tempo todo.",
     [
@@ -1032,7 +1033,7 @@
     ],
     "fim do módulo 2 (Exploração dos dados)."
    ],
-   "2027-01-30": [
+   "2027-01-31": [
     "NumPy 2",
     "Módulos 3 e 4: operações entre arrays e números aleatórios. Baixe o certificado.",
     [
@@ -1043,7 +1044,7 @@
     ],
     "fim do módulo 4, o último, com o certificado baixado."
    ],
-   "2027-01-31": [
+   "2027-02-01": [
     "Andrew Ng: começar",
     "Assine o Coursera Plus só por 1 mês. É o único curso em inglês do plano. Ligue a legenda em português se ela aparecer na lista de idiomas. Curso 1, semana 1: o que é ML e regressão linear.",
     [
@@ -1062,9 +1063,9 @@
     ],
     "semana 1, até a função de custo da regressão linear."
    ],
-   "2027-02-01": [
+   "2027-02-02": [
     "Andrew Ng: gradiente descendente",
-    "Curso 1, fim da semana 1: função de custo, gradiente descendente e taxa de aprendizado. Você já viu o gradiente em português no dia 22/01.",
+    "Curso 1, fim da semana 1: função de custo, gradiente descendente e taxa de aprendizado. Você já viu o gradiente em português no dia 23/01.",
     [
      [
       "Coursera: Andrew Ng, curso 1 (em inglês)",
@@ -1073,7 +1074,7 @@
     ],
     "fim da semana 1, com os testes feitos."
    ],
-   "2027-02-02": [
+   "2027-02-03": [
     "Regressão com várias variáveis 1",
     "Curso 1, semana 2: regressão múltipla e vetorização.",
     [
@@ -1084,7 +1085,7 @@
     ],
     "semana 2, até o fim da parte de vetorização."
    ],
-   "2027-02-03": [
+   "2027-02-04": [
     "Regressão com várias variáveis 2",
     "Curso 1, fim da semana 2: escala das variáveis e o laboratório avaliado.",
     [
@@ -1095,7 +1096,7 @@
     ],
     "fim da semana 2, com o laboratório avaliado entregue."
    ],
-   "2027-02-04": [
+   "2027-02-05": [
     "Classificação 1",
     "Curso 1, semana 3: regressão logística e fronteira de decisão.",
     [
@@ -1106,7 +1107,7 @@
     ],
     "semana 3, até o fim da função de custo da regressão logística."
    ],
-   "2027-02-05": [
+   "2027-02-06": [
     "Classificação 2",
     "Curso 1, fim da semana 3: overfitting, regularização e o laboratório avaliado. Baixe o certificado.",
     [
@@ -1117,7 +1118,7 @@
     ],
     "fim da semana 3, com o laboratório avaliado entregue e o certificado baixado. Os laboratórios opcionais podem ficar para depois."
    ],
-   "2027-02-06": [
+   "2027-02-07": [
     "Currículo e primeiras candidaturas",
     "Monte um currículo de uma página com os 4 projetos e os certificados. Procure 5 vagas de estágio em dados ou IA e anote os requisitos que se repetem.",
     [
@@ -1128,7 +1129,7 @@
     ],
     "currículo em PDF e lista de requisitos de 5 vagas."
    ],
-   "2027-02-07": [
+   "2027-02-10": [
     "Redes neurais 1",
     "Curso 2, semana 1, primeira metade: como uma rede neural faz previsões.",
     [
@@ -1139,7 +1140,7 @@
     ],
     "semana 1 do curso 2, até o fim da parte de previsão com redes neurais."
    ],
-   "2027-02-10": [
+   "2027-02-11": [
     "Redes neurais 2",
     "Curso 2, fim da semana 1: implementação e laboratório avaliado.",
     [
@@ -1150,7 +1151,7 @@
     ],
     "fim da semana 1 do curso 2, com o laboratório avaliado entregue."
    ],
-   "2027-02-11": [
+   "2027-02-12": [
     "Treinar redes neurais",
     "Curso 2, semana 2, primeira metade: treino e funções de ativação.",
     [
@@ -1161,7 +1162,7 @@
     ],
     "semana 2 do curso 2, até o fim da parte de funções de ativação."
    ],
-   "2027-02-12": [
+   "2027-02-13": [
     "Risco de crédito: dados",
     "Baixe os dados de inadimplência no Kaggle (aba Data). Explore com pandas: valores faltando, valores estranhos e desbalanceamento.",
     [
@@ -1172,7 +1173,7 @@
     ],
     "notebook de exploração pronto e no GitHub."
    ],
-   "2027-02-13": [
+   "2027-02-14": [
     "Risco de crédito: modelo e métricas",
     "Regressão logística como base e random forest para comparar. Meça a AUC com validação cruzada. O curso de apoio explica as métricas em português: use os módulos de que precisar.",
     [
@@ -1183,7 +1184,7 @@
     ],
     "AUC dos dois modelos medida com validação cruzada."
    ],
-   "2027-02-14": [
+   "2027-02-15": [
     "Risco de crédito: ajuste",
     "Busca em grade e busca aleatória para melhorar o modelo. Escolha o limite de decisão pensando no custo de errar.",
     [
@@ -1194,7 +1195,7 @@
     ],
     "melhor modelo escolhido e limite de decisão justificado."
    ],
-   "2027-02-15": [
+   "2027-02-16": [
     "Risco de crédito: API e entrega",
     "Endpoint /prever com FastAPI, Docker e README com resultados e decisões. Escreva a autoavaliação do mês.",
     [
@@ -1215,18 +1216,18 @@
    ]
   },
   "PROJ": {
-   "2027-02-12": "risco-credito",
    "2027-02-13": "risco-credito",
    "2027-02-14": "risco-credito",
-   "2027-02-15": "risco-credito"
+   "2027-02-15": "risco-credito",
+   "2027-02-16": "risco-credito"
   },
   "CERTDAY": {
-   "2027-01-22": "Alura: Matemática para Data Science",
-   "2027-01-24": "Alura: Estatística, resumindo e analisando dados",
-   "2027-01-27": "Alura: Probabilidade e amostragem",
-   "2027-01-28": "Alura: Testes estatísticos",
-   "2027-01-30": "Alura: NumPy",
-   "2027-02-05": "Coursera: Supervised Machine Learning (Stanford e DeepLearning.AI)"
+   "2027-01-23": "Alura: Matemática para Data Science",
+   "2027-01-25": "Alura: Estatística, resumindo e analisando dados",
+   "2027-01-28": "Alura: Probabilidade e amostragem",
+   "2027-01-29": "Alura: Testes estatísticos",
+   "2027-01-31": "Alura: NumPy",
+   "2027-02-06": "Coursera: Supervised Machine Learning (Stanford e DeepLearning.AI)"
   },
   "OFF": {
    "2027-02-08": "Carnaval",
@@ -1237,15 +1238,15 @@
   "id": "m3",
   "n": "Mês 3",
   "t": "Deep learning com PyTorch",
-  "ini": "2027-02-16",
-  "fim": "2027-03-15",
+  "ini": "2027-02-17",
+  "fim": "2027-03-16",
   "W": [
    {
     "id": "m3s1",
     "n": "Semana 1",
     "t": "Andrew Ng: redes e árvores",
-    "ini": "2027-02-16",
-    "fim": "2027-02-20",
+    "ini": "2027-02-17",
+    "fim": "2027-02-21",
     "h": "≈20 h",
     "foco": "Fechar o segundo curso da especialização.",
     "top": [
@@ -1273,8 +1274,8 @@
     "id": "m3s2",
     "n": "Semana 2",
     "t": "Fechar o certificado de Stanford",
-    "ini": "2027-02-21",
-    "fim": "2027-02-27",
+    "ini": "2027-02-22",
+    "fim": "2027-02-28",
     "h": "≈28 h",
     "foco": "Terminar a especialização dentro do único mês pago de Coursera.",
     "top": [
@@ -1312,8 +1313,8 @@
     "id": "m3s3",
     "n": "Semana 3",
     "t": "PyTorch e transformers",
-    "ini": "2027-02-28",
-    "fim": "2027-03-07",
+    "ini": "2027-03-01",
+    "fim": "2027-03-08",
     "h": "≈32 h",
     "foco": "De volta ao português: o framework que o mercado de IA usa, até construir um mini GPT.",
     "top": [
@@ -1366,8 +1367,8 @@
     "id": "m3s4",
     "n": "Semana 4",
     "t": "Hugging Face e o primeiro ajuste de modelo",
-    "ini": "2027-03-08",
-    "fim": "2027-03-15",
+    "ini": "2027-03-09",
+    "fim": "2027-03-16",
     "h": "≈32 h",
     "foco": "Usar modelos prontos e ajustar um modelo em português na sua placa de vídeo.",
     "top": [
@@ -1418,7 +1419,7 @@
    }
   ],
   "DAYS": {
-   "2027-02-16": [
+   "2027-02-17": [
     "Andrew Ng: treinar redes",
     "Curso 2, fim da semana 2: classificação com várias classes e laboratório avaliado.",
     [
@@ -1429,7 +1430,7 @@
     ],
     "fim da semana 2 do curso 2, com o laboratório avaliado entregue."
    ],
-   "2027-02-17": [
+   "2027-02-18": [
     "Andrew Ng: melhorar um modelo 1",
     "Curso 2, semana 3: viés, variância e curvas de aprendizado.",
     [
@@ -1440,7 +1441,7 @@
     ],
     "semana 3 do curso 2, até o fim da parte de viés e variância."
    ],
-   "2027-02-18": [
+   "2027-02-19": [
     "Andrew Ng: melhorar um modelo 2",
     "Curso 2, fim da semana 3: análise de erro e laboratório avaliado.",
     [
@@ -1451,7 +1452,7 @@
     ],
     "fim da semana 3 do curso 2, com o laboratório avaliado entregue."
    ],
-   "2027-02-19": [
+   "2027-02-20": [
     "Andrew Ng: árvores 1",
     "Curso 2, semana 4: árvores de decisão e entropia.",
     [
@@ -1462,7 +1463,7 @@
     ],
     "semana 4 do curso 2, até o fim da parte de árvores de decisão."
    ],
-   "2027-02-20": [
+   "2027-02-21": [
     "Andrew Ng: árvores 2",
     "Curso 2, fim da semana 4: random forest e XGBoost. Baixe o certificado.",
     [
@@ -1473,7 +1474,7 @@
     ],
     "fim da semana 4 do curso 2, com o certificado baixado."
    ],
-   "2027-02-21": [
+   "2027-02-22": [
     "Andrew Ng: sem rótulos 1",
     "Curso 3, semana 1: k-means.",
     [
@@ -1484,7 +1485,7 @@
     ],
     "semana 1 do curso 3, até o fim do k-means."
    ],
-   "2027-02-22": [
+   "2027-02-23": [
     "Andrew Ng: sem rótulos 2",
     "Curso 3, fim da semana 1: detecção de anomalias e laboratórios.",
     [
@@ -1495,7 +1496,7 @@
     ],
     "fim da semana 1 do curso 3, com os laboratórios avaliados entregues."
    ],
-   "2027-02-23": [
+   "2027-02-24": [
     "Andrew Ng: recomendação 1",
     "Curso 3, semana 2: filtragem colaborativa.",
     [
@@ -1506,7 +1507,7 @@
     ],
     "semana 2 do curso 3, até o fim da filtragem colaborativa."
    ],
-   "2027-02-24": [
+   "2027-02-25": [
     "Andrew Ng: recomendação 2",
     "Curso 3, fim da semana 2: recomendação por conteúdo e laboratórios.",
     [
@@ -1517,7 +1518,7 @@
     ],
     "fim da semana 2 do curso 3, com os laboratórios avaliados entregues."
    ],
-   "2027-02-25": [
+   "2027-02-26": [
     "Andrew Ng: reforço",
     "Curso 3, semana 3: estados, recompensas e equação de Bellman.",
     [
@@ -1528,7 +1529,7 @@
     ],
     "semana 3 do curso 3, até o fim da equação de Bellman."
    ],
-   "2027-02-26": [
+   "2027-02-27": [
     "Andrew Ng: fechar a especialização",
     "Laboratório final. Baixe o certificado do curso 3 e o da especialização e coloque no LinkedIn.",
     [
@@ -1543,7 +1544,7 @@
     ],
     "fim do curso 3, com o certificado da especialização no LinkedIn."
    ],
-   "2027-02-27": [
+   "2027-02-28": [
     "Folga do Andrew Ng e cancelamento",
     "Use o dia para terminar o que faltou. Cancele o Coursera hoje: a assinatura renova perto do fim do mês, confira a data exata na sua conta.",
     [
@@ -1558,7 +1559,7 @@
     ],
     "nada pendente no curso e a assinatura cancelada."
    ],
-   "2027-02-28": [
+   "2027-03-01": [
     "PyTorch: redes neurais 1",
     "Módulos 1 a 3: tensores, perceptron e arquitetura de redes. Instale o PyTorch com suporte à sua placa de vídeo.",
     [
@@ -1569,7 +1570,7 @@
     ],
     "fim do módulo 3 (Arquitetura de Redes Neurais Profundas)."
    ],
-   "2027-03-01": [
+   "2027-03-02": [
     "PyTorch: redes neurais 2",
     "Módulos 4 e 5: treinar, avaliar e regularizar um detector de fraudes. Baixe o certificado.",
     [
@@ -1580,7 +1581,7 @@
     ],
     "fim do módulo 5, o último, com o certificado baixado."
    ],
-   "2027-03-02": [
+   "2027-03-03": [
     "PyTorch: ciclo de treino 1",
     "Módulos 1 a 3: funções de perda, otimização e taxa de aprendizado.",
     [
@@ -1591,7 +1592,7 @@
     ],
     "fim do módulo 3 (Otimizando uma rede em PyTorch)."
    ],
-   "2027-03-03": [
+   "2027-03-04": [
     "PyTorch: ciclo de treino 2",
     "Módulos 4 e 5: DataLoader, datasets e validação. Baixe o certificado.",
     [
@@ -1602,7 +1603,7 @@
     ],
     "fim do módulo 5, o último, com o certificado baixado."
    ],
-   "2027-03-04": [
+   "2027-03-05": [
     "Transformers 1",
     "Módulos 1 e 2: preparar os dados, tokenização e codificação posicional.",
     [
@@ -1613,7 +1614,7 @@
     ],
     "fim do módulo 2 (Tokenização e Codificação Posicional)."
    ],
-   "2027-03-05": [
+   "2027-03-06": [
     "Transformers 2",
     "Módulos 3 e 4: atenção e modelos autorregressivos. É assim que um GPT funciona por dentro.",
     [
@@ -1624,7 +1625,7 @@
     ],
     "fim do módulo 4 (Modelo Auto-Regressivo em Ação)."
    ],
-   "2027-03-06": [
+   "2027-03-07": [
     "Transformers 3 e mini-gpt",
     "Módulo 5. Baixe o certificado e crie o repositório mini-gpt com o modelo do curso.",
     [
@@ -1635,7 +1636,7 @@
     ],
     "fim do módulo 5, o último, com o certificado baixado e o repositório mini-gpt criado."
    ],
-   "2027-03-07": [
+   "2027-03-08": [
     "mini-gpt: treinar e entregar",
     "Treine o seu modelo com textos em português na placa de vídeo. Escreva o README explicando cada peça com suas palavras.",
     [
@@ -1650,7 +1651,7 @@
     ],
     "mini-gpt gerando texto em português e README no GitHub."
    ],
-   "2027-03-08": [
+   "2027-03-09": [
     "Hugging Face 1",
     "Módulos 1 e 2: analisar sentimentos e categorizar produtos com modelos prontos.",
     [
@@ -1665,7 +1666,7 @@
     ],
     "fim do módulo 2 (Categorizando produtos)."
    ],
-   "2027-03-09": [
+   "2027-03-10": [
     "Hugging Face 2",
     "Módulos 3 e 4: imagens e perguntas e respostas.",
     [
@@ -1676,7 +1677,7 @@
     ],
     "fim do módulo 4 (Respondendo perguntas)."
    ],
-   "2027-03-10": [
+   "2027-03-11": [
     "Hugging Face 3",
     "Módulos 5 e 6: chatbot com interface. Baixe o certificado e faça o módulo 1 do curso de transferência de aprendizado.",
     [
@@ -1691,7 +1692,7 @@
     ],
     "fim do módulo 6 do primeiro curso, com certificado, e do módulo 1 de Transferindo aprendizado."
    ],
-   "2027-03-11": [
+   "2027-03-12": [
     "Ajustar um modelo 1",
     "Módulos 2 e 3: preparar os dados de texto e adaptá-los ao modelo.",
     [
@@ -1702,7 +1703,7 @@
     ],
     "fim do módulo 3 (Ajustando dados para o modelo)."
    ],
-   "2027-03-12": [
+   "2027-03-13": [
     "Ajustar um modelo 2",
     "Módulos 4 e 5: transferir o aprendizado e colocar em produção. Baixe o certificado.",
     [
@@ -1713,7 +1714,7 @@
     ],
     "fim do módulo 5, o último, com o certificado baixado."
    ],
-   "2027-03-13": [
+   "2027-03-14": [
     "sentimento-ptbr: dados e modelo",
     "Escolha um conjunto de avaliações em português e ajuste o BERTimbau na sua placa de vídeo.",
     [
@@ -1724,7 +1725,7 @@
     ],
     "primeiro treino completo rodado na placa de vídeo."
    ],
-   "2027-03-14": [
+   "2027-03-15": [
     "Currículo e candidaturas",
     "Adicione o certificado de Stanford e os projetos mini-gpt e risco-credito. Envie 5 candidaturas.",
     [
@@ -1735,7 +1736,7 @@
     ],
     "currículo atualizado e 5 candidaturas enviadas."
    ],
-   "2027-03-15": [
+   "2027-03-16": [
     "sentimento-ptbr: avaliação e entrega",
     "Meça acurácia e F1, compare com o llm-classificador do mês 1, escreva o README e a autoavaliação do mês.",
     [
@@ -1748,19 +1749,19 @@
    ]
   },
   "PROJ": {
-   "2027-03-06": "mini-gpt",
    "2027-03-07": "mini-gpt",
-   "2027-03-13": "sentimento-ptbr",
-   "2027-03-15": "sentimento-ptbr"
+   "2027-03-08": "mini-gpt",
+   "2027-03-14": "sentimento-ptbr",
+   "2027-03-16": "sentimento-ptbr"
   },
   "CERTDAY": {
-   "2027-02-20": "Coursera: Advanced Learning Algorithms (Stanford e DeepLearning.AI)",
-   "2027-02-26": "Coursera: Machine Learning Specialization (Stanford e DeepLearning.AI)",
-   "2027-03-01": "Alura: PyTorch, detecção de fraudes",
-   "2027-03-03": "Alura: Treinando uma rede neural com PyTorch",
-   "2027-03-06": "Alura: Transformers com PyTorch",
-   "2027-03-10": "Alura: Hugging Face, explorando modelos de IA",
-   "2027-03-12": "Alura: Hugging Face, transferindo aprendizado"
+   "2027-02-21": "Coursera: Advanced Learning Algorithms (Stanford e DeepLearning.AI)",
+   "2027-02-27": "Coursera: Machine Learning Specialization (Stanford e DeepLearning.AI)",
+   "2027-03-02": "Alura: PyTorch, detecção de fraudes",
+   "2027-03-04": "Alura: Treinando uma rede neural com PyTorch",
+   "2027-03-07": "Alura: Transformers com PyTorch",
+   "2027-03-11": "Alura: Hugging Face, explorando modelos de IA",
+   "2027-03-13": "Alura: Hugging Face, transferindo aprendizado"
   },
   "OFF": {}
  },
@@ -1768,15 +1769,15 @@
   "id": "m4",
   "n": "Mês 4",
   "t": "Apps com LLM e RAG",
-  "ini": "2027-03-16",
-  "fim": "2027-04-15",
+  "ini": "2027-03-17",
+  "fim": "2027-04-16",
   "W": [
    {
     "id": "m4s1",
     "n": "Semana 1",
     "t": "Imagens e fine-tuning",
-    "ini": "2027-03-16",
-    "fim": "2027-03-22",
+    "ini": "2027-03-17",
+    "fim": "2027-03-23",
     "h": "≈28 h",
     "foco": "Completar a base de deep learning e aprender a ajustar modelos no seu próprio PC.",
     "top": [
@@ -1819,8 +1820,8 @@
     "id": "m4s2",
     "n": "Semana 2",
     "t": "APIs de LLM",
-    "ini": "2027-03-23",
-    "fim": "2027-03-30",
+    "ini": "2027-03-24",
+    "fim": "2027-03-31",
     "h": "≈28 h (26 de folga)",
     "foco": "Construir com os modelos do mercado: prompts, ferramentas e saídas estruturadas.",
     "top": [
@@ -1874,8 +1875,8 @@
     "id": "m4s3",
     "n": "Semana 3",
     "t": "RAG",
-    "ini": "2027-03-31",
-    "fim": "2027-04-06",
+    "ini": "2027-04-01",
+    "fim": "2027-04-07",
     "h": "≈28 h",
     "foco": "A técnica citada em 36% das vagas: fazer o LLM responder com base nos seus documentos.",
     "top": [
@@ -1924,8 +1925,8 @@
     "id": "m4s4",
     "n": "Semana 4",
     "t": "RAG avançado e candidaturas",
-    "ini": "2027-04-07",
-    "fim": "2027-04-15",
+    "ini": "2027-04-08",
+    "fim": "2027-04-16",
     "h": "≈36 h",
     "foco": "Melhorar o RAG com medição e deixar o projeto com cara de portfólio.",
     "top": [
@@ -1971,7 +1972,7 @@
    }
   ],
   "DAYS": {
-   "2027-03-16": [
+   "2027-03-17": [
     "Redes para imagens 1",
     "Módulos 1 a 3: conceitos gerais e convolução em 1 e 2 dimensões.",
     [
@@ -1982,7 +1983,7 @@
     ],
     "fim do módulo 3 (Convolução 2D)."
    ],
-   "2027-03-17": [
+   "2027-03-18": [
     "Redes para imagens 2",
     "Módulos 4 e 5: camada convolucional e outras camadas no PyTorch.",
     [
@@ -1993,7 +1994,7 @@
     ],
     "fim do módulo 5 (Outras camadas no PyTorch)."
    ],
-   "2027-03-18": [
+   "2027-03-19": [
     "Redes para imagens 3",
     "Módulo 6: estratégias de treino. Baixe o certificado e aplique o que viu num notebook seu.",
     [
@@ -2004,7 +2005,7 @@
     ],
     "fim do módulo 6, o último, com o certificado baixado."
    ],
-   "2027-03-19": [
+   "2027-03-20": [
     "Fine-tuning 1",
     "Módulo 1: panorama e dados do projeto do curso.",
     [
@@ -2015,7 +2016,7 @@
     ],
     "fim do módulo 1 (Panorama e dataset do projeto)."
    ],
-   "2027-03-20": [
+   "2027-03-21": [
     "Fine-tuning 2: LoRA",
     "Módulo 2: ajuste com LoRA: treinar só uma pequena parte do modelo, o que cabe no seu PC.",
     [
@@ -2026,7 +2027,7 @@
     ],
     "fim do módulo 2 (Fine-tuning com LoRA)."
    ],
-   "2027-03-21": [
+   "2027-03-22": [
     "Fine-tuning 3: QLoRA",
     "Módulos 3 a 5: quantização, QLoRA e publicação no Hugging Face. Baixe o certificado.",
     [
@@ -2037,7 +2038,7 @@
     ],
     "fim do módulo 5, o último, com o certificado baixado."
    ],
-   "2027-03-22": [
+   "2027-03-23": [
     "Fine-tuning no seu projeto",
     "Refaça o sentimento-ptbr com LoRA e compare acurácia, tempo e memória com a versão anterior.",
     [
@@ -2048,7 +2049,7 @@
     ],
     "tabela com acurácia, tempo e memória das duas versões no README."
    ],
-   "2027-03-23": [
+   "2027-03-24": [
     "API do Gemini 1",
     "Módulos 1 a 3: AI Studio, modelo multimodal e engenharia de prompt. Crie uma chave na camada grátis.",
     [
@@ -2059,7 +2060,7 @@
     ],
     "fim do módulo 3 (Engenharia de prompt)."
    ],
-   "2027-03-24": [
+   "2027-03-25": [
     "API do Gemini 2",
     "Módulos 4 e 5: custos, tokens, análise de sentimentos e tratamento de erros. Baixe o certificado.",
     [
@@ -2070,7 +2071,7 @@
     ],
     "fim do módulo 5, o último, com o certificado baixado."
    ],
-   "2027-03-25": [
+   "2027-03-27": [
     "API do Claude 1",
     "Módulos 1 e 2: console, API e modelos de prompt. A API do Claude é paga por uso: assista às aulas e, se não quiser gastar, faça os exercícios com o Gemini.",
     [
@@ -2081,7 +2082,7 @@
     ],
     "fim do módulo 2 (Prompt Engineering e Prompt Template)."
    ],
-   "2027-03-27": [
+   "2027-03-28": [
     "API do Claude 2",
     "Módulos 3 a 5: custos, erros e análise de fraudes. Baixe o certificado.",
     [
@@ -2092,7 +2093,7 @@
     ],
     "fim do módulo 5, o último, com o certificado baixado."
    ],
-   "2027-03-28": [
+   "2027-03-29": [
     "Tool calling",
     "Faça o LLM chamar uma função sua que busca a Selic do dia no Banco Central. É a base dos agentes.",
     [
@@ -2107,7 +2108,7 @@
     ],
     "o LLM responde a Selic do dia usando a sua função."
    ],
-   "2027-03-29": [
+   "2027-03-30": [
     "LangChain 1",
     "Módulos 1 a 3: primeiros passos, modelos de prompt e saída estruturada.",
     [
@@ -2118,7 +2119,7 @@
     ],
     "fim do módulo 3 (Estruturando saídas)."
    ],
-   "2027-03-30": [
+   "2027-03-31": [
     "LangChain 2",
     "Módulos 4 e 5: agentes orquestradores e ferramentas. Baixe o certificado.",
     [
@@ -2129,7 +2130,7 @@
     ],
     "fim do módulo 5, o último, com o certificado baixado."
    ],
-   "2027-03-31": [
+   "2027-04-01": [
     "RAG 1",
     "Módulos 1 a 3: por que usar RAG, a arquitetura, embeddings e semelhança entre textos.",
     [
@@ -2140,7 +2141,7 @@
     ],
     "fim do módulo 3 (Embeddings e Similaridade Semântica)."
    ],
-   "2027-04-01": [
+   "2027-04-02": [
     "RAG 2",
     "Módulos 4 a 6: quebrar documentos em trechos, banco vetorial e o pipeline completo. Baixe o certificado.",
     [
@@ -2151,7 +2152,7 @@
     ],
     "fim do módulo 6, o último, com o certificado baixado."
    ],
-   "2027-04-02": [
+   "2027-04-03": [
     "rag-copom: documentos",
     "Baixe as atas do Copom no site do Banco Central, extraia o texto e quebre em trechos com data e reunião.",
     [
@@ -2162,7 +2163,7 @@
     ],
     "atas baixadas e quebradas em trechos com data e reunião."
    ],
-   "2027-04-03": [
+   "2027-04-04": [
     "rag-copom: pgvector",
     "PostgreSQL com pgvector em Docker. Grave os embeddings e faça buscas.",
     [
@@ -2173,7 +2174,7 @@
     ],
     "busca no pgvector devolvendo trechos certos."
    ],
-   "2027-04-04": [
+   "2027-04-05": [
     "rag-copom: resposta com fonte",
     "Monte o prompt com os trechos encontrados e exija a citação da ata. Trate perguntas que os documentos não respondem.",
     [
@@ -2184,7 +2185,7 @@
     ],
     "resposta com a citação da ata."
    ],
-   "2027-04-05": [
+   "2027-04-06": [
     "rag-copom: avaliação",
     "Escreva 20 perguntas com a resposta esperada, meça os acertos, ajuste os trechos e meça de novo.",
     [
@@ -2195,7 +2196,7 @@
     ],
     "taxa de acerto das 20 perguntas anotada antes e depois do ajuste."
    ],
-   "2027-04-06": [
+   "2027-04-07": [
     "rag-copom: API",
     "Endpoint /perguntar com FastAPI e docker compose (API e Postgres).",
     [
@@ -2210,7 +2211,7 @@
     ],
     "API e banco subindo com um só comando."
    ],
-   "2027-04-07": [
+   "2027-04-08": [
     "rag-copom: README e demo",
     "README com diagrama, números da avaliação e como rodar. Grave um GIF curto.",
     [
@@ -2221,7 +2222,7 @@
     ],
     "README com diagrama e GIF no GitHub."
    ],
-   "2027-04-08": [
+   "2027-04-09": [
     "RAG avançado 1",
     "Módulos 1 e 2: rever o RAG e entender o banco vetorial a fundo.",
     [
@@ -2232,7 +2233,7 @@
     ],
     "fim do módulo 2 (Entendendo o vectorstore)."
    ],
-   "2027-04-09": [
+   "2027-04-10": [
     "RAG avançado 2",
     "Módulo 3: consultas melhores e modelos locais com Ollama.",
     [
@@ -2243,7 +2244,7 @@
     ],
     "fim do módulo 3 (Querys e Ollama)."
    ],
-   "2027-04-10": [
+   "2027-04-11": [
     "RAG avançado 3",
     "Módulo 4: validação. Baixe o certificado.",
     [
@@ -2254,7 +2255,7 @@
     ],
     "fim do módulo 4, o último, com o certificado baixado."
    ],
-   "2027-04-11": [
+   "2027-04-12": [
     "Currículo e candidaturas",
     "Atualize o currículo e o LinkedIn com o rag-copom e os certificados. Envie 5 candidaturas para estágio.",
     [
@@ -2265,7 +2266,7 @@
     ],
     "5 candidaturas enviadas."
    ],
-   "2027-04-12": [
+   "2027-04-13": [
     "Local ou API?",
     "Refaça o llm-classificador do mês 1 usando a API do Gemini e compare qualidade e custo com o modelo local.",
     [
@@ -2276,7 +2277,7 @@
     ],
     "tabela de qualidade e custo no README."
    ],
-   "2027-04-13": [
+   "2027-04-14": [
     "rag-copom: reordenar trechos",
     "Busque mais trechos e peça ao LLM para reordenar do mais útil ao menos útil. Meça se a taxa de acerto subiu.",
     [
@@ -2287,7 +2288,7 @@
     ],
     "taxa de acerto medida com a reordenação."
    ],
-   "2027-04-14": [
+   "2027-04-15": [
     "rag-copom: busca híbrida",
     "Combine busca por palavra-chave do Postgres com busca vetorial. Meça de novo.",
     [
@@ -2298,7 +2299,7 @@
     ],
     "taxa de acerto medida com a busca híbrida."
    ],
-   "2027-04-15": [
+   "2027-04-16": [
     "Revisão do mês",
     "Reveja o que travou, atualize o README do rag-copom com os novos números e escreva a autoavaliação.",
     [
@@ -2311,26 +2312,26 @@
    ]
   },
   "PROJ": {
-   "2027-03-22": "sentimento-ptbr",
-   "2027-04-02": "rag-copom",
+   "2027-03-23": "sentimento-ptbr",
    "2027-04-03": "rag-copom",
    "2027-04-04": "rag-copom",
    "2027-04-05": "rag-copom",
    "2027-04-06": "rag-copom",
    "2027-04-07": "rag-copom",
-   "2027-04-12": "llm-classificador",
-   "2027-04-13": "rag-copom",
+   "2027-04-08": "rag-copom",
+   "2027-04-13": "llm-classificador",
    "2027-04-14": "rag-copom",
-   "2027-04-15": "rag-copom"
+   "2027-04-15": "rag-copom",
+   "2027-04-16": "rag-copom"
   },
   "CERTDAY": {
-   "2027-03-18": "Alura: Redes convolucionais com PyTorch",
-   "2027-03-21": "Alura: Fine-tuning e quantização",
-   "2027-03-24": "Alura: Gemini e Python",
-   "2027-03-27": "Alura: Claude e Python",
-   "2027-03-30": "Alura: Gemini e LangChain",
-   "2027-04-01": "Alura: Arquiteturas RAG com LLMs",
-   "2027-04-10": "Alura: Técnicas avançadas de RAG"
+   "2027-03-19": "Alura: Redes convolucionais com PyTorch",
+   "2027-03-22": "Alura: Fine-tuning e quantização",
+   "2027-03-25": "Alura: Gemini e Python",
+   "2027-03-28": "Alura: Claude e Python",
+   "2027-03-31": "Alura: Gemini e LangChain",
+   "2027-04-02": "Alura: Arquiteturas RAG com LLMs",
+   "2027-04-11": "Alura: Técnicas avançadas de RAG"
   },
   "OFF": {
    "2027-03-26": "Sexta-feira Santa"
@@ -2340,15 +2341,15 @@
   "id": "m5",
   "n": "Mês 5",
   "t": "Agentes e MCP",
-  "ini": "2027-04-16",
-  "fim": "2027-05-15",
+  "ini": "2027-04-17",
+  "fim": "2027-05-16",
   "W": [
    {
     "id": "m5s1",
     "n": "Semana 1",
     "t": "Primeiros agentes",
-    "ini": "2027-04-16",
-    "fim": "2027-04-23",
+    "ini": "2027-04-17",
+    "fim": "2027-04-24",
     "h": "≈28 h (21 de folga)",
     "foco": "Sair do chatbot e fazer o LLM usar ferramentas e tomar decisões.",
     "top": [
@@ -2396,9 +2397,9 @@
     "id": "m5s2",
     "n": "Semana 2",
     "t": "LangGraph e MCP",
-    "ini": "2027-04-24",
-    "fim": "2027-04-30",
-    "h": "≈28 h",
+    "ini": "2027-04-25",
+    "fim": "2027-05-02",
+    "h": "≈28 h (1º de folga)",
     "foco": "As ferramentas de agentes que o mercado cita.",
     "top": [
      "Grafos de estados",
@@ -2440,9 +2441,9 @@
     "id": "m5s3",
     "n": "Semana 3",
     "t": "Projeto guiado e SQL",
-    "ini": "2027-05-01",
-    "fim": "2027-05-08",
-    "h": "≈28 h (1º de folga)",
+    "ini": "2027-05-03",
+    "fim": "2027-05-09",
+    "h": "≈28 h",
     "foco": "Juntar as peças num projeto guiado e firmar o SQL, que toda vaga de dados pede.",
     "top": [
      "Estrutura de projeto com LLM",
@@ -2484,8 +2485,8 @@
     "id": "m5s4",
     "n": "Semana 4",
     "t": "Projeto agente-financeiro",
-    "ini": "2027-05-09",
-    "fim": "2027-05-15",
+    "ini": "2027-05-10",
+    "fim": "2027-05-16",
     "h": "≈28 h",
     "foco": "Um agente que pesquisa indicadores do Banco Central, consulta as atas do Copom e escreve um resumo.",
     "top": [
@@ -2536,7 +2537,7 @@
    }
   ],
   "DAYS": {
-   "2027-04-16": [
+   "2027-04-17": [
     "Agentes com LangChain 1",
     "Módulos 1 e 2: fundamentos, ambiente e a primeira ferramenta.",
     [
@@ -2547,7 +2548,7 @@
     ],
     "fim do módulo 2."
    ],
-   "2027-04-17": [
+   "2027-04-18": [
     "Agentes com LangChain 2",
     "Módulos 3 e 4: vários agentes e ferramentas com dados de fontes diferentes. Baixe o certificado.",
     [
@@ -2558,7 +2559,7 @@
     ],
     "fim do módulo 4, o último, com o certificado baixado."
    ],
-   "2027-04-18": [
+   "2027-04-19": [
     "Assistentes conversacionais 1",
     "Módulos 1 a 3: engenharia de IA, fundamentos de LangGraph e gerenciamento de contexto.",
     [
@@ -2569,7 +2570,7 @@
     ],
     "fim do módulo 3 (Gerenciamento de Contexto)."
    ],
-   "2027-04-19": [
+   "2027-04-20": [
     "Assistentes conversacionais 2",
     "Módulos 4 e 5: middlewares, segurança, avaliação e monitoramento. Baixe o certificado.",
     [
@@ -2580,7 +2581,7 @@
     ],
     "fim do módulo 5, o último, com o certificado baixado."
    ],
-   "2027-04-20": [
+   "2027-04-22": [
     "Assistente com o seu tema",
     "Adapte o assistente do curso para responder sobre um tema financeiro. Escreva o código sem copiar a aula.",
     [
@@ -2591,7 +2592,7 @@
     ],
     "assistente respondendo 5 perguntas do seu tema."
    ],
-   "2027-04-22": [
+   "2027-04-23": [
     "Google ADK 1",
     "Módulos 1 a 3: primeiros passos, agentes com ferramentas e sistemas multiagentes.",
     [
@@ -2602,7 +2603,7 @@
     ],
     "fim do módulo 3 (Sistemas multiagentes)."
    ],
-   "2027-04-23": [
+   "2027-04-24": [
     "Google ADK 2",
     "Módulos 4 e 5: estado, memória e avaliação de agentes. Baixe o certificado.",
     [
@@ -2613,7 +2614,7 @@
     ],
     "fim do módulo 5, o último, com o certificado baixado."
    ],
-   "2027-04-24": [
+   "2027-04-25": [
     "LangGraph 1",
     "Módulos 1 a 3: funções, componentes e tipos de busca.",
     [
@@ -2624,7 +2625,7 @@
     ],
     "fim do módulo 3 (Tipos de busca)."
    ],
-   "2027-04-25": [
+   "2027-04-26": [
     "LangGraph 2",
     "Módulos 4 e 5: guardar o estado e pedir aprovação humana antes de agir.",
     [
@@ -2635,7 +2636,7 @@
     ],
     "fim do módulo 5 (Human in the Loop)."
    ],
-   "2027-04-26": [
+   "2027-04-27": [
     "LangGraph 3",
     "Módulos 6 a 8: orquestrar agentes e terminar o projeto do curso. Baixe o certificado.",
     [
@@ -2646,7 +2647,7 @@
     ],
     "fim do módulo 8, o último, com o certificado baixado."
    ],
-   "2027-04-27": [
+   "2027-04-28": [
     "MCP 1",
     "Módulos 1 e 2: sistemas multiagente e integração de agentes com A2A.",
     [
@@ -2657,7 +2658,7 @@
     ],
     "fim do módulo 2 (Integração de agentes com A2A)."
    ],
-   "2027-04-28": [
+   "2027-04-29": [
     "MCP 2",
     "Módulo 3: Model Context Protocol na prática: como um agente descobre e usa ferramentas de fora.",
     [
@@ -2668,7 +2669,7 @@
     ],
     "fim do módulo 3 (Model Context Protocol na prática)."
    ],
-   "2027-04-29": [
+   "2027-04-30": [
     "MCP 3",
     "Módulos 4 e 5: comunicação em tempo real e Backend for Agents. Baixe o certificado.",
     [
@@ -2679,7 +2680,7 @@
     ],
     "fim do módulo 5, o último, com o certificado baixado."
    ],
-   "2027-04-30": [
+   "2027-05-02": [
     "Seu servidor MCP",
     "Crie um servidor MCP em Python que oferece a busca do rag-copom como ferramenta.",
     [
@@ -2690,7 +2691,7 @@
     ],
     "um agente consegue chamar a busca pelo seu servidor."
    ],
-   "2027-05-02": [
+   "2027-05-03": [
     "Projeto de agentes 1",
     "Módulos 1 e 2: estrutura do projeto, prompts, embeddings e RAG.",
     [
@@ -2701,7 +2702,7 @@
     ],
     "fim do módulo 2 (Prompts, embeddings e RAG com LangChain)."
    ],
-   "2027-05-03": [
+   "2027-05-04": [
     "Projeto de agentes 2",
     "Módulos 3 e 4: agentes e monitoramento com LangSmith. Baixe o certificado.",
     [
@@ -2712,7 +2713,7 @@
     ],
     "fim do módulo 4, o último, com o certificado baixado."
    ],
-   "2027-05-04": [
+   "2027-05-05": [
     "Agente sem framework",
     "Faça um agente simples só com tool calling da API, para entender o que o LangGraph faz por você.",
     [
@@ -2723,7 +2724,7 @@
     ],
     "agente escolhendo entre 2 funções suas."
    ],
-   "2027-05-05": [
+   "2027-05-06": [
     "SQL 1",
     "Você já viu consultas em 2025, então o começo é revisão. Módulos 1 a 3: SELECT e WHERE.",
     [
@@ -2734,7 +2735,7 @@
     ],
     "fim do módulo 3 (Filtrando dados com WHERE)."
    ],
-   "2027-05-06": [
+   "2027-05-07": [
     "SQL 2",
     "Módulos 4 a 6: agregação, funções e criação de tabelas.",
     [
@@ -2745,7 +2746,7 @@
     ],
     "fim do módulo 6 (Estruturando o banco de dados com DDL)."
    ],
-   "2027-05-07": [
+   "2027-05-08": [
     "SQL 3",
     "Módulos 7 e 8: inserir, alterar e transformar problemas em respostas.",
     [
@@ -2756,7 +2757,7 @@
     ],
     "fim do módulo 8 (Transformando problemas em insights)."
    ],
-   "2027-05-08": [
+   "2027-05-09": [
     "SQL 4 e fluxo ou agente?",
     "Refaça sem olhar 5 consultas do curso e baixe o certificado. Depois escreva uma página: quando basta um fluxo fixo e quando vale usar um agente.",
     [
@@ -2767,7 +2768,7 @@
     ],
     "certificado de SQL baixado e a página escrita."
    ],
-   "2027-05-09": [
+   "2027-05-10": [
     "agente-financeiro: ferramentas",
     "Uma ferramenta busca séries do Banco Central (Selic, IPCA, câmbio) e outra consulta o rag-copom pelo seu servidor MCP.",
     [
@@ -2778,7 +2779,7 @@
     ],
     "as duas ferramentas respondem quando chamadas sozinhas."
    ],
-   "2027-05-10": [
+   "2027-05-11": [
     "agente-financeiro: o agente",
     "Monte o agente em LangGraph: entende o pedido, escolhe ferramentas e escreve o resumo com fontes.",
     [
@@ -2789,7 +2790,7 @@
     ],
     "o agente responde uma pergunta usando as duas ferramentas."
    ],
-   "2027-05-11": [
+   "2027-05-12": [
     "agente-financeiro: avaliação",
     "10 tarefas de teste com critério de correção. Rode, registre e ajuste o que falhar.",
     [
@@ -2800,7 +2801,7 @@
     ],
     "resultado das 10 tarefas registrado."
    ],
-   "2027-05-12": [
+   "2027-05-13": [
     "agente-financeiro: limites",
     "Recusar pedidos fora do tema, nunca inventar número que não veio de ferramenta e limitar os passos.",
     [
@@ -2811,7 +2812,7 @@
     ],
     "3 pedidos fora do tema recusados."
    ],
-   "2027-05-13": [
+   "2027-05-14": [
     "agente-financeiro: teste com gente",
     "Peça para 2 pessoas usarem. Anote onde o agente erra e corrija.",
     [
@@ -2822,7 +2823,7 @@
     ],
     "erros anotados e corrigidos."
    ],
-   "2027-05-14": [
+   "2027-05-15": [
     "Candidaturas",
     "Atualize o currículo com os projetos de agentes. Envie 5 candidaturas.",
     [
@@ -2833,7 +2834,7 @@
     ],
     "5 candidaturas enviadas."
    ],
-   "2027-05-15": [
+   "2027-05-16": [
     "agente-financeiro: entrega",
     "README com arquitetura, avaliação e limitações. Autoavaliação do mês.",
     [
@@ -2846,22 +2847,22 @@
    ]
   },
   "PROJ": {
-   "2027-04-30": "agente-financeiro",
-   "2027-05-09": "agente-financeiro",
+   "2027-05-02": "agente-financeiro",
    "2027-05-10": "agente-financeiro",
    "2027-05-11": "agente-financeiro",
    "2027-05-12": "agente-financeiro",
    "2027-05-13": "agente-financeiro",
-   "2027-05-15": "agente-financeiro"
+   "2027-05-14": "agente-financeiro",
+   "2027-05-16": "agente-financeiro"
   },
   "CERTDAY": {
-   "2027-04-17": "Alura: LangChain, desenvolva agentes",
-   "2027-04-19": "Alura: Assistentes conversacionais com LangChain",
-   "2027-04-23": "Alura: Google ADK",
-   "2027-04-26": "Alura: LangGraph",
-   "2027-04-29": "Alura: Protocolos de agentes, MCP e A2A",
-   "2027-05-03": "Alura: Projeto de Agentes Inteligentes",
-   "2027-05-08": "Alura: SQL"
+   "2027-04-18": "Alura: LangChain, desenvolva agentes",
+   "2027-04-20": "Alura: Assistentes conversacionais com LangChain",
+   "2027-04-24": "Alura: Google ADK",
+   "2027-04-27": "Alura: LangGraph",
+   "2027-04-30": "Alura: Protocolos de agentes, MCP e A2A",
+   "2027-05-04": "Alura: Projeto de Agentes Inteligentes",
+   "2027-05-09": "Alura: SQL"
   },
   "OFF": {
    "2027-04-21": "Tiradentes",
@@ -2872,15 +2873,15 @@
   "id": "m6",
   "n": "Mês 6",
   "t": "Produção e AWS",
-  "ini": "2027-05-16",
-  "fim": "2027-06-15",
+  "ini": "2027-05-17",
+  "fim": "2027-06-16",
   "W": [
    {
     "id": "m6s1",
     "n": "Semana 1",
     "t": "Nuvem e IA na AWS",
-    "ini": "2027-05-16",
-    "fim": "2027-05-22",
+    "ini": "2027-05-17",
+    "fim": "2027-05-23",
     "h": "≈28 h",
     "foco": "Usar a AWS na prática antes de estudar para a prova.",
     "top": [
@@ -2933,8 +2934,8 @@
     "id": "m6s2",
     "n": "Semana 2",
     "t": "Preparação para a prova",
-    "ini": "2027-05-23",
-    "fim": "2027-05-30",
+    "ini": "2027-05-24",
+    "fim": "2027-05-31",
     "h": "≈28 h (27 de folga)",
     "foco": "Estudar os 5 domínios da prova em português e aprofundar no Bedrock.",
     "top": [
@@ -2987,8 +2988,8 @@
     "id": "m6s3",
     "n": "Semana 3",
     "t": "CI/CD e deploy",
-    "ini": "2027-05-31",
-    "fim": "2027-06-06",
+    "ini": "2027-06-01",
+    "fim": "2027-06-07",
     "h": "≈28 h",
     "foco": "O que separa um projeto de estudante de um sistema: testes automáticos, deploy e monitoramento.",
     "top": [
@@ -3032,8 +3033,8 @@
     "id": "m6s4",
     "n": "Semana 4",
     "t": "Avaliação, custo e entrega",
-    "ini": "2027-06-07",
-    "fim": "2027-06-15",
+    "ini": "2027-06-08",
+    "fim": "2027-06-16",
     "h": "≈36 h",
     "foco": "Avaliar, reduzir custo e documentar o sistema como um engenheiro.",
     "top": [
@@ -3084,7 +3085,7 @@
    }
   ],
   "DAYS": {
-   "2027-05-16": [
+   "2027-05-17": [
     "Conta AWS com segurança e nuvem 1",
     "Crie a conta no nível gratuito (contas novas ganham créditos por até 6 meses), ative a verificação em duas etapas e um alerta de gasto de US$ 5 antes de qualquer coisa. Depois, módulos 1 e 2 do curso de nuvem.",
     [
@@ -3099,7 +3100,7 @@
     ],
     "alerta de gasto ativo e fim do módulo 2 (Panorama das Clouds)."
    ],
-   "2027-05-17": [
+   "2027-05-18": [
     "Nuvem 2",
     "Módulos 3 a 5: armazenamento, segurança e permissões. Baixe o certificado.",
     [
@@ -3110,7 +3111,7 @@
     ],
     "fim do módulo 5, o último, com o certificado baixado."
    ],
-   "2027-05-18": [
+   "2027-05-19": [
     "Bedrock 1",
     "Módulos 1 e 2: conhecer o Bedrock e usar a API. Os modelos são pagos por uso: faça chamadas curtas e confira o gasto no fim do dia.",
     [
@@ -3125,7 +3126,7 @@
     ],
     "fim do módulo 2 (Usando a API do Amazon Bedrock)."
    ],
-   "2027-05-19": [
+   "2027-05-20": [
     "Bedrock 2",
     "Módulos 3 a 5: chatbot, RAG e geração de imagens. Baixe o certificado.",
     [
@@ -3136,7 +3137,7 @@
     ],
     "fim do módulo 5, o último, com o certificado baixado."
    ],
-   "2027-05-20": [
+   "2027-05-21": [
     "Agentes na AWS 1",
     "Módulos 1 e 2: arquitetura e tool calling na AWS.",
     [
@@ -3147,7 +3148,7 @@
     ],
     "fim do módulo 2 (Tool Calling na AWS)."
    ],
-   "2027-05-21": [
+   "2027-05-22": [
     "Agentes na AWS 2",
     "Módulos 3 e 4: memória, segurança e observabilidade.",
     [
@@ -3158,7 +3159,7 @@
     ],
     "fim do módulo 4 (Segurança e observabilidade de agentes)."
    ],
-   "2027-05-22": [
+   "2027-05-23": [
     "Agentes na AWS 3",
     "Módulo 5: sistemas multiagentes, MCP e governança. Baixe o certificado.",
     [
@@ -3169,7 +3170,7 @@
     ],
     "fim do módulo 5, o último, com o certificado baixado."
    ],
-   "2027-05-23": [
+   "2027-05-24": [
     "Prova: domínios 1 e 2",
     "Assista ao vídeo de preparação e leia no guia oficial os domínios Fundamentos de IA e ML (20%) e IA generativa (24%). Faça um resumo de uma página.",
     [
@@ -3184,7 +3185,7 @@
     ],
     "resumo dos domínios 1 e 2 escrito."
    ],
-   "2027-05-24": [
+   "2027-05-25": [
     "Prova: domínio 3",
     "Aplicações de modelos de base, o maior da prova (28%): prompts, RAG, ajuste e avaliação. Você já praticou quase tudo: ligue cada item a um projeto seu.",
     [
@@ -3195,7 +3196,7 @@
     ],
     "resumo do domínio 3 escrito."
    ],
-   "2027-05-25": [
+   "2027-05-26": [
     "Prova: domínios 4 e 5",
     "IA responsável (14%) e segurança e governança (14%). Resuma também os serviços de IA da AWS em uma página.",
     [
@@ -3210,7 +3211,7 @@
     ],
     "resumo dos domínios 4 e 5 e página dos serviços da AWS."
    ],
-   "2027-05-26": [
+   "2027-05-28": [
     "Questões oficiais da AWS",
     "Faça o conjunto de questões oficiais do AI Practitioner no Skill Builder. Anote cada erro e o motivo.",
     [
@@ -3221,7 +3222,7 @@
     ],
     "todas as questões feitas e os erros anotados."
    ],
-   "2027-05-28": [
+   "2027-05-29": [
     "Bedrock avançado 1",
     "Módulos 1 e 2: embeddings e bases de conhecimento.",
     [
@@ -3232,7 +3233,7 @@
     ],
     "fim do módulo 2 (Usando bases de conhecimento)."
    ],
-   "2027-05-29": [
+   "2027-05-30": [
     "Bedrock avançado 2",
     "Módulos 3 a 5: serviço web com IA e modelos customizados. Baixe o certificado.",
     [
@@ -3243,7 +3244,7 @@
     ],
     "fim do módulo 5, o último, com o certificado baixado."
    ],
-   "2027-05-30": [
+   "2027-05-31": [
     "rag-copom com o Bedrock",
     "Troque o LLM do rag-copom por um do Bedrock e compare custo e tempo de resposta.",
     [
@@ -3254,7 +3255,7 @@
     ],
     "comparação de custo e tempo no README."
    ],
-   "2027-05-31": [
+   "2027-06-01": [
     "CI/CD 1",
     "Comece o curso, na ordem das aulas. O assunto é entregar código sozinho, com testes e deploy automáticos.",
     [
@@ -3269,7 +3270,7 @@
     ],
     "por volta da atividade 20 de 103. A Alura não mostra os módulos deste curso na página pública."
    ],
-   "2027-06-01": [
+   "2027-06-02": [
     "CI/CD 2",
     "Siga as aulas na ordem. Refaça cada passo no seu repositório.",
     [
@@ -3280,7 +3281,7 @@
     ],
     "por volta da atividade 40 de 103."
    ],
-   "2027-06-02": [
+   "2027-06-03": [
     "CI/CD 3",
     "Siga as aulas na ordem. Se usar a AWS, apague os recursos no fim do dia para não gerar custo.",
     [
@@ -3291,7 +3292,7 @@
     ],
     "por volta da atividade 60 de 103."
    ],
-   "2027-06-03": [
+   "2027-06-04": [
     "CI/CD 4",
     "Siga as aulas na ordem. Apague os recursos da AWS no fim do dia para não gerar custo.",
     [
@@ -3306,7 +3307,7 @@
     ],
     "por volta da atividade 80 de 103."
    ],
-   "2027-06-04": [
+   "2027-06-05": [
     "CI/CD 5",
     "Últimas aulas do curso. Baixe o certificado.",
     [
@@ -3317,7 +3318,7 @@
     ],
     "atividade 103, a última, com o certificado baixado."
    ],
-   "2027-06-05": [
+   "2027-06-06": [
     "agente-financeiro no ar",
     "Coloque os testes do agente no GitHub Actions e publique a API na AWS.",
     [
@@ -3332,7 +3333,7 @@
     ],
     "API no ar e testes rodando a cada push."
    ],
-   "2027-06-06": [
+   "2027-06-07": [
     "Registrar as chamadas",
     "Use o Langfuse para registrar custo e tempo de cada chamada ao LLM. A ideia é a mesma do LangSmith, que você viu em português no mês 5.",
     [
@@ -3343,7 +3344,7 @@
     ],
     "chamadas aparecendo no Langfuse com custo e tempo."
    ],
-   "2027-06-07": [
+   "2027-06-08": [
     "Avaliação automática 1",
     "Módulos 1 e 2: arquitetura do projeto e estratégias de teste para LLM.",
     [
@@ -3354,7 +3355,7 @@
     ],
     "fim do módulo 2 (Esquemas e estratégias)."
    ],
-   "2027-06-08": [
+   "2027-06-09": [
     "Avaliação automática 2",
     "Módulos 3 e 4: métricas e o fluxo no GitHub Actions.",
     [
@@ -3365,7 +3366,7 @@
     ],
     "fim do módulo 4 (Entendendo o workflow)."
    ],
-   "2027-06-09": [
+   "2027-06-10": [
     "Avaliação automática 3",
     "Módulo 5: avaliar com outro LLM. Baixe o certificado e use no agente-financeiro.",
     [
@@ -3376,7 +3377,7 @@
     ],
     "fim do módulo 5, o último, com o certificado baixado e uma avaliação rodando no agente-financeiro."
    ],
-   "2027-06-10": [
+   "2027-06-11": [
     "Custo e tempo de resposta",
     "Guarde respostas repetidas, use um modelo menor nas tarefas fáceis e limite os tokens. Meça antes e depois.",
     [
@@ -3387,7 +3388,7 @@
     ],
     "custo e tempo medidos antes e depois."
    ],
-   "2027-06-11": [
+   "2027-06-12": [
     "MLflow 1",
     "Módulos 1 a 4: registrar e comparar experimentos.",
     [
@@ -3398,7 +3399,7 @@
     ],
     "fim do módulo 4 (Autolog e comparação de modelos)."
    ],
-   "2027-06-12": [
+   "2027-06-13": [
     "MLflow 2",
     "Módulos 5 e 6: escolher e versionar o melhor modelo.",
     [
@@ -3409,7 +3410,7 @@
     ],
     "fim do módulo 6 (Model Registry)."
    ],
-   "2027-06-13": [
+   "2027-06-14": [
     "MLflow 3",
     "Módulos 7 a 10: servir o modelo e montar um pipeline. Baixe o certificado.",
     [
@@ -3420,7 +3421,7 @@
     ],
     "fim do módulo 10, o último, com o certificado baixado."
    ],
-   "2027-06-14": [
+   "2027-06-15": [
     "Documentar e revisar para a prova",
     "README do agente-financeiro com diagrama, custo por pergunta e link da API. Depois releia os resumos dos 5 domínios.",
     [
@@ -3435,9 +3436,9 @@
     ],
     "README pronto e os 5 resumos relidos."
    ],
-   "2027-06-15": [
+   "2027-06-16": [
     "Revisão do mês",
-    "Autoavaliação. Agende a prova da AWS para 18/06 e escolha português no idioma.",
+    "Autoavaliação. Agende a prova da AWS para 19/06 e escolha português no idioma.",
     [
      [
       "Página da certificação",
@@ -3448,21 +3449,21 @@
    ]
   },
   "PROJ": {
-   "2027-05-30": "rag-copom",
-   "2027-06-05": "agente-financeiro",
+   "2027-05-31": "rag-copom",
    "2027-06-06": "agente-financeiro",
-   "2027-06-09": "agente-financeiro",
+   "2027-06-07": "agente-financeiro",
    "2027-06-10": "agente-financeiro",
-   "2027-06-14": "agente-financeiro"
+   "2027-06-11": "agente-financeiro",
+   "2027-06-15": "agente-financeiro"
   },
   "CERTDAY": {
-   "2027-05-17": "Alura: Fundamentos de nuvem",
-   "2027-05-19": "Alura: Amazon Bedrock, chatbots",
-   "2027-05-22": "Alura: Agentes de IA na AWS",
-   "2027-05-29": "Alura: Amazon Bedrock, embeddings e modelos customizados",
-   "2027-06-04": "Alura: Docker e GitHub Actions, do build ao deploy",
-   "2027-06-09": "Alura: Avaliação de LLMs com Deepeval",
-   "2027-06-13": "Alura: MLflow"
+   "2027-05-18": "Alura: Fundamentos de nuvem",
+   "2027-05-20": "Alura: Amazon Bedrock, chatbots",
+   "2027-05-23": "Alura: Agentes de IA na AWS",
+   "2027-05-30": "Alura: Amazon Bedrock, embeddings e modelos customizados",
+   "2027-06-05": "Alura: Docker e GitHub Actions, do build ao deploy",
+   "2027-06-10": "Alura: Avaliação de LLMs com Deepeval",
+   "2027-06-14": "Alura: MLflow"
   },
   "OFF": {
    "2027-05-27": "Corpus Christi"
@@ -3472,15 +3473,15 @@
   "id": "m7",
   "n": "Mês 7",
   "t": "Certificação, fine-tuning e entrevista",
-  "ini": "2027-06-16",
-  "fim": "2027-07-15",
+  "ini": "2027-06-17",
+  "fim": "2027-07-16",
   "W": [
    {
     "id": "m7s1",
     "n": "Semana 1",
     "t": "Prova da AWS e fine-tuning",
-    "ini": "2027-06-16",
-    "fim": "2027-06-22",
+    "ini": "2027-06-17",
+    "fim": "2027-06-23",
     "h": "≈28 h",
     "foco": "Passar na prova e ajustar um modelo aberto no seu PC.",
     "top": [
@@ -3528,8 +3529,8 @@
     "id": "m7s2",
     "n": "Semana 2",
     "t": "Projeto final",
-    "ini": "2027-06-23",
-    "fim": "2027-06-29",
+    "ini": "2027-06-24",
+    "fim": "2027-06-30",
     "h": "≈28 h",
     "foco": "O projeto que você mostra primeiro na entrevista: junta RAG, agente, avaliação e deploy.",
     "top": [
@@ -3572,8 +3573,8 @@
     "id": "m7s3",
     "n": "Semana 3",
     "t": "Arquitetura e algoritmos",
-    "ini": "2027-06-30",
-    "fim": "2027-07-06",
+    "ini": "2027-07-01",
+    "fim": "2027-07-07",
     "h": "≈28 h",
     "foco": "Preparação para entrevista técnica, em português.",
     "top": [
@@ -3620,8 +3621,8 @@
     "id": "m7s4",
     "n": "Semana 4",
     "t": "Entrevista e próximos passos",
-    "ini": "2027-07-07",
-    "fim": "2027-07-15",
+    "ini": "2027-07-08",
+    "fim": "2027-07-16",
     "h": "≈36 h",
     "foco": "Fechar a preparação, aplicar com força e chegar à faculdade com o portfólio pronto.",
     "top": [
@@ -3672,7 +3673,7 @@
    }
   ],
   "DAYS": {
-   "2027-06-16": [
+   "2027-06-17": [
     "Simulado 1",
     "Refaça as questões oficiais do Skill Builder com tempo marcado e revise as erradas no guia.",
     [
@@ -3687,7 +3688,7 @@
     ],
     "questões refeitas e erros revisados no guia."
    ],
-   "2027-06-17": [
+   "2027-06-18": [
     "Simulado 2",
     "Repita só os assuntos que errou e releia os resumos dos 5 domínios.",
     [
@@ -3702,7 +3703,7 @@
     ],
     "nenhum assunto errado sem revisão."
    ],
-   "2027-06-18": [
+   "2027-06-19": [
     "Prova AWS AI Practitioner",
     "Dia da prova, em português. Depois, coloque o selo no LinkedIn.",
     [
@@ -3713,7 +3714,7 @@
     ],
     "prova feita."
    ],
-   "2027-06-19": [
+   "2027-06-20": [
     "Unsloth 1",
     "Módulos 1 e 2: carregar um modelo Llama e preparar os textos para o ajuste.",
     [
@@ -3724,7 +3725,7 @@
     ],
     "fim do módulo 2 (Preparando os textos para o fine-tuning)."
    ],
-   "2027-06-20": [
+   "2027-06-21": [
     "Unsloth 2",
     "Módulos 3 a 5: ajustar o modelo e usar no seu PC com Ollama e LM Studio. Baixe o certificado.",
     [
@@ -3735,7 +3736,7 @@
     ],
     "fim do módulo 5, o último, com o certificado baixado."
    ],
-   "2027-06-21": [
+   "2027-06-22": [
     "finetune-financas: ajuste",
     "Ajuste um modelo pequeno com perguntas e respostas sobre finanças em português e compare com o original.",
     [
@@ -3750,7 +3751,7 @@
     ],
     "modelo ajustado e comparado com o original em 10 perguntas."
    ],
-   "2027-06-22": [
+   "2027-06-23": [
     "finetune-financas: servir",
     "Sirva o modelo com o Ollama, compare respostas, custo e velocidade com uma API e escreva o README.",
     [
@@ -3765,7 +3766,7 @@
     ],
     "modelo rodando no Ollama e README no GitHub."
    ],
-   "2027-06-23": [
+   "2027-06-24": [
     "Projeto final (1 de 7)",
     "Escreva o escopo: problema, usuário, o que entra e o que fica de fora.",
     [
@@ -3776,7 +3777,7 @@
     ],
     "escopo de uma página escrito."
    ],
-   "2027-06-24": [
+   "2027-06-25": [
     "Projeto final (2 de 7)",
     "Junte rag-copom e agente-financeiro num só serviço.",
     [
@@ -3787,7 +3788,7 @@
     ],
     "os dois projetos respondendo pelo mesmo serviço."
    ],
-   "2027-06-25": [
+   "2027-06-26": [
     "Projeto final (3 de 7)",
     "Adicione o modelo ajustado como opção para tarefas simples.",
     [
@@ -3798,7 +3799,7 @@
     ],
     "modelo ajustado respondendo uma tarefa simples."
    ],
-   "2027-06-26": [
+   "2027-06-27": [
     "Projeto final (4 de 7)",
     "Interface simples para testar, como a do chatbot do curso de Hugging Face.",
     [
@@ -3809,7 +3810,7 @@
     ],
     "outra pessoa consegue usar a tela sem ajuda."
    ],
-   "2027-06-27": [
+   "2027-06-28": [
     "Projeto final (5 de 7)",
     "Avaliação do sistema inteiro: 20 tarefas.",
     [
@@ -3820,7 +3821,7 @@
     ],
     "resultado das 20 tarefas registrado."
    ],
-   "2027-06-28": [
+   "2027-06-29": [
     "Projeto final (6 de 7)",
     "Deploy com GitHub Actions e registro das chamadas.",
     [
@@ -3831,7 +3832,7 @@
     ],
     "sistema no ar, com registro das chamadas."
    ],
-   "2027-06-29": [
+   "2027-06-30": [
     "Projeto final (7 de 7)",
     "Corrija o que a avaliação mostrou.",
     [
@@ -3842,7 +3843,7 @@
     ],
     "os erros mais graves corrigidos e medidos de novo."
    ],
-   "2027-06-30": [
+   "2027-07-01": [
     "Projeto final: entrega",
     "README com arquitetura, avaliação, custo e demo. Fixe no topo do GitHub.",
     [
@@ -3857,7 +3858,7 @@
     ],
     "README e demo no GitHub, projeto fixado."
    ],
-   "2027-07-01": [
+   "2027-07-02": [
     "Arquitetura de IA 1",
     "Módulos 1 e 2: a IA como parte do sistema e padrões de RAG e agentes. Desenhe um chatbot de atendimento com RAG.",
     [
@@ -3868,7 +3869,7 @@
     ],
     "fim do módulo 2 (RAG e agentes autônomos) e primeiro desenho pronto."
    ],
-   "2027-07-02": [
+   "2027-07-03": [
     "Arquitetura de IA 2",
     "Módulo 3: custo, tempo de resposta e falhas. Desenhe um agente que executa tarefas com aprovação humana.",
     [
@@ -3879,7 +3880,7 @@
     ],
     "fim do módulo 3 (custos, latência e resiliência) e segundo desenho pronto."
    ],
-   "2027-07-03": [
+   "2027-07-04": [
     "Arquitetura de IA 3",
     "Módulos 4 e 5: observabilidade e governança. Baixe o certificado e desenhe um classificador de documentos em grande escala.",
     [
@@ -3890,7 +3891,7 @@
     ],
     "fim do módulo 5, o último, com o certificado baixado e o terceiro desenho pronto."
    ],
-   "2027-07-04": [
+   "2027-07-05": [
     "Estrutura de dados 1",
     "Módulos 1 e 2: lista ligada e lista duplamente ligada.",
     [
@@ -3901,7 +3902,7 @@
     ],
     "fim do módulo 2 (Lista Duplamente Ligada)."
    ],
-   "2027-07-05": [
+   "2027-07-06": [
     "Estrutura de dados 2",
     "Módulos 3 e 4: pilha e fila.",
     [
@@ -3912,7 +3913,7 @@
     ],
     "fim do módulo 4 (Fila)."
    ],
-   "2027-07-06": [
+   "2027-07-07": [
     "Estrutura de dados 3",
     "Módulo 5: árvore. Baixe o certificado.",
     [
@@ -3923,7 +3924,7 @@
     ],
     "fim do módulo 5, o último, com o certificado baixado."
    ],
-   "2027-07-07": [
+   "2027-07-08": [
     "Exercícios de entrevista 1",
     "8 exercícios no Beecrowd com listas e dicionários. Explique cada solução em voz alta.",
     [
@@ -3934,7 +3935,7 @@
     ],
     "8 exercícios aceitos."
    ],
-   "2027-07-08": [
+   "2027-07-09": [
     "Exercícios de entrevista 2",
     "8 exercícios no Beecrowd com pilha e fila. Explique cada solução em voz alta.",
     [
@@ -3945,7 +3946,7 @@
     ],
     "mais 8 exercícios aceitos."
    ],
-   "2027-07-09": [
+   "2027-07-10": [
     "Exercícios de entrevista 3",
     "8 exercícios no Beecrowd com busca e ordenação. Explique cada solução em voz alta.",
     [
@@ -3956,7 +3957,7 @@
     ],
     "mais 8 exercícios aceitos."
    ],
-   "2027-07-10": [
+   "2027-07-11": [
     "Perfil do GitHub e LinkedIn",
     "README de perfil no GitHub, projetos fixados e LinkedIn com título de AI Engineer e as certificações.",
     [
@@ -3967,7 +3968,7 @@
     ],
     "perfil do GitHub e LinkedIn atualizados."
    ],
-   "2027-07-11": [
+   "2027-07-12": [
     "Simulação de entrevista (1 de 2)",
     "Peça a alguém, ou ao Claude, uma entrevista sobre seus projetos. Grave e reveja.",
     [
@@ -3978,7 +3979,7 @@
     ],
     "primeira simulação feita e revista."
    ],
-   "2027-07-12": [
+   "2027-07-13": [
     "Simulação de entrevista (2 de 2)",
     "Entrevista técnica: um desenho de sistema e dois exercícios. Anote o que melhorar.",
     [
@@ -3993,7 +3994,7 @@
     ],
     "lista do que melhorar escrita."
    ],
-   "2027-07-13": [
+   "2027-07-14": [
     "Exercícios: árvores",
     "6 exercícios com árvores e recursão. Explique cada solução em voz alta.",
     [
@@ -4008,7 +4009,7 @@
     ],
     "6 exercícios aceitos."
    ],
-   "2027-07-14": [
+   "2027-07-15": [
     "Candidaturas",
     "Envie candidaturas para estágios em IA e dados e responda as conversas pendentes.",
     [
@@ -4019,7 +4020,7 @@
     ],
     "15 candidaturas enviadas no total do mês."
    ],
-   "2027-07-15": [
+   "2027-07-16": [
     "Fechamento",
     "Autoavaliação final, candidaturas da semana e plano de estudos junto com a faculdade.",
     [
@@ -4032,23 +4033,23 @@
    ]
   },
   "PROJ": {
-   "2027-06-20": "finetune-financas",
    "2027-06-21": "finetune-financas",
    "2027-06-22": "finetune-financas",
-   "2027-06-23": "projeto-final",
+   "2027-06-23": "finetune-financas",
    "2027-06-24": "projeto-final",
    "2027-06-25": "projeto-final",
    "2027-06-26": "projeto-final",
    "2027-06-27": "projeto-final",
    "2027-06-28": "projeto-final",
    "2027-06-29": "projeto-final",
-   "2027-06-30": "projeto-final"
+   "2027-06-30": "projeto-final",
+   "2027-07-01": "projeto-final"
   },
   "CERTDAY": {
-   "2027-06-18": "AWS Certified AI Practitioner",
-   "2027-06-20": "Alura: Unsloth, fine-tuning do Llama 3",
-   "2027-07-03": "Alura: Arquitetura de IA",
-   "2027-07-06": "Alura: Estrutura de dados com Python"
+   "2027-06-19": "AWS Certified AI Practitioner",
+   "2027-06-21": "Alura: Unsloth, fine-tuning do Llama 3",
+   "2027-07-04": "Alura: Arquitetura de IA",
+   "2027-07-07": "Alura: Estrutura de dados com Python"
   },
   "OFF": {}
  }
