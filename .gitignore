@@ -5,6 +5,5 @@ dist
 next-env.d.ts
 *.tsbuildinfo
 .env*
-!.env.example
-# textos privados (investimento, perfil, trechos ocultos): só no Supabase
+# textos privados (investimento, perfil, trechos ocultos): ficam só com o dono, fora do repositório
 private

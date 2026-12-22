@@ -1,5 +1,5 @@
 import type { Metadata } from "next";
-import { OwnerAnswers, PageTitle } from "@/components/page";
+import { PageTitle } from "@/components/page";
 import pages from "@/content/pages.json";
 
 export const metadata: Metadata = { title: "Áreas da IA" };
@@ -26,7 +26,6 @@ export default function Page() {
           </li>
         ))}
       </ul>
-      <OwnerAnswers />
     </main>
   );
 }

@@ -2,25 +2,24 @@
 
 import Link from "next/link";
 import { usePathname } from "next/navigation";
-import { exportData, signIn, signOut, useProgress } from "@/lib/progress";
+import { useRef } from "react";
+import { downloadCopy, restoreCopy } from "@/lib/progress";
 
 const pages = [
   { href: "/", label: "Trilha" },
   { href: "/visao-geral", label: "Visão geral" },
   { href: "/areas", label: "Áreas" },
   { href: "/cursos", label: "Cursos" },
-  { href: "/investimento", label: "Investimento", owner: true },
-  { href: "/perfil", label: "Perfil", owner: true },
 ];
 
 export function Header() {
   const path = usePathname();
-  const { account } = useProgress();
+  const file = useRef<HTMLInputElement>(null);
   const action = "h-11 rounded-full px-3 text-[15px] whitespace-nowrap text-muted transition-colors hover:text-ink";
   return (
     <header className="mx-auto flex max-w-[1120px] flex-wrap items-center justify-between gap-x-4 px-3 py-2 sm:px-5">
       <nav aria-label="Páginas" className="-mx-1 flex min-w-0 overflow-x-auto [scrollbar-width:none]">
-        {pages.filter((p) => !p.owner || account === "owner").map((p) => (
+        {pages.map((p) => (
           <Link
             key={p.href}
             href={p.href}
@@ -31,11 +30,20 @@ export function Header() {
           </Link>
         ))}
       </nav>
-      <div className="flex min-h-11 items-center">
-        {account === "none" && <button type="button" className={action} onClick={() => void signIn()}>Entrar</button>}
-        {account === "other" && <span className="px-3 text-[15px] text-muted">Esta conta só pode ver.</span>}
-        {account === "owner" && <button type="button" className={action} onClick={exportData}>Exportar meus dados</button>}
-        {(account === "owner" || account === "other") && <button type="button" className={action} onClick={() => void signOut()}>Sair</button>}
+      <div className="-mx-1 flex">
+        <button type="button" className={action} onClick={downloadCopy}>Salvar cópia</button>
+        <button type="button" className={action} onClick={() => file.current?.click()}>Restaurar cópia</button>
+        <input
+          ref={file}
+          type="file"
+          accept="application/json,.json"
+          hidden
+          onChange={(e) => {
+            const chosen = e.target.files?.[0];
+            e.target.value = "";
+            if (chosen) void restoreCopy(chosen);
+          }}
+        />
       </div>
     </header>
   );

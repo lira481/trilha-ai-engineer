@@ -1,7 +1,8 @@
 import type { Metadata } from "next";
-import { OverviewSteps } from "@/components/overview-steps";
+import Link from "next/link";
 import { PageTitle } from "@/components/page";
 import pages from "@/content/pages.json";
+import { months } from "@/lib/roadmap";
 
 export const metadata: Metadata = { title: "Visão geral" };
 const { title, lead, intro, steps, rule, marketTitle, marketIntro, market } = pages.overview;
@@ -12,7 +13,19 @@ export default function Page() {
       <PageTitle title={title} intro={lead}>
         <p className="mt-4 max-w-[720px] text-[19px] leading-relaxed text-muted">{intro}</p>
       </PageTitle>
-      <OverviewSteps steps={steps} />
+      <ol className="space-y-3">
+        {steps.map(([when, text], i) => (
+          <li key={when} data-month={i} className="card grid gap-x-8 gap-y-2 px-6 py-6 md:grid-cols-[200px_1fr]">
+            <h2 className="text-[18px] font-semibold text-month-text">{when}</h2>
+            <div>
+              <p>{text}</p>
+              <Link href={`/#${months[i].id}`} className="mt-3 inline-flex h-11 items-center rounded-full bg-well px-5 text-[15px] font-semibold">
+                Ver o calendário do {months[i].name.toLowerCase()}
+              </Link>
+            </div>
+          </li>
+        ))}
+      </ol>
       <section className="mt-20 max-w-[760px]">
         <h2 className="display text-[clamp(26px,4vw,40px)]">{rule[0]}</h2>
         <p className="mt-4 text-[19px] leading-relaxed">{rule[1]}</p>

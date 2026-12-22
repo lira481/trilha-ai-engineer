@@ -2,7 +2,7 @@ import type { Metadata, Viewport } from "next";
 import type { ReactNode } from "react";
 import "@fontsource-variable/inter/opsz.css";
 import { Header } from "@/components/header";
-import { Problem } from "@/components/problem";
+import { Notice } from "@/components/notice";
 import "./globals.css";
 
 export const metadata: Metadata = {
@@ -23,7 +23,7 @@ export default function RootLayout({ children }: { children: ReactNode }) {
       <body>
         <Header />
         {children}
-        <Problem />
+        <Notice />
       </body>
     </html>
   );

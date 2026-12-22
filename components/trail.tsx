@@ -4,7 +4,7 @@ import { AnimatePresence, motion } from "motion/react";
 import { useEffect, useEffectEvent, useState } from "react";
 import { glide } from "@/lib/glide";
 import { streak, useProgress } from "@/lib/progress";
-import { allDays, allWeeks, currentMonth, fullMonths, months as publicMonths, shortDate } from "@/lib/roadmap";
+import { allDays, allWeeks, currentMonth, months, shortDate } from "@/lib/roadmap";
 import { useToday } from "@/lib/today";
 import { Panel } from "./panel";
 import { Ring } from "./ring";
@@ -15,8 +15,7 @@ const ease = [0.2, 0.7, 0.2, 1] as const;
 
 export function Trail() {
   const today = useToday();
-  const { days, goals, secret, status } = useProgress();
-  const months = secret ? fullMonths(secret.overlay) : publicMonths;
+  const { days, goals, ready } = useProgress();
   const now = currentMonth(today);
   const [toggled, setToggled] = useState<Record<string, boolean>>({});
   const [seen, setSeen] = useState(now.id);
@@ -30,7 +29,7 @@ export function Trail() {
 
   useEffect(() => {
     const io = new IntersectionObserver((es) => es.forEach((e) => e.isIntersecting && setSeen(e.target.id)), { rootMargin: "-45% 0px -54% 0px" });
-    publicMonths.forEach((m) => io.observe(document.getElementById(m.id)!));
+    months.forEach((m) => io.observe(document.getElementById(m.id)!));
     return () => io.disconnect();
   }, []);
 
@@ -47,7 +46,7 @@ export function Trail() {
   // Links como /#m3 abrem o mês direto.
   const openHash = useEffectEvent(() => {
     const id = location.hash.slice(1);
-    if (publicMonths.some((m) => m.id === id)) goMonth(id);
+    if (months.some((m) => m.id === id)) goMonth(id);
   });
   useEffect(() => {
     openHash();
@@ -83,7 +82,7 @@ export function Trail() {
           <motion.h1 className="display max-w-[900px] text-[clamp(44px,8.2vw,96px)]" initial={{ y: 24 }} animate={{ y: 0 }} transition={{ duration: 0.9, ease }}>
             AI Engineer, do Python ao primeiro agente
           </motion.h1>
-          <motion.dl aria-busy={status === "loading"} className="mt-12 flex aria-busy:opacity-40 transition-opacity duration-500 flex-wrap items-center justify-center gap-x-14 gap-y-6" initial={{ y: 24 }} animate={{ y: 0 }} transition={{ duration: 0.9, delay: 0.08, ease }}>
+          <motion.dl aria-busy={!ready} className="mt-12 flex aria-busy:opacity-40 transition-opacity duration-500 flex-wrap items-center justify-center gap-x-14 gap-y-6" initial={{ y: 24 }} animate={{ y: 0 }} transition={{ duration: 0.9, delay: 0.08, ease }}>
             <div className="flex items-center gap-4 text-left">
               <Ring value={done / allDays.length} size={64} width={6} />
               <div className="flex flex-col-reverse">
@@ -103,7 +102,8 @@ export function Trail() {
           <button type="button" onClick={goToday} className="mt-10 rounded-full bg-accent px-7 py-3.5 text-[17px] font-semibold text-on transition-transform duration-300 hover:scale-[1.03]">
             {next.date === today ? "Hoje" : shortDate(next.date)} · {next.title}
           </button>
-          <motion.i className="mt-12 block h-28 w-0.5 origin-top rounded bg-line" initial={{ scaleY: 0 }} animate={{ scaleY: 1 }} transition={{ duration: 1.1, delay: 0.35, ease }} aria-hidden />
+          <p className="mt-5 text-[15px] text-muted">Seu progresso fica salvo só neste navegador, sem conta.</p>
+          <motion.i className="mt-10 block h-28 w-0.5 origin-top rounded bg-line" initial={{ scaleY: 0 }} animate={{ scaleY: 1 }} transition={{ duration: 1.1, delay: 0.35, ease }} aria-hidden />
         </header>
 
         {months.map((m) => (
@@ -120,7 +120,7 @@ export function Trail() {
       </main>
 
       <AnimatePresence>
-        {panel && <Panel key="painel" months={months} id={panel.id} origin={panel.origin} go={(id) => setPanel({ ...panel, id })} close={() => setPanel(null)} />}
+        {panel && <Panel key="painel" id={panel.id} origin={panel.origin} go={(id) => setPanel({ ...panel, id })} close={() => setPanel(null)} />}
       </AnimatePresence>
     </>
   );

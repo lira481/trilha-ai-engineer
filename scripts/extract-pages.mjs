@@ -1,7 +1,7 @@
 // Extrai as páginas do menu do painel antigo.
 // Uso: node scripts/extract-pages.mjs <caminho do index.html>, depois de scripts/extract.mjs
 // - content/pages.json: público, vai para o repositório
-// - private/seed.sql: investimento, perfil, respostas e trechos ocultos, só para o banco
+// - private/trilha-privado.html: investimento, perfil, respostas e trechos ocultos, para o dono guardar no computador
 import { createHash } from "node:crypto";
 import { readFileSync, writeFileSync } from "node:fs";
 
@@ -69,15 +69,41 @@ const investment = clean(section("investir"))
 if (!investment.includes(bars) || !investment.includes(paid)) throw new Error("investimento incompleto");
 
 const areasHtml = clean(section("areas"));
-const secret = {
-  overlay,
-  steps,
-  investment: { html: investment },
-  answers: { html: areasHtml.slice(areasHtml.lastIndexOf("<h2")) },
-  profile: { html: clean(section("perfil")) },
-};
-const values = Object.entries(secret).map(([key, value]) => `('${key}', $j$${JSON.stringify(value)}$j$::jsonb)`);
-writeFileSync(
-  "private/seed.sql",
-  `insert into public.private_content (key, value) values\n${values.join(",\n")}\non conflict (key) do update set value = excluded.value;\n`,
-);
+const answers = areasHtml.slice(areasHtml.lastIndexOf("<h2"));
+const months = JSON.parse(readFileSync("content/roadmap.json", "utf8"));
+const hidden = Object.entries(overlay).map(([path, text]) => {
+  const [id, kind, key] = path.split("/");
+  const month = months.find((m) => m.id === id);
+  const where = kind === "W" ? month.W[key].n : `${key.slice(8)}/${key.slice(5, 7)}`;
+  return `<li><b>${month.n}, ${where}:</b> ${text}</li>`;
+});
+const page = `<!DOCTYPE html>
+<html lang="pt-BR">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Trilha AI Engineer: parte privada</title>
+<style>
+:root { color-scheme: light dark; --ink: light-dark(#1d1d1f, #f5f5f7); --muted: light-dark(#6a6a70, #a1a1a6); --line: light-dark(#e2e2e6, #333337); --accent: light-dark(#0071e3, #2997ff); }
+body { max-width: 960px; margin: 0 auto; padding: 48px 24px 120px; background: light-dark(#fbfbfd, #000); color: var(--ink); font: 17px/1.5 system-ui, sans-serif; }
+section { margin-bottom: 96px; }
+h2 { font-size: clamp(30px, 5vw, 48px); letter-spacing: -0.03em; line-height: 1.1; margin: 0 0 20px; text-wrap: balance; }
+h3 { font-size: 22px; margin: 40px 0 12px; }
+a { color: var(--accent); }
+li { margin-block: 8px; }
+.sub, .mut { color: var(--muted); }
+.mut { font-size: 15px; margin: 4px 0 14px; }
+.grid2, .alt { display: grid; gap: 28px; grid-template-columns: repeat(auto-fit, minmax(min(100%, 290px), 1fr)); }
+.mk { display: grid; grid-template-columns: 70px 1fr 80px; gap: 16px; align-items: center; margin-top: 18px; }
+.bar { height: 10px; border-radius: 9px; background: var(--line); overflow: hidden; }
+.bar div { height: 100%; background: var(--accent); }
+table { width: 100%; border-collapse: collapse; font-size: 16px; }
+th, td { text-align: left; vertical-align: top; padding: 12px 10px; border-bottom: 1px solid var(--line); }
+</style>
+<section>${investment}</section>
+<section>${clean(section("perfil"))}</section>
+<section>${answers}</section>
+<section><h2>Visão geral, com os valores</h2><ul>${steps.map(([when, text]) => `<li><b>${when}:</b> ${text}</li>`).join("")}</ul></section>
+<section><h2>Trechos que não aparecem no site</h2><ul>${hidden.join("")}</ul></section>
+</html>
+`;
+writeFileSync("private/trilha-privado.html", page);
